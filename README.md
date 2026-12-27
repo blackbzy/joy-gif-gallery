@@ -4,23 +4,24 @@
 
 ## 📊 仓库概览
 
-- 🖼️ **总收录数**：**969** 张（全部经 Pillow 解码校验 & SHA-256 去重）
-- 🎞️ **动态 GIF**：**565** 张 · **静态图片**：**404** 张
-- 💬 **带对应文字/配文**：**914** 张（94.3%）
-- 📦 **总体积**：**252.1 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
-- 🗂️ **分类数量**：**7** 大主题分类
+- 🖼️ **总收录数**：**1979** 张（全部经 Pillow 解码校验 & SHA-256 去重）
+- 🎞️ **动态 GIF**：**825** 张 · **静态图片**：**1154** 张
+- 💬 **带对应文字/配文**：**1818** 张（91.9%）
+- 📦 **总体积**：**314.3 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
+- 🗂️ **分类数量**：**8** 大主题分类
 
 ## 🗂️ 分类导航
 
 | 分类目录 | 主题 | 数量 | 动态 GIF | 带文字 | 简介 |
 |---|---|---:|---:|---:|---|
-| [`media/01-cats`](media/01-cats/README.md) | 🐱 **喵星人行为与可爱猫咪** | 191 | 66 | 191 | 沙雕猫行为、震惊猫、呆萌流口水猫、我是小猫带字梗图与经典猫咪动图。 |
-| [`media/02-dogs`](media/02-dogs/README.md) | 🐶 **汪星人与傻狗日常** | 101 | 44 | 83 | 扭屁股、没眼看、玩水小狗、柴犬/柯基名场面与带字单身狗表情包。 |
-| [`media/03-pandas-and-animals`](media/03-pandas-and-animals/README.md) | 🐼 **熊猫与动物园萌物** | 170 | 77 | 156 | 真·大熊猫滚滚动图与萌照、沙雕企鹅、开心鸭、魔性鹦鹉兄弟、仓鼠/青蛙/负鼠/鸽子等。 |
-| [`media/04-cute-and-wholesome`](media/04-cute-and-wholesome/README.md) | 🌸 **单纯可爱与治愈瞬间** | 145 | 139 | 145 | 大肥鱼中文动态表情包、熊本熊、猫和老鼠、皮卡丘、哆啦A梦、芙莉莲与治愈系萌图。 |
-| [`media/05-funny-reactions`](media/05-funny-reactions/README.md) | 😂 **会心一笑 · 搞笑反应 GIF** | 137 | 134 | 119 | 拍手叫好、瞳孔地震、满头问号、开心起飞、影视名场面与聊天斗图万能反应动图。 |
-| [`media/06-chinese-memes-with-text`](media/06-chinese-memes-with-text/README.md) | 💬 **带字神图 · 中文会心一笑表情包** | 151 | 89 | 146 | 神回复、花式夸夸、躺平咸鱼、灵魂反问、礼貌敷衍、群聊互动——每张都有精准对应文字。 |
-| [`media/07-programmer-and-work`](media/07-programmer-and-work/README.md) | 💻 **打工人与程序员会心一笑** | 74 | 16 | 74 | 改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。 |
+| [`media/01-cats`](media/01-cats/README.md) | 🐱 **喵星人行为与可爱猫咪** | 273 | 66 | 273 | 沙雕猫行为、震惊猫、呆萌流口水猫、我是小猫带字梗图与经典猫咪动图。 |
+| [`media/02-dogs`](media/02-dogs/README.md) | 🐶 **汪星人与傻狗日常** | 102 | 44 | 84 | 扭屁股、没眼看、玩水小狗、柴犬/柯基名场面与带字单身狗表情包。 |
+| [`media/03-pandas-and-animals`](media/03-pandas-and-animals/README.md) | 🐼 **熊猫与动物园萌物** | 342 | 101 | 294 | 真·大熊猫滚滚动图与萌照、沙雕企鹅、开心鸭、魔性鹦鹉兄弟、仓鼠/青蛙/负鼠/鸽子等。 |
+| [`media/04-cute-and-wholesome`](media/04-cute-and-wholesome/README.md) | 🌸 **单纯可爱与治愈瞬间** | 353 | 254 | 353 | 大肥鱼中文动态表情包、熊本熊、猫和老鼠、皮卡丘、哆啦A梦、芙莉莲与治愈系萌图。 |
+| [`media/05-funny-reactions`](media/05-funny-reactions/README.md) | 😂 **会心一笑 · 搞笑反应 GIF** | 236 | 221 | 146 | 拍手叫好、瞳孔地震、满头问号、开心起飞、影视名场面与聊天斗图万能反应动图。 |
+| [`media/06-chinese-memes-with-text`](media/06-chinese-memes-with-text/README.md) | 💬 **带字神图 · 中文会心一笑表情包** | 353 | 114 | 348 | 神回复、花式夸夸、躺平咸鱼、灵魂反问、礼貌敷衍、群聊互动——每张都有精准对应文字。 |
+| [`media/07-programmer-and-work`](media/07-programmer-and-work/README.md) | 💻 **打工人与程序员会心一笑** | 151 | 19 | 151 | 改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。 |
+| [`media/08-chinese-classics-and-life`](media/08-chinese-classics-and-life/README.md) | 🏮 **国产经典与中式日常名场面** | 169 | 6 | 169 | 武林外传同福客栈、甄嬛传、葫芦兄弟、春节拜年、打电话与干饭魔改表情——中式网友秒懂的会心一笑。 |
 
 ## ✨ 精选一览
 
@@ -28,11 +29,12 @@
 |---|---|---|---|---|---|
 | <img src="media/01-cats/01_124_nub_cat_uee_aa_u_ee_aa.gif" width="120"> | 🐱 [热门猫猫GIF](media/01-cats/README.md) | **nub cat uee aa u ee aa** | <img src="media/01-cats/01_080_%E9%94%A4%E6%A1%8C%E5%AD%90%E7%8C%AB.gif" width="120"> | 🐱 [搞笑猫猫](media/01-cats/README.md) | **锤桌子猫** |
 | <img src="media/02-dogs/02_032_%E5%BF%AB%E7%9C%8B%E9%82%A3%E5%8F%AA%E6%B1%AA.gif" width="120"> | 🐶 [沙雕汪星人](media/02-dogs/README.md) | **快看那只汪** | <img src="media/02-dogs/02_031_%E5%85%A8%E4%B8%96%E7%95%8C%E9%83%BD%E5%85%85%E6%BB%A1%E4%BA%86%E6%81%8B%E7%88%B1%E7%9A%84%E9%85%B8%E8%87%AD%E5%91%B3%E5%8F%AA%E6%9C%89%E6%88%91%E6%95%A3%E5%8F%91%E7%9D%80%E5%8D%95%E8%BA%AB%E7%8B%97%E7%9A%84%E6%B8%85%E9%A6%99.gif" width="120"> | 🐶 [沙雕汪星人](media/02-dogs/README.md) | **全世界都充满了恋爱的酸臭味只有我散发着单身狗的清香** |
-| <img src="media/03-pandas-and-animals/03_149_%E6%B4%97%E8%A1%A3%E6%9C%8D.gif" width="120"> | 🐼 [魔性鹦鹉与鸭鸭鸽子](media/03-pandas-and-animals/README.md) | **洗衣服** | <img src="media/03-pandas-and-animals/03_126_%E5%BC%80%E5%BF%83%E5%88%B0%E6%8A%BD%E6%90%90.gif" width="120"> | 🐼 [神奇小动物们](media/03-pandas-and-animals/README.md) | **开心到抽搐** |
-| <img src="media/04-cute-and-wholesome/04_078_%E9%A9%AC%E4%B8%8A%E6%9D%A5.gif" width="120"> | 🌸 [熊本熊萌动](media/04-cute-and-wholesome/README.md) | **马上来** | <img src="media/04-cute-and-wholesome/04_012_%E5%86%8D%E8%A7%81_%E9%A6%96%E6%89%B9%E5%B8%B8%E7%94%A8.gif" width="120"> | 🌸 [大肥鱼动态表情包](media/04-cute-and-wholesome/README.md) | **再见 [首批常用]** |
-| <img src="media/05-funny-reactions/05_022_%E6%91%87%E6%91%86.gif" width="120"> | 😂 [中文魔性动图](media/05-funny-reactions/README.md) | **摇摆** | <img src="media/05-funny-reactions/05_111_rainbow_vomit.gif" width="120"> | 😂 [经典英文反应GIF](media/05-funny-reactions/README.md) | **rainbow vomit** |
-| <img src="media/06-chinese-memes-with-text/06_066_%E4%BA%BA%E5%91%A2.gif" width="120"> | 💬 [纯字金句](media/06-chinese-memes-with-text/README.md) | **人呢** | <img src="media/06-chinese-memes-with-text/06_143_%E6%91%B8%E7%9D%80%E6%88%91%E5%8F%AF%E7%88%B1%E7%9A%84%E8%87%AA%E5%B7%B1.gif" width="120"> | 💬 [躺平咸鱼](media/06-chinese-memes-with-text/README.md) | **摸着我可爱的自己** |
+| <img src="media/03-pandas-and-animals/03_302_Chicken00035.gif" width="120"> | 🐼 [小幺鸡萌动](media/03-pandas-and-animals/README.md) | **Chicken00035** | <img src="media/03-pandas-and-animals/03_304_webwxgetmsgimg_13.gif" width="120"> | 🐼 [小幺鸡萌动](media/03-pandas-and-animals/README.md) | **webwxgetmsgimg 13** |
+| <img src="media/04-cute-and-wholesome/04_185_%E6%8E%8F%E8%80%B3%E6%9C%B5.gif" width="120"> | 🌸 [汪蛋与萌趣动图](media/04-cute-and-wholesome/README.md) | **掏耳朵** | <img src="media/04-cute-and-wholesome/04_183_%E6%89%93%E6%89%AB%E5%8D%AB%E7%94%9F.gif" width="120"> | 🌸 [汪蛋与萌趣动图](media/04-cute-and-wholesome/README.md) | **打扫卫生** |
+| <img src="media/05-funny-reactions/05_160_%E9%AD%94%E6%B3%95%E5%B0%91%E5%A5%B3%E5%BC%B9%E7%AB%96%E7%90%B4.gif" width="120"> | 😂 [趣味日常动图](media/05-funny-reactions/README.md) | **魔法少女弹竖琴** | <img src="media/05-funny-reactions/05_149_%E9%BC%93%E6%8E%8C.gif" width="120"> | 😂 [中文魔性动图](media/05-funny-reactions/README.md) | **鼓掌** |
+| <img src="media/06-chinese-memes-with-text/06_066_%E4%BA%BA%E5%91%A2.gif" width="120"> | 💬 [纯字金句](media/06-chinese-memes-with-text/README.md) | **人呢** | <img src="media/06-chinese-memes-with-text/06_157_%E5%AE%B3%E6%80%95.gif" width="120"> | 💬 [弱小无助](media/06-chinese-memes-with-text/README.md) | **害怕** |
 | <img src="media/07-programmer-and-work/07_041_%E5%9C%A8%E6%94%B9.gif" width="120"> | 💻 [技术人与AI梗图](media/07-programmer-and-work/README.md) | **在改** | <img src="media/07-programmer-and-work/07_049_%E5%88%AB%E8%B7%91%E5%9B%9E%E6%9D%A5%E6%8A%8A%E4%BB%A3%E7%A0%81%E5%86%99%E5%AE%8C.gif" width="120"> | 💻 [技术人与AI梗图](media/07-programmer-and-work/README.md) | **别跑回来把代码写完** |
+| <img src="media/08-chinese-classics-and-life/08_004_%E5%A4%96%E6%98%9F%E8%AF%AD%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4.gif" width="120"> | 🏮 [中式打电话与干饭](media/08-chinese-classics-and-life/README.md) | **外星语阿巴阿巴阿巴** | <img src="media/08-chinese-classics-and-life/08_003_%E4%BD%A0%E7%9A%84%E5%AE%9D%E5%AE%9D%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E4%BA%86.gif" width="120"> | 🏮 [中式打电话与干饭](media/08-chinese-classics-and-life/README.md) | **你的宝宝不想和你说话了** |
 
 ## 🔍 索引与检索方式
 
@@ -55,16 +57,17 @@
 
 | 来源仓库 | 收录数量 |
 |---|---:|
-| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 338 |
-| [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 230 |
+| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 947 |
+| [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 574 |
+| [`diwer/ai-biaoqingbao`](https://github.com/diwer/ai-biaoqingbao) | 99 |
 | [`Zingzy/panda-api`](https://github.com/Zingzy/panda-api) | 66 |
-| [`diwer/ai-biaoqingbao`](https://github.com/diwer/ai-biaoqingbao) | 65 |
 | [`mohiwalla/memes`](https://github.com/mohiwalla/memes) | 58 |
 | [`milsyobtaf/gifs`](https://github.com/milsyobtaf/gifs) | 46 |
 | [`yunline/LittleCatMemeCollection`](https://github.com/yunline/LittleCatMemeCollection) | 38 |
 | [`hhff/reaction`](https://github.com/hhff/reaction) | 27 |
 | [`shehap0/Drooling-Cats`](https://github.com/shehap0/Drooling-Cats) | 25 |
 | [`MastooraTurkmen/cats-memes`](https://github.com/MastooraTurkmen/cats-memes) | 24 |
+| [`SamuNatsu/suzume-stickers`](https://github.com/SamuNatsu/suzume-stickers) | 23 |
 | [`yabberyabber/Dog-memes`](https://github.com/yabberyabber/Dog-memes) | 18 |
 | [`bennadel/Bens-Reaction-GIFs`](https://github.com/bennadel/Bens-Reaction-GIFs) | 15 |
 | [`ruairidhwm/action-cats`](https://github.com/ruairidhwm/action-cats) | 11 |
