@@ -2,8 +2,8 @@
 
 > 扭屁股、没眼看、玩水小狗、柴犬/柯基名场面与带字单身狗表情包。
 
-- **总数**：101 张（其中动态 GIF：**44**，静态图：**57**）
-- **带对应文字**：83 张
+- **总数**：102 张（其中动态 GIF：**44**，静态图：**58**）
+- **带对应文字**：84 张
 - [← 返回仓库首页](../../README.md) · [📝 全库文字速查表](../../data/text-index.md)
 
 ## 带字汪星人 (12)
@@ -46,7 +46,7 @@
 | `02-029` | <img src="02_029_i_am_a_dog.gif" width="130" alt="i am a dog"> | **i am a dog** | GIF · 46帧<br>262×200 · 524.9 KB | [mohiwalla/memes](https://github.com/mohiwalla/memes/blob/main/public/assets/i-am-a-dog.gif) |
 | `02-030` | <img src="02_030_snoop_dogg_tacos.gif" width="130" alt="snoop dogg tacos"> | **snoop dogg tacos** | GIF · 21帧<br>500×280 · 1.05 MB | [milsyobtaf/gifs](https://github.com/milsyobtaf/gifs/blob/primary/snoop-dogg-tacos.gif) |
 
-## 沙雕汪星人 (45)
+## 沙雕汪星人 (46)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -95,6 +95,7 @@
 | `02-073` | <img src="02_073_%E6%88%91%E6%9D%A5%E5%95%A6_%E6%8E%A5%E4%BD%8F.jpg" width="130" alt="我来啦 接住"> | **我来啦 接住** | JPEG<br>640×571 · 20.8 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/011Dog_%E7%8B%97%F0%9F%90%B6BQB/%E7%8B%9700052-%E6%88%91%E6%9D%A5%E5%95%A6-%E6%8E%A5%E4%BD%8F.jpg) |
 | `02-074` | <img src="02_074_%E4%BB%A5%E5%90%8E%E4%B8%8D%E8%AE%B8%E8%BF%99%E6%A0%B7%E4%BA%86.png" width="130" alt="以后不许这样了"> | **以后不许这样了** | PNG<br>206×242 · 27.8 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/011Dog_%E7%8B%97%F0%9F%90%B6BQB/%E7%8B%9700053-%E4%BB%A5%E5%90%8E%E4%B8%8D%E8%AE%B8%E8%BF%99%E6%A0%B7%E4%BA%86.png) |
 | `02-075` | <img src="02_075_%E8%8D%A1%E7%A7%8B%E5%8D%83.gif" width="130" alt="荡秋千"> | **荡秋千** | GIF · 25帧<br>250×240 · 643.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/011Dog_%E7%8B%97%F0%9F%90%B6BQB/%E7%8B%9700054-%E8%8D%A1%E7%A7%8B%E5%8D%83.gif) |
+| `02-102` | <img src="02_102_%E8%A1%8C%E5%90%A7.jpg" width="130" alt="行吧"> | **行吧** | JPEG<br>322×300 · 8.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/011Dog_%E7%8B%97%F0%9F%90%B6BQB/%E7%8B%9700046-%E8%A1%8C%E5%90%A7.jpg) |
 
 ## 狗狗梗图 (18)
 
