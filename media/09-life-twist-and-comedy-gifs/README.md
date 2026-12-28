@@ -2,11 +2,11 @@
 
 > 100% 纯动态 GIF！假笑尴尬、神转折反转、沙雕动物拟人、中式熊猫头吐槽、魔性戏精与爆笑名场面。
 
-- **总数**：1012 张（其中动态 GIF：**1012**，静态图：**0**）
-- **带对应文字**：837 张
+- **总数**：1000 张（其中动态 GIF：**1000**，静态图：**0**）
+- **带对应文字**：835 张
 - [← 返回仓库首页](../../README.md) · [📝 全库文字速查表](../../data/text-index.md)
 
-## 中式沙雕名场面动图 (229)
+## 中式沙雕名场面动图 (227)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -146,7 +146,6 @@
 | `09-0764` | <img src="09_0764_b2fb28ae.gif" width="130" alt="09_0764_b2fb28ae.gif"> | *中式沙雕名场面动图* | GIF · 2帧<br>80×80 · 5.6 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0073.gif) |
 | `09-0768` | <img src="09_0768_My_Meme_977.gif" width="130" alt="My Meme 977"> | **My Meme 977** | GIF · 4帧<br>117×93 · 10.5 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-977.gif) |
 | `09-0774` | <img src="09_0774_My_Meme_967.gif" width="130" alt="My Meme 967"> | **My Meme 967** | GIF · 6帧<br>86×83 · 13.1 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-967.gif) |
-| `09-0777` | <img src="09_0777_My_Meme_951.gif" width="130" alt="My Meme 951"> | **My Meme 951** | GIF · 3帧<br>98×98 · 13.8 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-951.gif) |
 | `09-0781` | <img src="09_0781_3035827d.gif" width="130" alt="09_0781_3035827d.gif"> | *中式沙雕名场面动图* | GIF · 3帧<br>98×98 · 15.0 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0122.gif) |
 | `09-0785` | <img src="09_0785_7e86822b.gif" width="130" alt="09_0785_7e86822b.gif"> | *中式沙雕名场面动图* | GIF · 3帧<br>112×112 · 15.8 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0071.gif) |
 | `09-0792` | <img src="09_0792_My_Meme_1741.gif" width="130" alt="My Meme 1741"> | **My Meme 1741** | GIF · 13帧<br>82×82 · 17.2 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-1741.gif) |
@@ -155,7 +154,6 @@
 | `09-0804` | <img src="09_0804_My_Meme_968.gif" width="130" alt="My Meme 968"> | **My Meme 968** | GIF · 12帧<br>90×80 · 24.1 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-968.gif) |
 | `09-0808` | <img src="09_0808_b50ebbfd.gif" width="130" alt="09_0808_b50ebbfd.gif"> | *中式沙雕名场面动图* | GIF · 4帧<br>181×136 · 25.2 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0025.gif) |
 | `09-0812` | <img src="09_0812_f536317e.gif" width="130" alt="09_0812_f536317e.gif"> | *中式沙雕名场面动图* | GIF · 7帧<br>120×128 · 28.3 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0041.gif) |
-| `09-0817` | <img src="09_0817_b6ced6f3.gif" width="130" alt="09_0817_b6ced6f3.gif"> | *中式沙雕名场面动图* | GIF · 10帧<br>100×100 · 32.0 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0060.gif) |
 | `09-0818` | <img src="09_0818_881c19ba.gif" width="130" alt="09_0818_881c19ba.gif"> | *中式沙雕名场面动图* | GIF · 5帧<br>132×132 · 38.6 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0117.gif) |
 | `09-0819` | <img src="09_0819_53ea29e1.gif" width="130" alt="09_0819_53ea29e1.gif"> | *中式沙雕名场面动图* | GIF · 12帧<br>84×104 · 42.5 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0078.gif) |
 | `09-0820` | <img src="09_0820_78672b85.gif" width="130" alt="09_0820_78672b85.gif"> | *中式沙雕名场面动图* | GIF · 10帧<br>112×112 · 49.5 KB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0091.gif) |
@@ -240,7 +238,7 @@
 | `09-1000` | <img src="09_1000_640_6.gif" width="130" alt="640 (6)"> | **640 (6)** | GIF · 56帧<br>400×400 · 1.29 MB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Pending/640%20%286%29.gif) |
 | `09-1003` | <img src="09_1003_My_Meme_1210.gif" width="130" alt="My Meme 1210"> | **My Meme 1210** | GIF · 48帧<br>445×299 · 1.30 MB | [zeenaz/Zeena-s-Meme-Collections](https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-1210.gif) |
 
-## 中式熊猫头与沙雕动图 (118)
+## 中式熊猫头与沙雕动图 (109)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -315,11 +313,8 @@
 | `09-0612` | <img src="09_0612_b502ec68.gif" width="130" alt="09_0612_b502ec68.gif"> | *中式熊猫头与沙雕动图* | GIF · 6帧<br>190×190 · 4.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00591.gif) |
 | `09-0616` | <img src="09_0616_d4a3f671.gif" width="130" alt="09_0616_d4a3f671.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 4.8 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00562.gif) |
 | `09-0620` | <img src="09_0620_de183edd.gif" width="130" alt="09_0620_de183edd.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 4.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00598.gif) |
-| `09-0627` | <img src="09_0627_00f5d1e0.gif" width="130" alt="09_0627_00f5d1e0.gif"> | *中式熊猫头与沙雕动图* | GIF · 6帧<br>300×300 · 5.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00551.gif) |
 | `09-0634` | <img src="09_0634_5b6481b3.gif" width="130" alt="09_0634_5b6481b3.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 5.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00593.gif) |
-| `09-0638` | <img src="09_0638_9871c3ee.gif" width="130" alt="09_0638_9871c3ee.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>240×240 · 5.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00573.gif) |
 | `09-0645` | <img src="09_0645_a29c2f4f.gif" width="130" alt="09_0645_a29c2f4f.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 5.8 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00588.gif) |
-| `09-0649` | <img src="09_0649_0bda4942.gif" width="130" alt="09_0649_0bda4942.gif"> | *中式熊猫头与沙雕动图* | GIF · 9帧<br>300×300 · 6.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00570.gif) |
 | `09-0653` | <img src="09_0653_384d726b.gif" width="130" alt="09_0653_384d726b.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>240×240 · 6.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00571.gif) |
 | `09-0657` | <img src="09_0657_8dc591fe.gif" width="130" alt="09_0657_8dc591fe.gif"> | *中式熊猫头与沙雕动图* | GIF · 11帧<br>280×280 · 6.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00580.gif) |
 | `09-0670` | <img src="09_0670_53d37e52.gif" width="130" alt="09_0670_53d37e52.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 6.2 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00589.gif) |
@@ -337,7 +332,6 @@
 | `09-0716` | <img src="09_0716_e7280437.gif" width="130" alt="09_0716_e7280437.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 7.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00586.gif) |
 | `09-0718` | <img src="09_0718_f91fa5f8.gif" width="130" alt="09_0718_f91fa5f8.gif"> | *中式熊猫头与沙雕动图* | GIF · 5帧<br>190×190 · 7.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00594.gif) |
 | `09-0720` | <img src="09_0720_3f5875fe.gif" width="130" alt="09_0720_3f5875fe.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 7.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00595.gif) |
-| `09-0722` | <img src="09_0722_9dec1db6.gif" width="130" alt="09_0722_9dec1db6.gif"> | *中式熊猫头与沙雕动图* | GIF · 9帧<br>283×283 · 8.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00575.gif) |
 | `09-0724` | <img src="09_0724_d16e23c8.gif" width="130" alt="09_0724_d16e23c8.gif"> | *中式熊猫头与沙雕动图* | GIF · 16帧<br>300×300 · 8.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00554.gif) |
 | `09-0726` | <img src="09_0726_366ba0a9.gif" width="130" alt="09_0726_366ba0a9.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>255×255 · 8.3 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00561.gif) |
 | `09-0728` | <img src="09_0728_315feec0.gif" width="130" alt="09_0728_315feec0.gif"> | *中式熊猫头与沙雕动图* | GIF · 6帧<br>190×190 · 8.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00435.gif) |
@@ -345,17 +339,12 @@
 | `09-0732` | <img src="09_0732_7d2071bc.gif" width="130" alt="09_0732_7d2071bc.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 9.2 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00427.gif) |
 | `09-0734` | <img src="09_0734_ee878ac2.gif" width="130" alt="09_0734_ee878ac2.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 9.3 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00600.gif) |
 | `09-0736` | <img src="09_0736_1da2f260.gif" width="130" alt="09_0736_1da2f260.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 9.3 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00434.gif) |
-| `09-0738` | <img src="09_0738_23fa494d.gif" width="130" alt="09_0738_23fa494d.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 10.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00433.gif) |
 | `09-0740` | <img src="09_0740_874c6eef.gif" width="130" alt="09_0740_874c6eef.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 10.2 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00590.gif) |
 | `09-0742` | <img src="09_0742_b3cea4c8.gif" width="130" alt="09_0742_b3cea4c8.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 10.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00587.gif) |
-| `09-0744` | <img src="09_0744_710ac346.gif" width="130" alt="09_0744_710ac346.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 10.5 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00425.gif) |
-| `09-0746` | <img src="09_0746_9f84a982.gif" width="130" alt="09_0746_9f84a982.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 10.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00431.gif) |
 | `09-0748` | <img src="09_0748_d8b352a0.gif" width="130" alt="09_0748_d8b352a0.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 11.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00564.gif) |
 | `09-0750` | <img src="09_0750_28c96838.gif" width="130" alt="09_0750_28c96838.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 11.3 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00563.gif) |
 | `09-0753` | <img src="09_0753_1de1544b.gif" width="130" alt="09_0753_1de1544b.gif"> | *中式熊猫头与沙雕动图* | GIF · 6帧<br>190×190 · 11.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00426.gif) |
 | `09-0754` | <img src="09_0754_4d0771b0.gif" width="130" alt="09_0754_4d0771b0.gif"> | *中式熊猫头与沙雕动图* | GIF · 2帧<br>190×190 · 11.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00565.gif) |
-| `09-0755` | <img src="09_0755_bf2b7651.gif" width="130" alt="09_0755_bf2b7651.gif"> | *中式熊猫头与沙雕动图* | GIF · 13帧<br>283×283 · 12.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00576.gif) |
-| `09-0756` | <img src="09_0756_311674ec.gif" width="130" alt="09_0756_311674ec.gif"> | *中式熊猫头与沙雕动图* | GIF · 13帧<br>300×300 · 13.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00611.gif) |
 | `09-0757` | <img src="09_0757_97229249.gif" width="130" alt="09_0757_97229249.gif"> | *中式熊猫头与沙雕动图* | GIF · 9帧<br>300×300 · 13.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00557.gif) |
 | `09-0758` | <img src="09_0758_5b1f1933.gif" width="130" alt="09_0758_5b1f1933.gif"> | *中式熊猫头与沙雕动图* | GIF · 3帧<br>190×190 · 13.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00424.gif) |
 | `09-0759` | <img src="09_0759_24ac98ff.gif" width="130" alt="09_0759_24ac98ff.gif"> | *中式熊猫头与沙雕动图* | GIF · 4帧<br>300×300 · 14.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00602.gif) |
@@ -1042,7 +1031,7 @@
 | `09-0811` | <img src="09_0811_%E8%BF%98%E8%A6%81%E5%90%83.gif" width="130" alt="还要吃"> | **还要吃** | GIF · 32帧<br>250×200 · 405.3 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/003CuteBoy_%E5%8F%AF%E7%88%B1%E7%94%B7%E5%AD%A9%E7%BA%B8%F0%9F%91%B6BQB/%E5%8F%AF%E7%88%B1%E7%94%B7%E5%AD%A9%E7%BA%B800017-%E8%BF%98%E8%A6%81%E5%90%83.gif) |
 | `09-0815` | <img src="09_0815_%E6%9C%89%E7%A7%8D%E5%8D%95%E6%8C%91.gif" width="130" alt="有种单挑"> | **有种单挑** | GIF · 21帧<br>250×250 · 443.2 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/003CuteBoy_%E5%8F%AF%E7%88%B1%E7%94%B7%E5%AD%A9%E7%BA%B8%F0%9F%91%B6BQB/%E5%8F%AF%E7%88%B1%E7%94%B7%E5%AD%A9%E7%BA%B800012-%E6%9C%89%E7%A7%8D%E5%8D%95%E6%8C%91.gif) |
 
-## 趣味反差小动图 (36)
+## 趣味反差小动图 (35)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -1073,7 +1062,6 @@
 | `09-0971` | <img src="09_0971_dot_naiwa_2006.gif" width="130" alt="dot naiwa 2006"> | **dot naiwa 2006** | GIF · 6帧<br>192×208 · 38.2 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-shu/dot-naiwa-2006.gif) |
 | `09-0975` | <img src="09_0975_dot_naiwa_0344.gif" width="130" alt="dot naiwa 0344"> | **dot naiwa 0344** | GIF · 6帧<br>192×208 · 41.6 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-wa/dot-naiwa-0344.gif) |
 | `09-0979` | <img src="09_0979_dot_naiwa_0329.gif" width="130" alt="dot naiwa 0329"> | **dot naiwa 0329** | GIF · 5帧<br>192×208 · 42.4 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-wa/dot-naiwa-0329.gif) |
-| `09-0983` | <img src="09_0983_dot_naiwa_1997.gif" width="130" alt="dot naiwa 1997"> | **dot naiwa 1997** | GIF · 6帧<br>192×208 · 43.0 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-dan/dot-naiwa-1997.gif) |
 | `09-0987` | <img src="09_0987_dot_naiwa_0334.gif" width="130" alt="dot naiwa 0334"> | **dot naiwa 0334** | GIF · 8帧<br>192×208 · 44.9 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-wa/dot-naiwa-0334.gif) |
 | `09-0991` | <img src="09_0991_dot_naiwa_1999.gif" width="130" alt="dot naiwa 1999"> | **dot naiwa 1999** | GIF · 6帧<br>192×208 · 45.3 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-dan/dot-naiwa-1999.gif) |
 | `09-0995` | <img src="09_0995_dot_naiwa_0346.gif" width="130" alt="dot naiwa 0346"> | **dot naiwa 0346** | GIF · 8帧<br>192×208 · 45.3 KB | [fisher-byte/NaiwaHub](https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-wa/dot-naiwa-0346.gif) |

@@ -2,8 +2,8 @@
 
 > 改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。
 
-- **总数**：151 张（其中动态 GIF：**19**，静态图：**132**）
-- **带对应文字**：151 张
+- **总数**：150 张（其中动态 GIF：**19**，静态图：**131**）
+- **带对应文字**：150 张
 - [← 返回仓库首页](../../README.md) · [📝 全库文字速查表](../../data/text-index.md)
 
 ## 上班日常 (23)
@@ -68,7 +68,7 @@
 | `07-035` | <img src="07_035_%E7%9C%9F%E7%BE%A1%E6%85%95%E4%BD%A0%E4%BB%AC%E4%B8%8D%E7%94%A8%E4%B8%8A%E7%8F%AD.jpg" width="130" alt="真羡慕你们不用上班"> | **真羡慕你们不用上班** | JPEG<br>300×300 · 20.0 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E6%90%AC%E7%A0%96/%E7%9C%9F%E7%BE%A1%E6%85%95%E4%BD%A0%E4%BB%AC%E4%B8%8D%E7%94%A8%E4%B8%8A%E7%8F%AD.jpg) |
 | `07-036` | <img src="07_036_%E8%A7%81%E9%AC%BC_%E9%9A%BE%E9%81%93%E8%BF%99%E5%B8%AE%E4%BA%BA%E9%83%BD%E4%B8%8D%E7%94%A8%E6%90%AC%E7%A0%96%E7%9A%84%E5%90%97.jpg" width="130" alt="见鬼，难道这帮人都不用搬砖的吗"> | **见鬼，难道这帮人都不用搬砖的吗** | JPEG<br>720×730 · 67.8 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E6%90%AC%E7%A0%96/%E8%A7%81%E9%AC%BC%EF%BC%8C%E9%9A%BE%E9%81%93%E8%BF%99%E5%B8%AE%E4%BA%BA%E9%83%BD%E4%B8%8D%E7%94%A8%E6%90%AC%E7%A0%96%E7%9A%84%E5%90%97.jpg) |
 
-## 技术人与AI梗图 (42)
+## 技术人与AI梗图 (41)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -100,7 +100,6 @@
 | `07-092` | <img src="07_092_%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86%E8%AF%B4%E8%AE%A9App%E6%A0%B9%E6%8D%AE%E7%94%A8%E6%88%B7%E7%A7%83%E9%A1%B6%E7%A8%8B%E5%BA%A6%E6%9D%A5%E6%8E%A7%E5%88%B6%E6%89%8B%E6%9C%BA%E5%88%98%E6%B5%B7.jpg" width="130" alt="产品经理说让App根据用户秃顶程度来控制手机刘海"> | **产品经理说让App根据用户秃顶程度来控制手机刘海** | JPEG<br>286×280 · 9.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800009-%E4%BA%A7%E5%93%81%E7%BB%8F%E7%90%86%E8%AF%B4%E8%AE%A9App%E6%A0%B9%E6%8D%AE%E7%94%A8%E6%88%B7%E7%A7%83%E9%A1%B6%E7%A8%8B%E5%BA%A6%E6%9D%A5%E6%8E%A7%E5%88%B6%E6%89%8B%E6%9C%BA%E5%88%98%E6%B5%B7.jpg) |
 | `07-093` | <img src="07_093_%E5%AF%B9%E6%96%B9%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E5%B9%B6%E5%90%91%E4%BD%A0%E6%8A%9B%E5%87%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E5%BC%82%E5%B8%B8.jpg" width="130" alt="对方不想和你说话并向你抛出了一个异常"> | **对方不想和你说话并向你抛出了一个异常** | JPEG<br>380×314 · 11.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800010-%E5%AF%B9%E6%96%B9%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E5%B9%B6%E5%90%91%E4%BD%A0%E6%8A%9B%E5%87%BA%E4%BA%86%E4%B8%80%E4%B8%AA%E5%BC%82%E5%B8%B8.jpg) |
 | `07-094` | <img src="07_094_%E7%AD%89%E6%88%91%E5%86%99%E5%AE%8C%E4%BA%86%E4%BB%A3%E7%A0%81%E6%88%91%E4%B9%9F%E8%A6%81%E5%92%8C%E4%BD%A0%E4%BB%AC%E4%B8%80%E8%B5%B7%E7%8E%A9.png" width="130" alt="等我写完了代码我也要和你们一起玩"> | **等我写完了代码我也要和你们一起玩** | PNG<br>143×160 · 8.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800011-%E7%AD%89%E6%88%91%E5%86%99%E5%AE%8C%E4%BA%86%E4%BB%A3%E7%A0%81%E6%88%91%E4%B9%9F%E8%A6%81%E5%92%8C%E4%BD%A0%E4%BB%AC%E4%B8%80%E8%B5%B7%E7%8E%A9.png) |
-| `07-095` | <img src="07_095_%E4%BD%A0%E5%88%AB%E6%80%A5%E7%AD%89%E6%88%91%E5%89%AA%E5%AE%8C%E8%BF%99%E4%B8%AA%E5%A4%B4%E5%8F%91%E5%86%8D%E4%BF%AEBUG.jpg" width="130" alt="你别急等我剪完这个头发再修BUG"> | **你别急等我剪完这个头发再修BUG** | JPEG<br>235×215 · 5.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800019-%E4%BD%A0%E5%88%AB%E6%80%A5%E7%AD%89%E6%88%91%E5%89%AA%E5%AE%8C%E8%BF%99%E4%B8%AA%E5%A4%B4%E5%8F%91%E5%86%8D%E4%BF%AEBUG.jpg) |
 | `07-096` | <img src="07_096_%E5%AF%B9%E6%96%B9%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E5%B9%B6%E5%90%91%E4%BD%A0%E6%89%94%E4%BA%86%E4%B8%80%E5%A0%86BUG.jpg" width="130" alt="对方不想和你说话并向你扔了一堆BUG"> | **对方不想和你说话并向你扔了一堆BUG** | JPEG<br>200×200 · 5.5 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800020-%E5%AF%B9%E6%96%B9%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E5%B9%B6%E5%90%91%E4%BD%A0%E6%89%94%E4%BA%86%E4%B8%80%E5%A0%86BUG.jpg) |
 | `07-097` | <img src="07_097_%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E7%9D%80%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E5%B0%B1%E6%98%AF%E5%A4%B4%E5%86%B7.jpg" width="130" alt="计算机学着挺有意思的就是头冷"> | **计算机学着挺有意思的就是头冷** | JPEG<br>251×258 · 6.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800021-%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%AD%A6%E7%9D%80%E6%8C%BA%E6%9C%89%E6%84%8F%E6%80%9D%E7%9A%84%E5%B0%B1%E6%98%AF%E5%A4%B4%E5%86%B7.png) |
 | `07-098` | <img src="07_098_%E5%97%A8%E5%97%A8%E9%86%92%E9%86%92%E6%94%B9%E8%AF%A5%E5%86%99%E4%BB%A3%E7%A0%81%E4%BA%86.jpg" width="130" alt="嗨嗨醒醒改该写代码了"> | **嗨嗨醒醒改该写代码了** | JPEG<br>212×219 · 5.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800022-%E5%97%A8%E5%97%A8%E9%86%92%E9%86%92%E6%94%B9%E8%AF%A5%E5%86%99%E4%BB%A3%E7%A0%81%E4%BA%86.jpg) |

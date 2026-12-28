@@ -40,3 +40,19 @@ python3 scripts/pick_for_edit.py --list-beats
   - `medium`：社区开源通用梗图/萌宠/贴纸，常规娱乐自媒体友好；
   - `high`：影视剧截图（武林外传/甄嬛传）、知名动漫 IP（猫和老鼠/哆啦A梦/皮卡丘/海绵宝宝等）与流行文化音效切片，**接商单或海外变现视频请加 `--no-high-copyright` 自动过滤**。
 - **防复读机制**：同一条视频剪辑过程中，将已插入时间线的素材 ID 传给 `--exclude-ids`，确保同一视频内绝不重复出现同一张表情包或音效。
+
+## 4. 后续持续扩充去重规范（`scripts/dedup.py` + `data/dedup-index.json`）
+
+仓库已建立永久指纹库 `data/dedup-index.json`（记录每个素材的 `SHA-256` 字节哈希 + `256-bit` 双帧感知哈希 `dHash` + 来源键）。后续每次搜集新批次素材时：
+
+```bash
+# 1. 入库前预检：对比新素材目录与永久指纹库，提前揪出字节重复与重编码近似重复
+python3 scripts/dedup.py --check /path/to/new_batch_folder
+
+# 2. 全库体检（只读，不删文件）
+python3 scripts/dedup.py --audit --max-hamming 20
+
+# 3. 执行 3 轮去重（精确 SHA-256 + 256位双帧感知近似 + 动图的静态缩略图冗余副本）并刷新指纹库
+python3 scripts/dedup.py --apply --max-hamming 20
+```
+

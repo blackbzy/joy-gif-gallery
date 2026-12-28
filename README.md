@@ -4,10 +4,10 @@
 
 ## 📊 仓库概览
 
-- 🖼️ **总收录数**：**2991** 张（全部经 Pillow 解码校验 & SHA-256 去重）
-- 🎞️ **动态 GIF**：**1837** 张 · **静态图片**：**1154** 张
-- 💬 **带对应文字/配文**：**2655** 张（88.8%）
-- 📦 **总体积**：**711.7 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
+- 🖼️ **总收录数**：**2964** 张（全部经 Pillow 解码校验 & SHA-256 去重）
+- 🎞️ **动态 GIF**：**1818** 张 · **静态图片**：**1146** 张
+- 💬 **带对应文字/配文**：**2645** 张（89.2%）
+- 📦 **总体积**：**711.3 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
 - 🗂️ **分类数量**：**9** 大主题分类
 
 ## 🗂️ 分类导航
@@ -16,13 +16,13 @@
 |---|---|---:|---:|---:|---|
 | [`media/01-cats`](media/01-cats/README.md) | 🐱 **喵星人行为与可爱猫咪** | 273 | 66 | 273 | 沙雕猫行为、震惊猫、呆萌流口水猫、我是小猫带字梗图与经典猫咪动图。 |
 | [`media/02-dogs`](media/02-dogs/README.md) | 🐶 **汪星人与傻狗日常** | 102 | 44 | 84 | 扭屁股、没眼看、玩水小狗、柴犬/柯基名场面与带字单身狗表情包。 |
-| [`media/03-pandas-and-animals`](media/03-pandas-and-animals/README.md) | 🐼 **熊猫与动物园萌物** | 342 | 101 | 294 | 真·大熊猫滚滚动图与萌照、沙雕企鹅、开心鸭、魔性鹦鹉兄弟、仓鼠/青蛙/负鼠/鸽子等。 |
+| [`media/03-pandas-and-animals`](media/03-pandas-and-animals/README.md) | 🐼 **熊猫与动物园萌物** | 335 | 101 | 287 | 真·大熊猫滚滚动图与萌照、沙雕企鹅、开心鸭、魔性鹦鹉兄弟、仓鼠/青蛙/负鼠/鸽子等。 |
 | [`media/04-cute-and-wholesome`](media/04-cute-and-wholesome/README.md) | 🌸 **单纯可爱与治愈瞬间** | 353 | 254 | 353 | 大肥鱼中文动态表情包、熊本熊、猫和老鼠、皮卡丘、哆啦A梦、芙莉莲与治愈系萌图。 |
-| [`media/05-funny-reactions`](media/05-funny-reactions/README.md) | 😂 **会心一笑 · 搞笑反应 GIF** | 236 | 221 | 146 | 拍手叫好、瞳孔地震、满头问号、开心起飞、影视名场面与聊天斗图万能反应动图。 |
+| [`media/05-funny-reactions`](media/05-funny-reactions/README.md) | 😂 **会心一笑 · 搞笑反应 GIF** | 229 | 214 | 146 | 拍手叫好、瞳孔地震、满头问号、开心起飞、影视名场面与聊天斗图万能反应动图。 |
 | [`media/06-chinese-memes-with-text`](media/06-chinese-memes-with-text/README.md) | 💬 **带字神图 · 中文会心一笑表情包** | 353 | 114 | 348 | 神回复、花式夸夸、躺平咸鱼、灵魂反问、礼貌敷衍、群聊互动——每张都有精准对应文字。 |
-| [`media/07-programmer-and-work`](media/07-programmer-and-work/README.md) | 💻 **打工人与程序员会心一笑** | 151 | 19 | 151 | 改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。 |
+| [`media/07-programmer-and-work`](media/07-programmer-and-work/README.md) | 💻 **打工人与程序员会心一笑** | 150 | 19 | 150 | 改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。 |
 | [`media/08-chinese-classics-and-life`](media/08-chinese-classics-and-life/README.md) | 🏮 **国产经典与中式日常名场面** | 169 | 6 | 169 | 武林外传同福客栈、甄嬛传、葫芦兄弟、春节拜年、打电话与干饭魔改表情——中式网友秒懂的会心一笑。 |
-| [`media/09-life-twist-and-comedy-gifs`](media/09-life-twist-and-comedy-gifs/README.md) | 🎭 **生活反差与沙雕搞笑 GIF** | 1012 | 1012 | 837 | 100% 纯动态 GIF！假笑尴尬、神转折反转、沙雕动物拟人、中式熊猫头吐槽、魔性戏精与爆笑名场面。 |
+| [`media/09-life-twist-and-comedy-gifs`](media/09-life-twist-and-comedy-gifs/README.md) | 🎭 **生活反差与沙雕搞笑 GIF** | 1000 | 1000 | 835 | 100% 纯动态 GIF！假笑尴尬、神转折反转、沙雕动物拟人、中式熊猫头吐槽、魔性戏精与爆笑名场面。 |
 
 ## ✨ 精选一览
 
@@ -86,9 +86,9 @@ python3 scripts/pick_for_edit.py --beat cute --alpha --no-high-copyright --with-
 
 | 来源仓库 | 收录数量 |
 |---|---:|
-| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 1297 |
-| [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 579 |
-| [`zeenaz/Zeena-s-Meme-Collections`](https://github.com/zeenaz/Zeena-s-Meme-Collections) | 229 |
+| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 1274 |
+| [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 578 |
+| [`zeenaz/Zeena-s-Meme-Collections`](https://github.com/zeenaz/Zeena-s-Meme-Collections) | 227 |
 | [`milsyobtaf/gifs`](https://github.com/milsyobtaf/gifs) | 158 |
 | [`hhff/reaction`](https://github.com/hhff/reaction) | 120 |
 | [`mohiwalla/memes`](https://github.com/mohiwalla/memes) | 107 |
@@ -97,7 +97,7 @@ python3 scripts/pick_for_edit.py --beat cute --alpha --no-high-copyright --with-
 | [`Zingzy/panda-api`](https://github.com/Zingzy/panda-api) | 66 |
 | [`fangfuzha/naraka-emojis`](https://github.com/fangfuzha/naraka-emojis) | 65 |
 | [`yunline/LittleCatMemeCollection`](https://github.com/yunline/LittleCatMemeCollection) | 38 |
-| [`fisher-byte/NaiwaHub`](https://github.com/fisher-byte/NaiwaHub) | 36 |
+| [`fisher-byte/NaiwaHub`](https://github.com/fisher-byte/NaiwaHub) | 35 |
 | [`shehap0/Drooling-Cats`](https://github.com/shehap0/Drooling-Cats) | 25 |
 | [`MastooraTurkmen/cats-memes`](https://github.com/MastooraTurkmen/cats-memes) | 24 |
 | [`SamuNatsu/suzume-stickers`](https://github.com/SamuNatsu/suzume-stickers) | 23 |

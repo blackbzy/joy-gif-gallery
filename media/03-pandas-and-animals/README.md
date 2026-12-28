@@ -2,21 +2,17 @@
 
 > 真·大熊猫滚滚动图与萌照、沙雕企鹅、开心鸭、魔性鹦鹉兄弟、仓鼠/青蛙/负鼠/鸽子等。
 
-- **总数**：342 张（其中动态 GIF：**101**，静态图：**241**）
-- **带对应文字**：294 张
+- **总数**：335 张（其中动态 GIF：**101**，静态图：**234**）
+- **带对应文字**：287 张
 - [← 返回仓库首页](../../README.md) · [📝 全库文字速查表](../../data/text-index.md)
 
-## 开心鸭鸭 (45)
+## 开心鸭鸭 (40)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
-| `03-001` | <img src="03_001_%E7%BF%BB%E8%BD%A6%E4%BA%86%E9%B8%AD.gif" width="130" alt="翻车了鸭"> | **翻车了鸭** | GIF<br>240×240 · 23.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD0000013-%E7%BF%BB%E8%BD%A6%E4%BA%86%E9%B8%AD.gif) |
-| `03-002` | <img src="03_002_%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BF%83%E9%B8%AD.gif" width="130" alt="今天也要开心鸭"> | **今天也要开心鸭** | GIF<br>240×240 · 21.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00002-%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BF%83%E9%B8%AD.gif) |
 | `03-003` | <img src="03_003_%E5%90%83%E5%A4%AA%E6%92%91%E4%BA%86%E9%B8%AD.gif" width="130" alt="吃太撑了鸭"> | **吃太撑了鸭** | GIF<br>240×240 · 23.8 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00003-%E5%90%83%E5%A4%AA%E6%92%91%E4%BA%86%E9%B8%AD.gif) |
-| `03-004` | <img src="03_004_%E4%BD%A0%E5%9C%A8%E5%B9%B2%E5%98%9B%E9%B8%AD.gif" width="130" alt="你在干嘛鸭"> | **你在干嘛鸭** | GIF<br>240×240 · 22.5 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00004-%E4%BD%A0%E5%9C%A8%E5%B9%B2%E5%98%9B%E9%B8%AD.gif) |
 | `03-005` | <img src="03_005_%E5%B8%A6%E6%88%91%E7%8E%A9%E9%B8%AD.gif" width="130" alt="带我玩鸭"> | **带我玩鸭** | GIF<br>240×240 · 24.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00005-%E5%B8%A6%E6%88%91%E7%8E%A9%E9%B8%AD.gif) |
 | `03-006` | <img src="03_006_%E4%BA%B2%E6%88%91%E4%B8%80%E5%8F%A3%E9%B8%AD.gif" width="130" alt="亲我一口鸭"> | **亲我一口鸭** | GIF<br>240×240 · 31.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00006-%E4%BA%B2%E6%88%91%E4%B8%80%E5%8F%A3%E9%B8%AD.gif) |
-| `03-007` | <img src="03_007_%E5%88%9A%E4%B8%8B%E7%8F%AD%E9%B8%AD.gif" width="130" alt="刚下班鸭"> | **刚下班鸭** | GIF<br>240×240 · 25.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00007-%E5%88%9A%E4%B8%8B%E7%8F%AD%E9%B8%AD.gif) |
 | `03-008` | <img src="03_008_%E6%9D%A5%E8%87%AA%E5%BA%95%E5%B1%82%E7%9A%84%E4%BB%B0%E6%9C%9B.jpg" width="130" alt="来自底层的仰望"> | **来自底层的仰望** | JPEG<br>900×898 · 87.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00002-%E6%9D%A5%E8%87%AA%E5%BA%95%E5%B1%82%E7%9A%84%E4%BB%B0%E6%9C%9B.jpg) |
 | `03-009` | <img src="03_009_%E6%9A%97%E4%B8%AD%E8%A7%82%E5%AF%9F%E9%B8%AD.jpg" width="130" alt="暗中观察鸭"> | **暗中观察鸭** | JPEG<br>768×768 · 44.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00003-%E6%9A%97%E4%B8%AD%E8%A7%82%E5%AF%9F%E9%B8%AD.jpg) |
 | `03-010` | <img src="03_010_%E6%88%91%E8%BF%99%E4%B8%80%E9%B8%AD%E7%BF%85%E4%B8%8B%E5%8E%BB%E4%BD%A0%E5%8F%AF%E8%83%BD%E4%BC%9A%E6%AD%BB.jpg" width="130" alt="我这一鸭翅下去你可能会死"> | **我这一鸭翅下去你可能会死** | JPEG<br>554×554 · 28.2 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00007-%E6%88%91%E8%BF%99%E4%B8%80%E9%B8%AD%E7%BF%85%E4%B8%8B%E5%8E%BB%E4%BD%A0%E5%8F%AF%E8%83%BD%E4%BC%9A%E6%AD%BB.jpg) |
@@ -31,7 +27,6 @@
 | `03-019` | <img src="03_019_%E4%BC%98%E9%9B%85%E9%B8%AD.jpg" width="130" alt="优雅鸭"> | **优雅鸭** | JPEG<br>690×690 · 39.9 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00023-%E4%BC%98%E9%9B%85%E9%B8%AD.jpg) |
 | `03-020` | <img src="03_020_%E5%A4%9A%E5%B9%B4%E7%9A%84%E7%A7%AF%E8%93%84.jpg" width="130" alt="多年的积蓄"> | **多年的积蓄** | JPEG<br>900×900 · 39.5 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00026-%E5%A4%9A%E5%B9%B4%E7%9A%84%E7%A7%AF%E8%93%84.jpg) |
 | `03-021` | <img src="03_021_%E4%BD%A0%E8%AF%B4%E6%88%91%E6%98%AF%E4%B8%8D%E6%98%AF%E4%BD%A0%E7%9A%84%E5%B0%8F%E5%8F%AF%E7%88%B1.jpg" width="130" alt="你说我是不是你的小可爱"> | **你说我是不是你的小可爱** | JPEG<br>620×620 · 24.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00027-%E4%BD%A0%E8%AF%B4%E6%88%91%E6%98%AF%E4%B8%8D%E6%98%AF%E4%BD%A0%E7%9A%84%E5%B0%8F%E5%8F%AF%E7%88%B1.jpg) |
-| `03-022` | <img src="03_022_%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BF%83%E9%B8%AD.jpg" width="130" alt="今天也要开心鸭"> | **今天也要开心鸭** | JPEG<br>730×729 · 37.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00030-%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BF%83%E9%B8%AD.jpg) |
 | `03-189` | <img src="03_189_%E4%BB%8A%E5%A4%A9%E4%B8%8D%E6%83%B3%E5%8A%A0%E6%B2%B9%E9%B8%AD.jpg" width="130" alt="今天不想加油鸭"> | **今天不想加油鸭** | JPEG<br>120×120 · 4.3 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00001-%E4%BB%8A%E5%A4%A9%E4%B8%8D%E6%83%B3%E5%8A%A0%E6%B2%B9%E9%B8%AD.jpg) |
 | `03-190` | <img src="03_190_%E5%86%B2%E9%B8%AD.jpg" width="130" alt="冲鸭"> | **冲鸭** | JPEG<br>120×120 · 4.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00012-%E5%86%B2%E9%B8%AD.jpg) |
 | `03-191` | <img src="03_191_%E5%BC%80%E5%BF%83%E5%88%B0%E9%A3%9E%E8%B5%B7.jpg" width="130" alt="开心到飞起"> | **开心到飞起** | JPEG<br>240×240 · 10.7 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00004-%E5%BC%80%E5%BF%83%E5%88%B0%E9%A3%9E%E8%B5%B7.jpg) |
@@ -233,7 +228,7 @@
 | `03-144` | <img src="03_144_%E5%87%86%E6%97%B6%E5%8F%82%E5%8A%A0%E5%A5%BD%E7%9A%84%E6%88%91%E4%B8%80%E5%AE%9A%E6%9D%A5_%E8%AF%B4%E5%A5%BD%E4%BA%86%E5%93%9F%E4%B8%8D%E6%9D%A5%E4%B8%8D%E6%98%AF%E4%BA%BA.png" width="130" alt="准时参加好的我一定来 说好了哟不来不是人"> | **准时参加好的我一定来 说好了哟不来不是人** | PNG<br>475×640 · 136.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/029Pigeon_%E9%B8%BD%E5%AD%90%F0%9F%95%8ABQB/%E9%B8%BD%E5%AD%9000014-%E5%87%86%E6%97%B6%E5%8F%82%E5%8A%A0%E5%A5%BD%E7%9A%84%E6%88%91%E4%B8%80%E5%AE%9A%E6%9D%A5-%E8%AF%B4%E5%A5%BD%E4%BA%86%E5%93%9F%E4%B8%8D%E6%9D%A5%E4%B8%8D%E6%98%AF%E4%BA%BA.png) |
 | `03-145` | <img src="03_145_%E8%A6%81%E5%92%8C%E6%88%91%E4%B8%80%E8%B5%B7%E6%97%85%E8%A1%8C%E5%90%97.gif" width="130" alt="要和我一起旅行吗"> | **要和我一起旅行吗** | GIF · 29帧<br>242×240 · 224.6 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/065TravelFrog_%E6%97%85%E8%A1%8C%E9%9D%92%E8%9B%99%F0%9F%90%B8BQB/%E6%97%85%E8%A1%8C%E9%9D%92%E8%9B%9900002-%E8%A6%81%E5%92%8C%E6%88%91%E4%B8%80%E8%B5%B7%E6%97%85%E8%A1%8C%E5%90%97.gif) |
 
-## 魔性鹦鹉与鸭鸭鸽子 (92)
+## 魔性鹦鹉与鸭鸭鸽子 (91)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -276,7 +271,6 @@
 | `03-244` | <img src="03_244_%E5%93%8E%E9%B8%AD.jpg" width="130" alt="哎鸭"> | **哎鸭** | JPEG<br>690×690 · 43.8 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%AD%E5%AD%90/%E5%93%8E%E9%B8%AD.jpg) |
 | `03-245` | <img src="03_245_%E5%98%8E%E5%98%8E%E5%98%8E%E5%98%8E%E5%98%8E%E5%98%8E.jpg" width="130" alt="嘎嘎嘎嘎嘎嘎"> | **嘎嘎嘎嘎嘎嘎** | JPEG<br>1018×960 · 155.4 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%AD%E5%AD%90/%E5%98%8E%E5%98%8E%E5%98%8E%E5%98%8E%E5%98%8E%E5%98%8E.jpg) |
 | `03-246` | <img src="03_246_%E6%88%91%E7%9A%84%E9%A9%AC%E9%B8%AD.jpg" width="130" alt="我的马鸭"> | **我的马鸭** | JPEG<br>387×387 · 21.0 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%AD%E5%AD%90/%E6%88%91%E7%9A%84%E9%A9%AC%E9%B8%AD.jpg) |
-| `03-247` | <img src="03_247_%E8%A2%AB%E7%8E%B0%E5%AE%9E%E9%B8%AD%E5%9E%AE.jpg" width="130" alt="被现实鸭垮"> | **被现实鸭垮** | JPEG<br>360×360 · 10.8 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%AD%E5%AD%90/%E8%A2%AB%E7%8E%B0%E5%AE%9E%E9%B8%AD%E5%9E%AE.jpg) |
 | `03-248` | <img src="03_248_%E9%86%92%E4%B8%80%E9%86%92.jpg" width="130" alt="醒一醒"> | **醒一醒** | JPEG<br>700×455 · 25.9 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%AD%E5%AD%90/%E9%86%92%E4%B8%80%E9%86%92.jpg) |
 | `03-249` | <img src="03_249_%E4%B8%80%E5%AE%9A%E5%8E%BB%E4%B8%80%E5%AE%9A%E5%8E%BB.jpg" width="130" alt="一定去一定去"> | **一定去一定去** | JPEG<br>400×377 · 18.0 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%BD%E5%AD%90/%E4%B8%80%E5%AE%9A%E5%8E%BB%E4%B8%80%E5%AE%9A%E5%8E%BB.jpg) |
 | `03-250` | <img src="03_250_%E4%B8%8D%E7%9D%80%E6%80%A5_%E4%B8%8D%E7%9D%80%E6%80%A5.jpg" width="130" alt="不着急，不着急"> | **不着急，不着急** | JPEG<br>440×331 · 18.5 KB | [getActivity/EmojiPackage](https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%BD%E5%AD%90/%E4%B8%8D%E7%9D%80%E6%80%A5%EF%BC%8C%E4%B8%8D%E7%9D%80%E6%80%A5.jpg) |
@@ -374,7 +368,7 @@
 | `03-231` | <img src="03_231_%E6%94%B6%E5%88%B0%E5%8A%9E%E4%B8%8D%E5%88%B0.png" width="130" alt="收到办不到"> | **收到办不到** | PNG<br>586×562 · 92.5 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/109_Opossum_%E8%B4%9F%E9%BC%A0_BQB/%E8%B4%9F%E9%BC%A000002-%E6%94%B6%E5%88%B0%E5%8A%9E%E4%B8%8D%E5%88%B0.png) |
 | `03-232` | <img src="03_232_%E6%85%A2%E6%85%A2%E6%80%A5%E4%B8%8D%E8%A6%81%E6%9D%A5.png" width="130" alt="慢慢急不要来"> | **慢慢急不要来** | PNG<br>546×562 · 85.2 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/109_Opossum_%E8%B4%9F%E9%BC%A0_BQB/%E8%B4%9F%E9%BC%A000003-%E6%85%A2%E6%85%A2%E6%80%A5%E4%B8%8D%E8%A6%81%E6%9D%A5.png) |
 
-## 小幺鸡萌动 (9)
+## 小幺鸡萌动 (8)
 
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
@@ -384,6 +378,5 @@
 | `03-303` | <img src="03_303_Chicken00052.gif" width="130" alt="Chicken00052"> | **Chicken00052** | GIF · 3帧<br>240×229 · 27.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/Chicken00052.gif) |
 | `03-304` | <img src="03_304_webwxgetmsgimg_13.gif" width="130" alt="webwxgetmsgimg 13"> | **webwxgetmsgimg 13** | GIF · 6帧<br>80×80 · 10.4 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/webwxgetmsgimg-13.gif) |
 | `03-306` | <img src="03_306_Chicken00036.jpg" width="130" alt="Chicken00036"> | **Chicken00036** | JPEG<br>198×186 · 4.0 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/Chicken00036.jpg) |
-| `03-307` | <img src="03_307_webwxgetmsgimg_1.jpg" width="130" alt="webwxgetmsgimg 1"> | **webwxgetmsgimg 1** | JPEG<br>440×440 · 17.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/webwxgetmsgimg-1.jpg) |
 | `03-308` | <img src="03_308_webwxgetmsgimg_2.jpg" width="130" alt="webwxgetmsgimg 2"> | **webwxgetmsgimg 2** | JPEG<br>440×440 · 17.1 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/webwxgetmsgimg-2.jpg) |
 | `03-309` | <img src="03_309_webwxgetmsgimg.jpg" width="130" alt="webwxgetmsgimg"> | **webwxgetmsgimg** | JPEG<br>440×440 · 16.8 KB | [zhaoolee/ChineseBQB](https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/webwxgetmsgimg.jpg) |

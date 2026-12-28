@@ -1,15 +1,15 @@
 {
   "name": "joy-gif-gallery",
   "description": "精选好玩、会心一笑、动物行为与单纯可爱 GIF/图片合集（含分类与文字对应索引）",
-  "generated_at": "2026-12-28T00:52:12Z",
+  "generated_at": "2026-12-28T00:57:53Z",
   "stats": {
-    "total": 2991,
-    "gifs": 1962,
-    "animated_gifs": 1837,
-    "static_images": 1029,
-    "with_text": 2655,
-    "total_size_bytes": 746248312,
-    "total_size_mb": 711.68
+    "total": 2964,
+    "gifs": 1939,
+    "animated_gifs": 1818,
+    "static_images": 1025,
+    "with_text": 2645,
+    "total_size_bytes": 745827915,
+    "total_size_mb": 711.28
   },
   "categories": {
     "01-cats": {
@@ -35,9 +35,9 @@
       "title": "熊猫与动物园萌物",
       "en_title": "Pandas & Adorable Animals",
       "desc": "真·大熊猫滚滚动图与萌照、沙雕企鹅、开心鸭、魔性鹦鹉兄弟、仓鼠/青蛙/负鼠/鸽子等。",
-      "count": 342,
+      "count": 335,
       "animated_count": 101,
-      "with_text_count": 294
+      "with_text_count": 287
     },
     "04-cute-and-wholesome": {
       "emoji": "🌸",
@@ -53,8 +53,8 @@
       "title": "会心一笑 · 搞笑反应 GIF",
       "en_title": "Funny Reaction GIFs",
       "desc": "拍手叫好、瞳孔地震、满头问号、开心起飞、影视名场面与聊天斗图万能反应动图。",
-      "count": 236,
-      "animated_count": 221,
+      "count": 229,
+      "animated_count": 214,
       "with_text_count": 146
     },
     "06-chinese-memes-with-text": {
@@ -71,9 +71,9 @@
       "title": "打工人与程序员会心一笑",
       "en_title": "Work, Coding & AI Humor",
       "desc": "改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。",
-      "count": 151,
+      "count": 150,
       "animated_count": 19,
-      "with_text_count": 151
+      "with_text_count": 150
     },
     "08-chinese-classics-and-life": {
       "emoji": "🏮",
@@ -89,9 +89,9 @@
       "title": "生活反差与沙雕搞笑 GIF",
       "en_title": "Life Contrast & Comedy GIFs",
       "desc": "100% 纯动态 GIF！假笑尴尬、神转折反转、沙雕动物拟人、中式熊猫头吐槽、魔性戏精与爆笑名场面。",
-      "count": 1012,
-      "animated_count": 1012,
-      "with_text_count": 837
+      "count": 1000,
+      "animated_count": 1000,
+      "with_text_count": 835
     }
   },
   "items": [
@@ -14295,81 +14295,6 @@
       ]
     },
     {
-      "id": "03-001",
-      "filename": "03_001_翻车了鸭.gif",
-      "path": "media/03-pandas-and-animals/03_001_翻车了鸭.gif",
-      "category": "03-pandas-and-animals",
-      "subcategory": "开心鸭鸭",
-      "media_type": "gif",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "GIF",
-      "width": 240,
-      "height": 240,
-      "size_bytes": 24491,
-      "text": "翻车了鸭",
-      "has_text": true,
-      "mood": "单纯可爱 / 搞笑",
-      "tags": [
-        "鸭子",
-        "开心鸭",
-        "duck"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "008HappyDuck_开心鸭🐥BQB/开心鸭0000013-翻车了鸭.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD0000013-%E7%BF%BB%E8%BD%A6%E4%BA%86%E9%B8%AD.gif",
-      "sha256": "b2a597f9685c036946e4c54a0c7db8d2357d74d60ee8e3180665997ceb1b5816",
-      "duration_sec": 0.0,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute",
-        "fail"
-      ]
-    },
-    {
-      "id": "03-002",
-      "filename": "03_002_今天也要开心鸭.gif",
-      "path": "media/03-pandas-and-animals/03_002_今天也要开心鸭.gif",
-      "category": "03-pandas-and-animals",
-      "subcategory": "开心鸭鸭",
-      "media_type": "gif",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "GIF",
-      "width": 240,
-      "height": 240,
-      "size_bytes": 22437,
-      "text": "今天也要开心鸭",
-      "has_text": true,
-      "mood": "单纯可爱 / 搞笑",
-      "tags": [
-        "鸭子",
-        "开心鸭",
-        "duck"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "008HappyDuck_开心鸭🐥BQB/开心鸭00002-今天也要开心鸭.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00002-%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BF%83%E9%B8%AD.gif",
-      "sha256": "378c5133d03fdef22e3e0290bfea84e18b29b16a87e61fae8b565436e59bd689",
-      "duration_sec": 0.0,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
       "id": "03-003",
       "filename": "03_003_吃太撑了鸭.gif",
       "path": "media/03-pandas-and-animals/03_003_吃太撑了鸭.gif",
@@ -14405,44 +14330,6 @@
         "laugh",
         "cute",
         "cozy"
-      ]
-    },
-    {
-      "id": "03-004",
-      "filename": "03_004_你在干嘛鸭.gif",
-      "path": "media/03-pandas-and-animals/03_004_你在干嘛鸭.gif",
-      "category": "03-pandas-and-animals",
-      "subcategory": "开心鸭鸭",
-      "media_type": "gif",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "GIF",
-      "width": 240,
-      "height": 240,
-      "size_bytes": 23079,
-      "text": "你在干嘛鸭",
-      "has_text": true,
-      "mood": "单纯可爱 / 搞笑",
-      "tags": [
-        "鸭子",
-        "开心鸭",
-        "duck"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "008HappyDuck_开心鸭🐥BQB/开心鸭00004-你在干嘛鸭.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00004-%E4%BD%A0%E5%9C%A8%E5%B9%B2%E5%98%9B%E9%B8%AD.gif",
-      "sha256": "fd9d1456bfcc0eb4f8fefade79596b874d1290dc30ad0d8173a9389103d7eca8",
-      "duration_sec": 0.0,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute",
-        "question"
       ]
     },
     {
@@ -14517,44 +14404,6 @@
       "beats": [
         "laugh",
         "cute"
-      ]
-    },
-    {
-      "id": "03-007",
-      "filename": "03_007_刚下班鸭.gif",
-      "path": "media/03-pandas-and-animals/03_007_刚下班鸭.gif",
-      "category": "03-pandas-and-animals",
-      "subcategory": "开心鸭鸭",
-      "media_type": "gif",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "GIF",
-      "width": 240,
-      "height": 240,
-      "size_bytes": 26301,
-      "text": "刚下班鸭",
-      "has_text": true,
-      "mood": "单纯可爱 / 搞笑",
-      "tags": [
-        "鸭子",
-        "开心鸭",
-        "duck"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "008HappyDuck_开心鸭🐥BQB/开心鸭00007-刚下班鸭.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/008HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%AD%F0%9F%90%A5BQB/%E5%BC%80%E5%BF%83%E9%B8%AD00007-%E5%88%9A%E4%B8%8B%E7%8F%AD%E9%B8%AD.gif",
-      "sha256": "daadf8ef1649edfb021bdcb77bb44ab2cc8698a43d7454c68e174da19744ab6d",
-      "duration_sec": 0.0,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute",
-        "work"
       ]
     },
     {
@@ -15068,43 +14917,6 @@
       "source_path": "057HappyDuck_开心鸭BQB/开心鸭00027-你说我是不是你的小可爱.jpg",
       "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00027-%E4%BD%A0%E8%AF%B4%E6%88%91%E6%98%AF%E4%B8%8D%E6%98%AF%E4%BD%A0%E7%9A%84%E5%B0%8F%E5%8F%AF%E7%88%B1.jpg",
       "sha256": "214049b17cac1b992a5161bf8015b94cacbbd5f4ed2002ef05a88168810c3fc1",
-      "duration_sec": 0.0,
-      "resolution_tier": "hd",
-      "aspect_class": "square",
-      "has_alpha": false,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "pip",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
-      "id": "03-022",
-      "filename": "03_022_今天也要开心鸭.jpg",
-      "path": "media/03-pandas-and-animals/03_022_今天也要开心鸭.jpg",
-      "category": "03-pandas-and-animals",
-      "subcategory": "开心鸭鸭",
-      "media_type": "image",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "JPEG",
-      "width": 730,
-      "height": 729,
-      "size_bytes": 38335,
-      "text": "今天也要开心鸭",
-      "has_text": true,
-      "mood": "单纯可爱 / 搞笑",
-      "tags": [
-        "鸭子",
-        "开心鸭",
-        "duck"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "057HappyDuck_开心鸭BQB/开心鸭00030-今天也要开心鸭.jpg",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/057HappyDuck_%E5%BC%80%E5%BF%83%E9%B8%ADBQB/%E5%BC%80%E5%BF%83%E9%B8%AD00030-%E4%BB%8A%E5%A4%A9%E4%B9%9F%E8%A6%81%E5%BC%80%E5%BF%83%E9%B8%AD.jpg",
-      "sha256": "a7c4e8bd570c38f28d14a9101b603d0539365596954e5514cc03f433e41ce0c4",
       "duration_sec": 0.0,
       "resolution_tier": "hd",
       "aspect_class": "square",
@@ -23972,46 +23784,6 @@
       ]
     },
     {
-      "id": "03-247",
-      "filename": "03_247_被现实鸭垮.jpg",
-      "path": "media/03-pandas-and-animals/03_247_被现实鸭垮.jpg",
-      "category": "03-pandas-and-animals",
-      "subcategory": "魔性鹦鹉与鸭鸭鸽子",
-      "media_type": "image",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "JPEG",
-      "width": 360,
-      "height": 360,
-      "size_bytes": 11009,
-      "text": "被现实鸭垮",
-      "has_text": true,
-      "mood": "搞笑 / 带字动物",
-      "tags": [
-        "鹦鹉",
-        "鹦鹉兄弟",
-        "鸭子",
-        "鸽子",
-        "中文表情包"
-      ],
-      "source_repo": "getActivity/EmojiPackage",
-      "source_path": "鸭子/被现实鸭垮.jpg",
-      "source_url": "https://github.com/getActivity/EmojiPackage/blob/master/%E9%B8%AD%E5%AD%90/%E8%A2%AB%E7%8E%B0%E5%AE%9E%E9%B8%AD%E5%9E%AE.jpg",
-      "sha256": "604b8f6892e0ebb73d43a75c939c41f125f519b14eaf516ad0af343e28229da7",
-      "duration_sec": 0.0,
-      "resolution_tier": "medium",
-      "aspect_class": "square",
-      "has_alpha": false,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "pip",
-      "beats": [
-        "laugh",
-        "cute",
-        "bye_run"
-      ]
-    },
-    {
       "id": "03-248",
       "filename": "03_248_醒一醒.jpg",
       "path": "media/03-pandas-and-animals/03_248_醒一醒.jpg",
@@ -26361,44 +26133,6 @@
       "nle_compatible": true,
       "copyright_tier": "medium",
       "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
-      "id": "03-307",
-      "filename": "03_307_webwxgetmsgimg_1.jpg",
-      "path": "media/03-pandas-and-animals/03_307_webwxgetmsgimg_1.jpg",
-      "category": "03-pandas-and-animals",
-      "subcategory": "小幺鸡萌动",
-      "media_type": "image",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "JPEG",
-      "width": 440,
-      "height": 440,
-      "size_bytes": 17548,
-      "text": "webwxgetmsgimg 1",
-      "has_text": true,
-      "mood": "单纯可爱 / 搞笑",
-      "tags": [
-        "小幺鸡",
-        "鸡",
-        "可爱动物",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "026Chicken_小幺鸡🐔BQB/webwxgetmsgimg-1.jpg",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/026Chicken_%E5%B0%8F%E5%B9%BA%E9%B8%A1%F0%9F%90%94BQB/webwxgetmsgimg-1.jpg",
-      "sha256": "3d56344e35683573917301cdd16f98858e3adb37fd4cdca74d8467dd62de33ef",
-      "duration_sec": 0.0,
-      "resolution_tier": "medium",
-      "aspect_class": "square",
-      "has_alpha": false,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "pip",
       "beats": [
         "laugh",
         "cute"
@@ -48269,43 +48003,6 @@
       ]
     },
     {
-      "id": "05-181",
-      "filename": "05_181_dafc0abc.gif",
-      "path": "media/05-funny-reactions/05_181_dafc0abc.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "白色小人魔性动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 5524,
-      "text": "",
-      "has_text": false,
-      "mood": "会心一笑 / 中文动图",
-      "tags": [
-        "白色小人",
-        "动图",
-        "搞笑",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00412.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00412.gif",
-      "sha256": "dafc0abc00ee2d9dd2381dea26d5d42410fbf0171162014a58d228d523ea4208",
-      "duration_sec": 0.4,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
       "id": "05-182",
       "filename": "05_182_9d71f786.gif",
       "path": "media/05-funny-reactions/05_182_9d71f786.gif",
@@ -48343,43 +48040,6 @@
       ]
     },
     {
-      "id": "05-183",
-      "filename": "05_183_f34c4056.gif",
-      "path": "media/05-funny-reactions/05_183_f34c4056.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "白色小人魔性动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 9999,
-      "text": "",
-      "has_text": false,
-      "mood": "会心一笑 / 中文动图",
-      "tags": [
-        "白色小人",
-        "动图",
-        "搞笑",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00414.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00414.gif",
-      "sha256": "f34c4056b09371f3f7c9653785f4e294889c90d963d0d29b3428c0bb2b51e3b8",
-      "duration_sec": 0.2,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
       "id": "05-184",
       "filename": "05_184_1bd7d7f3.gif",
       "path": "media/05-funny-reactions/05_184_1bd7d7f3.gif",
@@ -48406,117 +48066,6 @@
       "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00415.gif",
       "sha256": "1bd7d7f3e33e3811f40f87cdc79c48e9d05eea185a0d6a3f2e68f9a9381a444f",
       "duration_sec": 0.2,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
-      "id": "05-185",
-      "filename": "05_185_8da757b1.gif",
-      "path": "media/05-funny-reactions/05_185_8da757b1.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "白色小人魔性动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 5588,
-      "text": "",
-      "has_text": false,
-      "mood": "会心一笑 / 中文动图",
-      "tags": [
-        "白色小人",
-        "动图",
-        "搞笑",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00416.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00416.gif",
-      "sha256": "8da757b1a07cbd9732fa8e657d9f07a26ffe1c900fea441111f654b96b0fd011",
-      "duration_sec": 0.5,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
-      "id": "05-186",
-      "filename": "05_186_8f492ff7.gif",
-      "path": "media/05-funny-reactions/05_186_8f492ff7.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "白色小人魔性动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 3,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 5822,
-      "text": "",
-      "has_text": false,
-      "mood": "会心一笑 / 中文动图",
-      "tags": [
-        "白色小人",
-        "动图",
-        "搞笑",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00417.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00417.gif",
-      "sha256": "8f492ff7f23d717c64f1552d736c403c7a6057a715e04dab4f3d1812018c1bc7",
-      "duration_sec": 0.4,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
-      "id": "05-187",
-      "filename": "05_187_9885e815.gif",
-      "path": "media/05-funny-reactions/05_187_9885e815.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "白色小人魔性动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 6254,
-      "text": "",
-      "has_text": false,
-      "mood": "会心一笑 / 中文动图",
-      "tags": [
-        "白色小人",
-        "动图",
-        "搞笑",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00418.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00418.gif",
-      "sha256": "9885e8156c3051333e3c9385cfa0d7e67f917e58e09e12c71adbfffd64e6cff3",
-      "duration_sec": 0.4,
       "resolution_tier": "sticker",
       "aspect_class": "square",
       "has_alpha": true,
@@ -48591,43 +48140,6 @@
       "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00420.gif",
       "sha256": "ab643d993b4c2aeb891782dec182bf8cbc4ce3c32ba209b24250214b2af40629",
       "duration_sec": 0.6,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
-      "id": "05-190",
-      "filename": "05_190_3947185c.gif",
-      "path": "media/05-funny-reactions/05_190_3947185c.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "白色小人魔性动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 5973,
-      "text": "",
-      "has_text": false,
-      "mood": "会心一笑 / 中文动图",
-      "tags": [
-        "白色小人",
-        "动图",
-        "搞笑",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00421.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00421.gif",
-      "sha256": "3947185ce8edb3b4e714e44d91fdc1798147617878bf915e991e16410ae5e702",
-      "duration_sec": 0.5,
       "resolution_tier": "sticker",
       "aspect_class": "square",
       "has_alpha": true,
@@ -49487,44 +48999,6 @@
       "source_path": "046WhatToWear_穿什么BQB/what_to_wear00014.gif",
       "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/046WhatToWear_%E7%A9%BF%E4%BB%80%E4%B9%88BQB/what_to_wear00014.gif",
       "sha256": "401f71c2a05ed9dfba916fff1cc7ee77eeb99af7468f41f711ee0f81c87a71ac",
-      "duration_sec": 0.16,
-      "resolution_tier": "medium",
-      "aspect_class": "portrait",
-      "has_alpha": false,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "pip",
-      "beats": [
-        "laugh",
-        "question"
-      ]
-    },
-    {
-      "id": "05-214",
-      "filename": "05_214_278ac425.gif",
-      "path": "media/05-funny-reactions/05_214_278ac425.gif",
-      "category": "05-funny-reactions",
-      "subcategory": "趣味日常动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "format": "GIF",
-      "width": 304,
-      "height": 394,
-      "size_bytes": 38230,
-      "text": "",
-      "has_text": false,
-      "mood": "搞笑 / 会心一笑",
-      "tags": [
-        "演奏",
-        "穿什么",
-        "动图",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "046WhatToWear_穿什么BQB/what_to_wear00015.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/046WhatToWear_%E7%A9%BF%E4%BB%80%E4%B9%88BQB/what_to_wear00015.gif",
-      "sha256": "278ac425e5533f63602e5388af32fccc8e65d953a500276f1b1543aaf08c96ef",
       "duration_sec": 0.16,
       "resolution_tier": "medium",
       "aspect_class": "portrait",
@@ -67263,44 +66737,6 @@
       "source_path": "024Programmer_程序员BQB/程序员00011-等我写完了代码我也要和你们一起玩.png",
       "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800011-%E7%AD%89%E6%88%91%E5%86%99%E5%AE%8C%E4%BA%86%E4%BB%A3%E7%A0%81%E6%88%91%E4%B9%9F%E8%A6%81%E5%92%8C%E4%BD%A0%E4%BB%AC%E4%B8%80%E8%B5%B7%E7%8E%A9.png",
       "sha256": "3a1211d097f2cc3b55f35a3f4cce15301c4b58d53d49daf25a205e1aa4c99032",
-      "duration_sec": 0.0,
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": false,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "work"
-      ]
-    },
-    {
-      "id": "07-095",
-      "filename": "07_095_你别急等我剪完这个头发再修BUG.jpg",
-      "path": "media/07-programmer-and-work/07_095_你别急等我剪完这个头发再修BUG.jpg",
-      "category": "07-programmer-and-work",
-      "subcategory": "技术人与AI梗图",
-      "media_type": "image",
-      "is_animated": false,
-      "n_frames": 1,
-      "format": "JPEG",
-      "width": 235,
-      "height": 215,
-      "size_bytes": 5519,
-      "text": "你别急等我剪完这个头发再修BUG",
-      "has_text": true,
-      "mood": "程序员共鸣 / 会心一笑",
-      "tags": [
-        "程序员",
-        "AI",
-        "代码",
-        "中文表情包"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "024Programmer_程序员BQB/程序员00019-你别急等我剪完这个头发再修BUG.jpg",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/024Programmer_%E7%A8%8B%E5%BA%8F%E5%91%98BQB/%E7%A8%8B%E5%BA%8F%E5%91%9800019-%E4%BD%A0%E5%88%AB%E6%80%A5%E7%AD%89%E6%88%91%E5%89%AA%E5%AE%8C%E8%BF%99%E4%B8%AA%E5%A4%B4%E5%8F%91%E5%86%8D%E4%BF%AEBUG.jpg",
-      "sha256": "f2a95486997b06f41f9c081c433eb20c3bcda18e4aeb956414e796da771b00cf",
       "duration_sec": 0.0,
       "resolution_tier": "sticker",
       "aspect_class": "square",
@@ -99840,45 +99276,6 @@
       ]
     },
     {
-      "id": "09-0627",
-      "filename": "09_0627_00f5d1e0.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0627_00f5d1e0.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 6,
-      "duration_sec": 2.0,
-      "format": "GIF",
-      "width": 300,
-      "height": 300,
-      "size_bytes": 5699,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00551.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00551.gif",
-      "sha256": "00f5d1e0ed2aeefa712053849aa8111c2ece83e6606c852d8cf7cc1578c0d04e",
-      "resolution_tier": "medium",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
       "id": "09-0628",
       "filename": "09_0628_6d14ee73.gif",
       "path": "media/09-life-twist-and-comedy-gifs/09_0628_6d14ee73.gif",
@@ -100264,45 +99661,6 @@
       ]
     },
     {
-      "id": "09-0638",
-      "filename": "09_0638_9871c3ee.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0638_9871c3ee.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "duration_sec": 1.0,
-      "format": "GIF",
-      "width": 240,
-      "height": 240,
-      "size_bytes": 5847,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00573.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00573.gif",
-      "sha256": "9871c3eecee3747391dfe7ee547e5d37e1f015787bc9d2ec8f98d9d4be412223",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
       "id": "09-0639",
       "filename": "09_0639_9f3557ae.gif",
       "path": "media/09-life-twist-and-comedy-gifs/09_0639_9f3557ae.gif",
@@ -100684,45 +100042,6 @@
       "recommended_placement": "corner_sticker",
       "beats": [
         "laugh"
-      ]
-    },
-    {
-      "id": "09-0649",
-      "filename": "09_0649_0bda4942.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0649_0bda4942.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 9,
-      "duration_sec": 0.9,
-      "format": "GIF",
-      "width": 300,
-      "height": 300,
-      "size_bytes": 6095,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00570.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00570.gif",
-      "sha256": "0bda49427bc474d4885abb0a6428f5611dd6ca8c0f64da49a299cbed50b9a79f",
-      "resolution_tier": "medium",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
       ]
     },
     {
@@ -103486,45 +102805,6 @@
       ]
     },
     {
-      "id": "09-0722",
-      "filename": "09_0722_9dec1db6.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0722_9dec1db6.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 9,
-      "duration_sec": 0.9,
-      "format": "GIF",
-      "width": 283,
-      "height": 283,
-      "size_bytes": 8232,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00575.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00575.gif",
-      "sha256": "9dec1db66201ad24e56f6aa06c4bf485b41a2e9e8a59223d467c54d499b0f69c",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
       "id": "09-0723",
       "filename": "09_0723_My_Meme_1314.gif",
       "path": "media/09-life-twist-and-comedy-gifs/09_0723_My_Meme_1314.gif",
@@ -104086,45 +103366,6 @@
       ]
     },
     {
-      "id": "09-0738",
-      "filename": "09_0738_23fa494d.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0738_23fa494d.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "duration_sec": 0.2,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 10347,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00433.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00433.gif",
-      "sha256": "23fa494d91a34431bc100675d228a04cadd2a84d2813d3b13ab00c13216cb7d9",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
       "id": "09-0739",
       "filename": "09_0739_My_Meme_1177.gif",
       "path": "media/09-life-twist-and-comedy-gifs/09_0739_My_Meme_1177.gif",
@@ -104311,45 +103552,6 @@
       ]
     },
     {
-      "id": "09-0744",
-      "filename": "09_0744_710ac346.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0744_710ac346.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "duration_sec": 0.4,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 10753,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00425.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00425.gif",
-      "sha256": "710ac34661eef7dc0acec2d134c73447838985f8d8fc3225f876a9d915bf4872",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
       "id": "09-0745",
       "filename": "09_0745_My_Meme_1037.gif",
       "path": "media/09-life-twist-and-comedy-gifs/09_0745_My_Meme_1037.gif",
@@ -104383,45 +103585,6 @@
       "recommended_placement": "corner_sticker",
       "beats": [
         "laugh"
-      ]
-    },
-    {
-      "id": "09-0746",
-      "filename": "09_0746_9f84a982.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0746_9f84a982.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 2,
-      "duration_sec": 0.14,
-      "format": "GIF",
-      "width": 190,
-      "height": 190,
-      "size_bytes": 10825,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00431.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00431.gif",
-      "sha256": "9f84a9820b0486275a19f46bb68b2bada8330f9a33e3f97950b03d4ef7b53f02",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
       ]
     },
     {
@@ -104714,84 +103877,6 @@
       "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00565.gif",
       "sha256": "4d0771b0f44069b2650a263fa959754426e13a98daade65f7b8d5c5eca08667a",
       "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
-      "id": "09-0755",
-      "filename": "09_0755_bf2b7651.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0755_bf2b7651.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 13,
-      "duration_sec": 1.5,
-      "format": "GIF",
-      "width": 283,
-      "height": 283,
-      "size_bytes": 12270,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00576.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00576.gif",
-      "sha256": "bf2b7651ea65f89380c464720465ee69714bf28353bd336018709e4fed7cc70c",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "cute"
-      ]
-    },
-    {
-      "id": "09-0756",
-      "filename": "09_0756_311674ec.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0756_311674ec.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式熊猫头与沙雕动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 13,
-      "duration_sec": 1.5,
-      "format": "GIF",
-      "width": 300,
-      "height": 300,
-      "size_bytes": 13345,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕吐槽 / 会心一笑",
-      "tags": [
-        "熊猫头",
-        "白色小人",
-        "滑稽",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zhaoolee/ChineseBQB",
-      "source_path": "034WhiteVillain_白色小人👶🏻BQB/WhiteVillain00611.gif",
-      "source_url": "https://github.com/zhaoolee/ChineseBQB/blob/master/034WhiteVillain_%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%F0%9F%91%B6%F0%9F%8F%BBBQB/WhiteVillain00611.gif",
-      "sha256": "311674eccd242249da1d4e0981a9ff2de905f6641a60f946efcdc0c0ab009160",
-      "resolution_tier": "medium",
       "aspect_class": "square",
       "has_alpha": true,
       "nle_compatible": true,
@@ -105544,42 +104629,6 @@
       "nle_compatible": true,
       "copyright_tier": "high",
       "recommended_placement": "pip",
-      "beats": [
-        "laugh"
-      ]
-    },
-    {
-      "id": "09-0777",
-      "filename": "09_0777_My_Meme_951.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0777_My_Meme_951.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式沙雕名场面动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 3,
-      "duration_sec": 0.21,
-      "format": "GIF",
-      "width": 98,
-      "height": 98,
-      "size_bytes": 14084,
-      "text": "My Meme 951",
-      "has_text": true,
-      "mood": "沙雕日常 / 搞笑GIF",
-      "tags": [
-        "中式梗图",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zeenaz/Zeena-s-Meme-Collections",
-      "source_path": "Numbers/My-Meme-951.gif",
-      "source_url": "https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/Numbers/My-Meme-951.gif",
-      "sha256": "05b885cbddc33beca6ce55fdcc6a6f8c51133eadfc7858be2169414668b6d3f1",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
       "beats": [
         "laugh"
       ]
@@ -107015,42 +106064,6 @@
         "laugh",
         "speechless",
         "celebrate"
-      ]
-    },
-    {
-      "id": "09-0817",
-      "filename": "09_0817_b6ced6f3.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0817_b6ced6f3.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "中式沙雕名场面动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 10,
-      "duration_sec": 0.3,
-      "format": "GIF",
-      "width": 100,
-      "height": 100,
-      "size_bytes": 32732,
-      "text": "",
-      "has_text": false,
-      "mood": "沙雕日常 / 搞笑GIF",
-      "tags": [
-        "中式梗图",
-        "沙雕",
-        "搞笑GIF"
-      ],
-      "source_repo": "zeenaz/Zeena-s-Meme-Collections",
-      "source_path": "2024-12-06-Update/Meme_0060.gif",
-      "source_url": "https://github.com/zeenaz/Zeena-s-Meme-Collections/blob/main/2024-12-06-Update/Meme_0060.gif",
-      "sha256": "b6ced6f39ca161cbc37388af7344bc0aeee8a8f29cbec6f8078f8ffd71ceee17",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": false,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh"
       ]
     },
     {
@@ -113080,43 +112093,6 @@
       "recommended_placement": "corner_sticker",
       "beats": [
         "laugh"
-      ]
-    },
-    {
-      "id": "09-0983",
-      "filename": "09_0983_dot_naiwa_1997.gif",
-      "path": "media/09-life-twist-and-comedy-gifs/09_0983_dot_naiwa_1997.gif",
-      "category": "09-life-twist-and-comedy-gifs",
-      "subcategory": "趣味反差小动图",
-      "media_type": "gif",
-      "is_animated": true,
-      "n_frames": 6,
-      "duration_sec": 1.03,
-      "format": "GIF",
-      "width": 192,
-      "height": 208,
-      "size_bytes": 44059,
-      "text": "dot naiwa 1997",
-      "has_text": true,
-      "mood": "生活反差 / 搞笑GIF",
-      "tags": [
-        "反差",
-        "搞笑GIF",
-        "沙雕"
-      ],
-      "source_repo": "fisher-byte/NaiwaHub",
-      "source_path": "originals/nai-dan/dot-naiwa-1997.gif",
-      "source_url": "https://github.com/fisher-byte/NaiwaHub/blob/main/originals/nai-dan/dot-naiwa-1997.gif",
-      "sha256": "48005d66c49af7817ef55f0991bbf38d275e47c209610109579a153177bd4e5a",
-      "resolution_tier": "sticker",
-      "aspect_class": "square",
-      "has_alpha": true,
-      "nle_compatible": true,
-      "copyright_tier": "medium",
-      "recommended_placement": "corner_sticker",
-      "beats": [
-        "laugh",
-        "work"
       ]
     },
     {
