@@ -18,7 +18,7 @@
         "what"
       ],
       "default_overlay_sec": 1.6,
-      "total_visuals": 320,
+      "total_visuals": 326,
       "total_sfx": 21,
       "top_visuals": [
         {
@@ -223,7 +223,7 @@
         "lol"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 2555,
+      "total_visuals": 2788,
       "total_sfx": 28,
       "top_visuals": [
         {
@@ -428,7 +428,7 @@
         "心心"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1335,
+      "total_visuals": 1672,
       "total_sfx": 8,
       "top_visuals": [
         {
@@ -633,7 +633,7 @@
         "可以"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 331,
+      "total_visuals": 426,
       "total_sfx": 9,
       "top_visuals": [
         {
@@ -838,7 +838,7 @@
         "麻了"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 289,
+      "total_visuals": 306,
       "total_sfx": 11,
       "top_visuals": [
         {
@@ -1043,7 +1043,7 @@
         "失败"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 55,
+      "total_visuals": 74,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1248,7 +1248,7 @@
         "confused"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 109,
+      "total_visuals": 152,
       "total_sfx": 49,
       "top_visuals": [
         {
@@ -1453,7 +1453,7 @@
         "辞职"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 245,
+      "total_visuals": 641,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1658,7 +1658,7 @@
         "干杯"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 110,
+      "total_visuals": 153,
       "total_sfx": 5,
       "top_visuals": [
         {
@@ -1855,7 +1855,7 @@
         "喝茶"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 221,
+      "total_visuals": 368,
       "total_sfx": 36,
       "top_visuals": [
         {
@@ -2060,7 +2060,7 @@
         "run"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 170,
+      "total_visuals": 184,
       "total_sfx": 23,
       "top_visuals": [
         {
@@ -2265,7 +2265,7 @@
         "翻页"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 88,
+      "total_visuals": 95,
       "total_sfx": 60,
       "top_visuals": [
         {
@@ -2322,6 +2322,17 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "10-0072",
+          "path": "media/10-relatable-stereotypes/10_0072_稳重点_都两百多斤的人了.jpg",
+          "text": "稳重点，都两百多斤的人了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
         },
         {
           "id": "03-035",
@@ -2382,17 +2393,6 @@
           "id": "06-177",
           "path": "media/06-chinese-memes-with-text/06_177_佩服三连.jpg",
           "text": "佩服三连",
-          "resolution_tier": "medium",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-178",
-          "path": "media/06-chinese-memes-with-text/06_178_华佗三连.jpg",
-          "text": "华佗三连",
           "resolution_tier": "medium",
           "is_animated": false,
           "duration_sec": 0.0,

@@ -4,11 +4,11 @@
 
 ## 📊 仓库概览
 
-- 🖼️ **总收录数**：**2964** 张（全部经 Pillow 解码校验 & SHA-256 去重）
-- 🎞️ **动态 GIF**：**1818** 张 · **静态图片**：**1146** 张
-- 💬 **带对应文字/配文**：**2645** 张（89.2%）
-- 📦 **总体积**：**711.3 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
-- 🗂️ **分类数量**：**9** 大主题分类
+- 🖼️ **总收录数**：**3980** 张（全部经 Pillow 解码校验 & SHA-256 去重）
+- 🎞️ **动态 GIF**：**1834** 张 · **静态图片**：**2146** 张
+- 💬 **带对应文字/配文**：**3631** 张（91.2%）
+- 📦 **总体积**：**771.7 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
+- 🗂️ **分类数量**：**10** 大主题分类
 
 ## 🗂️ 分类导航
 
@@ -23,6 +23,7 @@
 | [`media/07-programmer-and-work`](media/07-programmer-and-work/README.md) | 💻 **打工人与程序员会心一笑** | 150 | 19 | 150 | 改 Bug、搬砖摸鱼、需求变更、背锅与 AI 时代打工人共鸣梗图。 |
 | [`media/08-chinese-classics-and-life`](media/08-chinese-classics-and-life/README.md) | 🏮 **国产经典与中式日常名场面** | 169 | 6 | 169 | 武林外传同福客栈、甄嬛传、葫芦兄弟、春节拜年、打电话与干饭魔改表情——中式网友秒懂的会心一笑。 |
 | [`media/09-life-twist-and-comedy-gifs`](media/09-life-twist-and-comedy-gifs/README.md) | 🎭 **生活反差与沙雕搞笑 GIF** | 1000 | 1000 | 835 | 100% 纯动态 GIF！假笑尴尬、神转折反转、沙雕动物拟人、中式熊猫头吐槽、魔性戏精与爆笑名场面。 |
+| [`media/10-relatable-stereotypes`](media/10-relatable-stereotypes/README.md) | 🏷️ **人设与刻板印象梗图** | 1016 | 16 | 986 | 小红书程序员、职场HR/打工人、群聊潜水/敷衍/杠精、学生党与熬夜人设、中二/傲娇/推眼镜经典人设（无歧视、无政治）。 |
 
 ## ✨ 精选一览
 
@@ -37,6 +38,7 @@
 | <img src="media/07-programmer-and-work/07_041_%E5%9C%A8%E6%94%B9.gif" width="120"> | 💻 [技术人与AI梗图](media/07-programmer-and-work/README.md) | **在改** | <img src="media/07-programmer-and-work/07_049_%E5%88%AB%E8%B7%91%E5%9B%9E%E6%9D%A5%E6%8A%8A%E4%BB%A3%E7%A0%81%E5%86%99%E5%AE%8C.gif" width="120"> | 💻 [技术人与AI梗图](media/07-programmer-and-work/README.md) | **别跑回来把代码写完** |
 | <img src="media/08-chinese-classics-and-life/08_004_%E5%A4%96%E6%98%9F%E8%AF%AD%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4.gif" width="120"> | 🏮 [中式打电话与干饭](media/08-chinese-classics-and-life/README.md) | **外星语阿巴阿巴阿巴** | <img src="media/08-chinese-classics-and-life/08_003_%E4%BD%A0%E7%9A%84%E5%AE%9D%E5%AE%9D%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E4%BA%86.gif" width="120"> | 🏮 [中式打电话与干饭](media/08-chinese-classics-and-life/README.md) | **你的宝宝不想和你说话了** |
 | <img src="media/09-life-twist-and-comedy-gifs/09_0002_%E5%91%95%E5%90%90.gif" width="120"> | 🎭 [中式熊猫头与沙雕动图](media/09-life-twist-and-comedy-gifs/README.md) | **呕吐** | <img src="media/09-life-twist-and-comedy-gifs/09_0005_nubcat_iwanttocatyou.gif" width="120"> | 🎭 [社区高赞搞笑GIF](media/09-life-twist-and-comedy-gifs/README.md) | **nubcat iwanttocatyou** |
+| <img src="media/10-relatable-stereotypes/10_0018_%E5%9D%A6%E7%99%BD%E4%BB%8E%E5%AE%BD.gif" width="120"> | 🏷️ [群聊神回复人设](media/10-relatable-stereotypes/README.md) | **坦白从宽** | <img src="media/10-relatable-stereotypes/10_0069_%E7%9C%8B%E6%88%8F.gif" width="120"> | 🏷️ [阴阳滑稽人设](media/10-relatable-stereotypes/README.md) | **看戏** |
 
 
 ## 🔊 剪辑常用音效库（100 个精选 · 6.7 MB）
@@ -86,21 +88,23 @@ python3 scripts/pick_for_edit.py --beat cute --alpha --no-high-copyright --with-
 
 | 来源仓库 | 收录数量 |
 |---|---:|
-| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 1274 |
-| [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 578 |
+| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 1529 |
+| [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 1008 |
 | [`zeenaz/Zeena-s-Meme-Collections`](https://github.com/zeenaz/Zeena-s-Meme-Collections) | 227 |
+| [`SamuNatsu/suzume-stickers`](https://github.com/SamuNatsu/suzume-stickers) | 201 |
 | [`milsyobtaf/gifs`](https://github.com/milsyobtaf/gifs) | 158 |
 | [`hhff/reaction`](https://github.com/hhff/reaction) | 120 |
+| [`bormaxi8080/ITHRMemes`](https://github.com/bormaxi8080/ITHRMemes) | 108 |
 | [`mohiwalla/memes`](https://github.com/mohiwalla/memes) | 107 |
 | [`diwer/ai-biaoqingbao`](https://github.com/diwer/ai-biaoqingbao) | 99 |
 | [`MobiSocialInc/ReactionGifs`](https://github.com/MobiSocialInc/ReactionGifs) | 73 |
 | [`Zingzy/panda-api`](https://github.com/Zingzy/panda-api) | 66 |
 | [`fangfuzha/naraka-emojis`](https://github.com/fangfuzha/naraka-emojis) | 65 |
+| [`zhaoolee/xiaohongshu-programmer-memes`](https://github.com/zhaoolee/xiaohongshu-programmer-memes) | 45 |
 | [`yunline/LittleCatMemeCollection`](https://github.com/yunline/LittleCatMemeCollection) | 38 |
 | [`fisher-byte/NaiwaHub`](https://github.com/fisher-byte/NaiwaHub) | 35 |
 | [`shehap0/Drooling-Cats`](https://github.com/shehap0/Drooling-Cats) | 25 |
 | [`MastooraTurkmen/cats-memes`](https://github.com/MastooraTurkmen/cats-memes) | 24 |
-| [`SamuNatsu/suzume-stickers`](https://github.com/SamuNatsu/suzume-stickers) | 23 |
 | [`yabberyabber/Dog-memes`](https://github.com/yabberyabber/Dog-memes) | 18 |
 | [`bennadel/Bens-Reaction-GIFs`](https://github.com/bennadel/Bens-Reaction-GIFs) | 15 |
 | [`ruairidhwm/action-cats`](https://github.com/ruairidhwm/action-cats) | 11 |
