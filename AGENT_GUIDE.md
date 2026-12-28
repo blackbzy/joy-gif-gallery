@@ -6,7 +6,7 @@
 
 | 文件 | 用途 |
 |---|---|
-| `data/catalog.json` | 全部 **~6,000** 张图片/GIF 元数据（含精确分辨率、`duration_sec` 动图循环时长、`has_alpha` 透明底、`resolution_tier`、`aspect_class`、`copyright_tier`、`recommended_placement`、`beats` 14 维剪辑节拍、对应文字） |
+| `data/catalog.json` | 全部 **~6,500** 张图片/GIF 元数据（含精确分辨率、`duration_sec` 动图循环时长、`has_alpha` 透明底、`resolution_tier`、`aspect_class`、`copyright_tier`、`recommended_placement`、`beats` 14 维剪辑节拍、对应文字） |
 | `data/sfx-catalog.json` | 全部 **100** 个剪辑高频音效（50 WAV + 50 MP3，含 `duration_sec`、`sample_rate`、`scene` 适用场景、`copyright_tier`、`beats`） |
 | `data/combos.json` | 14 大标准剪辑节拍（`shock` / `laugh` / `cute` / `praise` / `speechless` / `fail` / `question` / `work` / `celebrate` / `cozy` / `bye_run` / `cta` / `outdoor` / `art`）的「高分画面 + 配套音效」预配组合包 |
 | `data/outdoor-comedy-playbook.md` | ⛰️ **爬山 & 户外来源搞笑机制拆解 + 12 套 X/短视频灵感模板**（配套 JSON：`data/outdoor-inspiration.json`） |
@@ -32,7 +32,7 @@ python3 scripts/pick_for_edit.py --list-beats
 
 ## 3. NLE 剪辑兼容性与防踩坑约定
 
-- **100% 剪辑软件原生格式**：全库已将所有 `.webp` 转为无损 `.png` / 动画 `.gif` / 高清 `.jpg`，全部 **~6,000 张视觉素材（JPG/PNG/GIF）+ 100 个音效（WAV/MP3）** 可直接拖入或 XML 导入 Premiere Pro / 剪映 / DaVinci / FFmpeg。
+- **100% 剪辑软件原生格式**：全库已将所有 `.webp` 转为无损 `.png` / 动画 `.gif` / 高清 `.jpg`，全部 **~6,500 张视觉素材（JPG/PNG/GIF）+ 100 个音效（WAV/MP3）** 可直接拖入或 XML 导入 Premiere Pro / 剪映 / DaVinci / FFmpeg。
 - **清晰度摆放规则（`recommended_placement`）**：
   - `fullscreen`（`≥500px` 横/竖屏）：适合切镜全屏或半屏展示；
   - `pip`（`300–499px` 或方形高清）：适合画中画弹出；

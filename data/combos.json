@@ -18,7 +18,7 @@
         "what"
       ],
       "default_overlay_sec": 1.6,
-      "total_visuals": 379,
+      "total_visuals": 381,
       "total_sfx": 21,
       "top_visuals": [
         {
@@ -223,7 +223,7 @@
         "lol"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 4371,
+      "total_visuals": 4818,
       "total_sfx": 28,
       "top_visuals": [
         {
@@ -428,7 +428,7 @@
         "心心"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 2385,
+      "total_visuals": 2721,
       "total_sfx": 8,
       "top_visuals": [
         {
@@ -633,7 +633,7 @@
         "可以"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 520,
+      "total_visuals": 527,
       "total_sfx": 9,
       "top_visuals": [
         {
@@ -838,7 +838,7 @@
         "麻了"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 314,
+      "total_visuals": 322,
       "total_sfx": 11,
       "top_visuals": [
         {
@@ -1043,7 +1043,7 @@
         "失败"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 193,
+      "total_visuals": 210,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1248,7 +1248,7 @@
         "confused"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 163,
+      "total_visuals": 166,
       "total_sfx": 49,
       "top_visuals": [
         {
@@ -1453,7 +1453,7 @@
         "辞职"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1042,
+      "total_visuals": 1552,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1488,6 +1488,17 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "13-0121",
+          "path": "media/13-nailong-memes/nailong_0121_奶龙萌趣动作GIF_all_actions_preview.gif",
+          "text": "奶龙萌趣动作GIF：all actions preview",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.96,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
         },
         {
           "id": "01-006",
@@ -1576,17 +1587,6 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "06-216",
-          "path": "media/06-chinese-memes-with-text/06_216_客户的需求.jpg",
-          "text": "客户的需求",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
         }
       ],
       "top_sfx": [
@@ -1658,7 +1658,7 @@
         "干杯"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 192,
+      "total_visuals": 209,
       "total_sfx": 5,
       "top_visuals": [
         {
@@ -1855,7 +1855,7 @@
         "喝茶"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 393,
+      "total_visuals": 404,
       "total_sfx": 36,
       "top_visuals": [
         {
@@ -2060,7 +2060,7 @@
         "run"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 212,
+      "total_visuals": 216,
       "total_sfx": 23,
       "top_visuals": [
         {
@@ -2265,7 +2265,7 @@
         "翻页"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 112,
+      "total_visuals": 120,
       "total_sfx": 60,
       "top_visuals": [
         {
@@ -2390,9 +2390,9 @@
           "recommended_placement": "fullscreen"
         },
         {
-          "id": "03-035",
-          "path": "media/03-pandas-and-animals/03_035_142d7c7b.gif",
-          "text": "",
+          "id": "13-0048",
+          "path": "media/13-nailong-memes/nailong_0048_比心点赞奶龙表情包.jpg",
+          "text": "比心点赞奶龙表情包",
           "resolution_tier": "hd",
           "is_animated": false,
           "duration_sec": 0.0,
@@ -2470,7 +2470,7 @@
         "旅行"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1073,
+      "total_visuals": 1074,
       "total_sfx": 56,
       "top_visuals": [
         {
@@ -2675,7 +2675,7 @@
         "油画"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1092,
+      "total_visuals": 1132,
       "total_sfx": 69,
       "top_visuals": [
         {
