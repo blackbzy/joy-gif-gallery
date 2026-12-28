@@ -29,6 +29,9 @@ from collections import defaultdict
 from pathlib import Path
 from PIL import Image
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pack_federation as pf
+
 ROOT = Path(__file__).resolve().parent.parent
 IMG_CATALOG = ROOT / "data" / "catalog.json"
 SFX_CATALOG = ROOT / "data" / "sfx-catalog.json"
@@ -273,15 +276,19 @@ def build_and_save_index(visual_items: list[dict], v_fps: dict[str, dict], sfx_i
 
 
 def check_incoming_dir(target_dir: Path, max_hamming: int = 8) -> None:
-    if not DEDUP_INDEX.exists():
-        print("Error: data/dedup-index.json not found. Run `python3 scripts/dedup.py --build-index` first.")
-        sys.exit(1)
-    idx = json.loads(DEDUP_INDEX.read_text(encoding="utf-8"))
-    known_v_sha = {v["sha256"]: v for v in idx["visuals"]}
-    known_s_sha = {s["sha256"]: s for s in idx["sfx"]}
+    visuals_idx, sfx_idx, pack_roots = pf.load_federated_dedup_indexes(ROOT)
+    if not visuals_idx and not sfx_idx:
+        if not DEDUP_INDEX.exists():
+            print("Error: data/dedup-index.json not found in any pack. Run `python3 scripts/dedup.py --build-index` first.")
+            sys.exit(1)
+    pack_names = ", ".join(r.name for r in pack_roots)
+    print(f"Loaded federated dedup registry: {len(visuals_idx)} visuals + {len(sfx_idx)} SFX across {len(pack_roots)} pack(s) ({pack_names})")
+
+    known_v_sha = {v["sha256"]: v for v in visuals_idx}
+    known_s_sha = {s["sha256"]: s for s in sfx_idx}
     known_v_hashes = [
         (v, int(v["dhash0"], 16), int(v["dhash_mid"], 16))
-        for v in idx["visuals"]
+        for v in visuals_idx
     ]
 
     files = sorted(p for p in target_dir.rglob("*") if p.is_file())
@@ -296,7 +303,7 @@ def check_incoming_dir(target_dir: Path, max_hamming: int = 8) -> None:
             if info["sha256"] in known_v_sha:
                 dups += 1
                 m = known_v_sha[info["sha256"]]
-                print(f"[DUP sha256] {fp} == {m['id']} ({m['path']})")
+                print(f"[DUP sha256] {fp} == {m.get('_pack_name', ROOT.name)}/{m['id']} ({m['path']})")
                 continue
             h0 = int(info["dhash0"], 16)
             hm = int(info["dhash_mid"], 16)
@@ -312,7 +319,7 @@ def check_incoming_dir(target_dir: Path, max_hamming: int = 8) -> None:
                     break
             if found:
                 dups += 1
-                print(f"[DUP visual d={found[1]}] {fp} ~= {found[0]['id']} ({found[0]['path']})")
+                print(f"[DUP visual d={found[1]}] {fp} ~= {found[0].get('_pack_name', ROOT.name)}/{found[0]['id']} ({found[0]['path']})")
             else:
                 unique += 1
         elif ext in AUDIO_EXTS:
@@ -320,7 +327,7 @@ def check_incoming_dir(target_dir: Path, max_hamming: int = 8) -> None:
             if info and info["sha256"] in known_s_sha:
                 dups += 1
                 m = known_s_sha[info["sha256"]]
-                print(f"[DUP audio] {fp} == {m['id']} ({m['path']})")
+                print(f"[DUP audio] {fp} == {m.get('_pack_name', ROOT.name)}/{m['id']} ({m['path']})")
             else:
                 unique += 1
 
@@ -332,7 +339,7 @@ def main():
     ap.add_argument("--audit", action="store_true", help="Dry-run scan across the entire repo and report duplicates.")
     ap.add_argument("--apply", action="store_true", help="Remove verified duplicates from disk & manifest, then rebuild dedup-index.json.")
     ap.add_argument("--build-index", action="store_true", help="Rebuild data/dedup-index.json without deleting files.")
-    ap.add_argument("--check", default="", help="Check an incoming directory of new assets against data/dedup-index.json.")
+    ap.add_argument("--check", default="", help="Check an incoming directory of new assets against federated data/dedup-index.json.")
     ap.add_argument("--max-hamming", type=int, default=8, help="Max 256-bit Hamming distance for near-duplicates (default: 8, ~3%).")
     ap.add_argument("--manifest", default="", help="Optional raw_manifest.json path to also prune when running --apply.")
     args = ap.parse_args()
@@ -341,10 +348,10 @@ def main():
         check_incoming_dir(Path(args.check), max_hamming=args.max_hamming)
         return
 
-    img_cat = json.loads(IMG_CATALOG.read_text(encoding="utf-8"))
-    sfx_cat = json.loads(SFX_CATALOG.read_text(encoding="utf-8"))
-    visuals = img_cat["items"]
-    sfxs = sfx_cat["items"]
+    img_cat = json.loads(IMG_CATALOG.read_text(encoding="utf-8")) if IMG_CATALOG.exists() else {"items": []}
+    sfx_cat = json.loads(SFX_CATALOG.read_text(encoding="utf-8")) if SFX_CATALOG.exists() else {"items": []}
+    visuals = img_cat.get("items", [])
+    sfxs = sfx_cat.get("items", [])
 
     print(f"Fingerprinting {len(visuals)} visuals + {len(sfxs)} SFX (SHA-256 + 256-bit dual-frame dHash)...", flush=True)
     v_fps = {}

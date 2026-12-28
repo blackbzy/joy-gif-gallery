@@ -9,6 +9,7 @@
 - 💬 **带对应文字/配文**：**6175** 张（94.7%）
 - 📦 **总体积**：**914.2 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
 - 🗂️ **分类数量**：**13** 大主题分类
+- 🧩 **多仓联邦分包（Pack 2）**：由于 Pack 1 体积已接近 GitHub 1 GB 推荐上限，后续新主题将收纳至独立分包仓库 👉 **[`blackbzy/joy-gif-gallery-pack2`](https://github.com/blackbzy/joy-gif-gallery-pack2)**。两个仓库只要克隆在同级目录，`scripts/search.py`、`scripts/pick_for_edit.py` 与 `scripts/dedup.py --check` 会自动跨仓联邦检索、选材与全局去重。
 
 ## 🗂️ 分类导航
 

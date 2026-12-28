@@ -58,3 +58,10 @@ python3 scripts/dedup.py --audit --max-hamming 20
 python3 scripts/dedup.py --apply --max-hamming 20
 ```
 
+## 5. 多仓联邦分包架构（Pack 1 + Pack 2+）
+
+当单个仓库接近 GitHub 1 GB 推荐体积上限时，新波次素材会放入同级分包仓库（例如 [`blackbzy/joy-gif-gallery-pack2`](https://github.com/blackbzy/joy-gif-gallery-pack2)），保持 Pack 1 已有链接永久稳定不变：
+
+- 只要将 `joy-gif-gallery` 与 `joy-gif-gallery-pack2`（及后续 `pack3`…）放在同一个父目录下，`scripts/pack_federation.py` 会自动发现全部兄弟分包。
+- `scripts/search.py`、`scripts/pick_for_edit.py` 与 `scripts/dedup.py --check` 均默认开启**跨仓联邦模式**——在任意分包内运行，都能一次性检索全库视觉/音效素材、返回准确的 `--abs-path` 绝对路径，并在入库新素材时自动校验不与 Pack 1 重复。
+

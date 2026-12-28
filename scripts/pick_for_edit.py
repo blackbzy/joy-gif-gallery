@@ -16,9 +16,12 @@ Examples:
 import argparse
 import json
 import re
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import pack_federation as pf
 IMG_CATALOG_PATH = ROOT / "data" / "catalog.json"
 SFX_CATALOG_PATH = ROOT / "data" / "sfx-catalog.json"
 COMBOS_PATH = ROOT / "data" / "combos.json"
@@ -127,13 +130,19 @@ def main():
     args = p.parse_args()
 
     if args.list_beats:
-        combos = json.loads(COMBOS_PATH.read_text(encoding="utf-8"))["beats"]
+        combos_p = COMBOS_PATH
+        if not combos_p.exists():
+            for r in pf.discover_pack_roots(ROOT):
+                if (r / "data" / "combos.json").exists():
+                    combos_p = r / "data" / "combos.json"
+                    break
+        combos = json.loads(combos_p.read_text(encoding="utf-8"))["beats"]
         for k, v in combos.items():
             print(f"{k:12s} | {v['zh']:20s} | visuals={v['total_visuals']:4d} | sfx={v['total_sfx']:3d} | default={v['default_overlay_sec']}s")
         return
 
-    visuals = json.loads(IMG_CATALOG_PATH.read_text(encoding="utf-8"))["items"]
-    sfxs = json.loads(SFX_CATALOG_PATH.read_text(encoding="utf-8"))["items"] if SFX_CATALOG_PATH.exists() else []
+    visuals, _, pack_roots = pf.load_federated_visuals(ROOT)
+    sfxs, _ = pf.load_federated_sfx(ROOT)
     exclude = {x.strip() for x in args.exclude_ids.split(",") if x.strip()}
 
     target_beats = []
@@ -200,8 +209,10 @@ def main():
         picked_sfx = [s for _, s in s_scored[: args.sfx_limit]]
 
     def fmt_out(x):
+        pack_root = Path(x.get("_pack_root", str(ROOT)))
         out = {
             "id": x["id"],
+            "pack": x.get("_pack_name", ROOT.name),
             "path": x["path"],
             "text": x.get("text", ""),
             "category": x["category"],
@@ -224,10 +235,11 @@ def main():
                 "recommended_placement": x.get("recommended_placement"),
             })
         if args.abs_path:
-            out["abs_path"] = str((ROOT / x["path"]).resolve())
+            out["abs_path"] = str((pack_root / x["path"]).resolve())
         return out
 
     payload = {
+        "packs": [r.name for r in pack_roots],
         "detected_beats": target_beats,
         "query_tokens": tokens,
         "visuals": [fmt_out(v) for v in picked_visuals],
@@ -237,18 +249,20 @@ def main():
     if args.json:
         print(json.dumps(payload, ensure_ascii=False, indent=2))
     else:
-        print(f"Detected beats: {target_beats} | Tokens: {tokens}\n")
+        print(f"Packs: {', '.join(payload['packs'])} | Detected beats: {target_beats} | Tokens: {tokens}\n")
         print(f"=== Visual Picks ({len(picked_visuals)}) ===")
         for v in payload["visuals"]:
             anim = f"GIF({v['duration_sec']}s)" if v["is_animated"] else v["format"]
             alpha = "ALPHA" if v["has_alpha"] else "OPAQUE"
-            print(f"  [{v['id']}] {anim:11s} {v['width']}x{v['height']} ({v['resolution_tier']}/{v['recommended_placement']}/{alpha}/cr:{v['copyright_tier']}) -> {v['path']}")
+            target_p = v.get("abs_path", f"{v['pack']}/{v['path']}")
+            print(f"  [{v['id']}] {anim:11s} {v['width']}x{v['height']} ({v['resolution_tier']}/{v['recommended_placement']}/{alpha}/cr:{v['copyright_tier']}) -> {target_p}")
             if v["text"]:
                 print(f"      text: {v['text']}")
         if args.with_sfx:
             print(f"\n=== Paired SFX Picks ({len(picked_sfx)}) ===")
             for s in payload["sfx"]:
-                print(f"  [{s['id']}] {s['format']} {s['duration_sec']}s (cr:{s['copyright_tier']}) -> {s['path']}")
+                target_p = s.get("abs_path", f"{s['pack']}/{s['path']}")
+                print(f"  [{s['id']}] {s['format']} {s['duration_sec']}s (cr:{s['copyright_tier']}) -> {target_p}")
                 print(f"      {s['text']} | 场景: {s['scene']}")
 
 
