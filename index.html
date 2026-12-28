@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
-  <title>Joy GIF Gallery · 快乐动图与萌图仓库</title>
+  <title>Joy GIF &amp; SFX Gallery · 快乐动图、萌图与剪辑音效库</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -14,7 +14,6 @@
       --text: #0f172a;
       --muted: #475569;
       --accent: #2563eb;
-      --accent-soft: #dbeafe;
       --radius: 14px;
     }
     @media (prefers-color-scheme: dark) {
@@ -26,7 +25,6 @@
         --text: #f1f5f9;
         --muted: #94a3b8;
         --accent: #60a5fa;
-        --accent-soft: #1e3a5f;
       }
     }
     * { box-sizing: border-box; }
@@ -51,7 +49,7 @@
       margin: 0 auto;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 10px;
     }
     .top-row {
       display: flex;
@@ -60,23 +58,9 @@
       justify-content: space-between;
       gap: 12px;
     }
-    h1 {
-      margin: 0;
-      font-size: 1.25rem;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .stats {
-      font-size: 0.875rem;
-      color: var(--muted);
-    }
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
+    h1 { margin: 0; font-size: 1.2rem; }
+    .stats { font-size: 0.86rem; color: var(--muted); }
+    .controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     input[type="search"] {
       flex: 1 1 260px;
       min-width: 200px;
@@ -87,11 +71,7 @@
       color: var(--text);
       font-size: 0.95rem;
     }
-    .pill-group {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .pill-group { display: flex; flex-wrap: wrap; gap: 6px; }
     button.pill {
       padding: 6px 12px;
       border-radius: 999px;
@@ -100,7 +80,6 @@
       color: var(--text);
       cursor: pointer;
       font-size: 0.84rem;
-      transition: background 0.15s, border-color 0.15s;
     }
     button.pill[aria-pressed="true"] {
       background: var(--accent);
@@ -108,15 +87,14 @@
       color: #fff;
       font-weight: 600;
     }
-    main {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 20px;
-    }
+    main { max-width: 1400px; margin: 0 auto; padding: 20px; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
       gap: 16px;
+    }
+    .grid.sfx-grid {
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
     }
     .card {
       background: var(--surface);
@@ -130,9 +108,25 @@
       cursor: pointer;
       transition: transform 0.14s ease, box-shadow 0.14s ease;
     }
-    .card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    .card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); }
+    .sfx-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .sfx-card audio { width: 100%; height: 34px; }
+    .sfx-scene { font-size: 0.82rem; color: var(--muted); }
+    .sfx-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+      gap: 8px;
     }
     .thumb-wrap {
       aspect-ratio: 1 / 1;
@@ -142,11 +136,7 @@
       overflow: hidden;
       position: relative;
     }
-    .thumb-wrap img {
-      max-width: 100%;
-      max-height: 100%;
-      object-fit: contain;
-    }
+    .thumb-wrap img { max-width: 100%; max-height: 100%; object-fit: contain; }
     .badge {
       position: absolute;
       top: 8px;
@@ -158,12 +148,7 @@
       background: rgba(15, 23, 42, 0.76);
       color: #fff;
     }
-    .meta {
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+    .meta { padding: 10px 12px; display: flex; flex-direction: column; gap: 4px; }
     .caption {
       font-size: 0.9rem;
       font-weight: 600;
@@ -173,13 +158,7 @@
       -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
     }
-    .sub {
-      font-size: 0.78rem;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      gap: 6px;
-    }
+    .sub { font-size: 0.78rem; color: var(--muted); display: flex; justify-content: space-between; gap: 6px; }
     dialog {
       border: 1px solid var(--border);
       border-radius: 16px;
@@ -190,16 +169,8 @@
       width: 100%;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
     }
-    dialog::backdrop {
-      background: rgba(15, 23, 42, 0.65);
-      backdrop-filter: blur(4px);
-    }
-    .dlg-body {
-      padding: 18px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.65); backdrop-filter: blur(4px); }
+    .dlg-body { padding: 18px; display: flex; flex-direction: column; gap: 12px; }
     .dlg-media {
       background: var(--surface-2);
       border-radius: 12px;
@@ -209,51 +180,36 @@
       overflow: hidden;
       padding: 10px;
     }
-    .dlg-media img {
-      max-width: 100%;
-      max-height: 56vh;
-      object-fit: contain;
-    }
-    .dlg-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: flex-end;
-    }
+    .dlg-media img { max-width: 100%; max-height: 56vh; object-fit: contain; }
+    .dlg-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
     .btn {
-      padding: 7px 14px;
+      padding: 6px 12px;
       border-radius: 8px;
       border: 1px solid var(--border);
       background: var(--surface-2);
       color: var(--text);
       cursor: pointer;
-      font-size: 0.85rem;
+      font-size: 0.82rem;
       text-decoration: none;
     }
-    .btn-primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #fff;
-    }
-    .load-more-wrap {
-      text-align: center;
-      margin: 24px 0 40px;
-    }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .load-more-wrap { text-align: center; margin: 24px 0 40px; }
   </style>
 </head>
 <body>
   <header>
     <div class="header-inner">
       <div class="top-row">
-        <h1>🎉 Joy GIF Gallery · 快乐动图与萌图仓库</h1>
+        <h1>🎉 Joy GIF &amp; SFX Gallery · 动图、萌图与剪辑音效库</h1>
         <div id="stats" class="stats">加载目录中...</div>
       </div>
       <div class="controls">
-        <input id="q" type="search" placeholder="搜索文字、标签、动物、情绪（如：猫、熊猫、摸鱼、震惊、happy）..." aria-label="搜索图库" />
-        <div class="pill-group" role="group" aria-label="类型筛选">
-          <button class="pill" data-type="all" aria-pressed="true">全部</button>
-          <button class="pill" data-type="gif" aria-pressed="false">🎞️ 只看动图</button>
-          <button class="pill" data-type="text" aria-pressed="false">💬 只看带字</button>
+        <input id="q" type="search" placeholder="搜图片/动图/音效（如：猫、拜年、震惊、弹出、鼓掌、转场、快门）..." aria-label="搜索素材库" />
+        <div class="pill-group" role="group" aria-label="素材类型">
+          <button class="pill" data-mode="visual" aria-pressed="true">🖼️ 图片 &amp; GIF</button>
+          <button class="pill" data-mode="gif" aria-pressed="false">🎞️ 只看动图</button>
+          <button class="pill" data-mode="text" aria-pressed="false">💬 只看带字</button>
+          <button class="pill" data-mode="sfx" aria-pressed="false">🔊 剪辑音效 (100)</button>
         </div>
       </div>
       <div id="cat-bar" class="pill-group" role="group" aria-label="分类筛选"></div>
@@ -285,8 +241,9 @@
 
   <script>
     const PAGE_SIZE = 80;
-    let catalog = null;
-    let state = { q: "", cat: "all", type: "all", shown: PAGE_SIZE };
+    let imgCatalog = null;
+    let sfxCatalog = null;
+    let state = { q: "", cat: "all", mode: "visual", shown: PAGE_SIZE };
     let filtered = [];
     let activeItem = null;
 
@@ -296,74 +253,139 @@
     const loadMoreBtn = document.getElementById("load-more");
     const dlg = document.getElementById("lightbox");
 
-    function encodePath(p) {
-      return p.split("/").map(encodeURIComponent).join("/");
+    const encodePath = (p) => p.split("/").map(encodeURIComponent).join("/");
+
+    function rebuildCategoryBar() {
+      catBar.textContent = "";
+      const src = state.mode === "sfx" ? sfxCatalog : imgCatalog;
+      if (!src) return;
+      const allBtn = document.createElement("button");
+      allBtn.className = "pill";
+      allBtn.textContent = `全部分类 (${src.stats.total})`;
+      allBtn.dataset.cat = "all";
+      allBtn.setAttribute("aria-pressed", String(state.cat === "all"));
+      catBar.appendChild(allBtn);
+
+      for (const [k, meta] of Object.entries(src.categories)) {
+        const b = document.createElement("button");
+        b.className = "pill";
+        b.textContent = `${meta.emoji} ${meta.title} (${meta.count})`;
+        b.dataset.cat = k;
+        b.setAttribute("aria-pressed", String(state.cat === k));
+        catBar.appendChild(b);
+      }
     }
 
     function applyFilter() {
       const q = state.q.trim().toLowerCase();
-      filtered = catalog.items.filter((x) => {
-        if (state.cat !== "all" && x.category !== state.cat) return false;
-        if (state.type === "gif" && !x.is_animated) return false;
-        if (state.type === "text" && !x.has_text) return false;
-        if (q) {
-          const hay = [x.text, x.filename, x.subcategory, x.mood, ...(x.tags || [])].join(" ").toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
-        return true;
-      });
+      if (state.mode === "sfx") {
+        filtered = (sfxCatalog?.items || []).filter((x) => {
+          if (state.cat !== "all" && x.category !== state.cat) return false;
+          if (q) {
+            const hay = [x.text, x.scene, x.filename, x.subcategory, ...(x.tags || [])].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      } else {
+        filtered = (imgCatalog?.items || []).filter((x) => {
+          if (state.cat !== "all" && x.category !== state.cat) return false;
+          if (state.mode === "gif" && !x.is_animated) return false;
+          if (state.mode === "text" && !x.has_text) return false;
+          if (q) {
+            const hay = [x.text, x.filename, x.subcategory, x.mood, ...(x.tags || [])].join(" ").toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+      }
       state.shown = PAGE_SIZE;
       render();
     }
 
     function render() {
-      statsEl.textContent = `显示 ${Math.min(state.shown, filtered.length)} / ${filtered.length} 张（总库 ${catalog.stats.total} 张 · 动态 GIF ${catalog.stats.animated_gifs} 张）`;
       grid.textContent = "";
+      grid.className = state.mode === "sfx" ? "grid sfx-grid" : "grid";
       const frag = document.createDocumentFragment();
-      for (const x of filtered.slice(0, state.shown)) {
-        const card = document.createElement("article");
-        card.className = "card";
-        card.tabIndex = 0;
 
-        const wrap = document.createElement("div");
-        wrap.className = "thumb-wrap";
+      if (state.mode === "sfx") {
+        statsEl.textContent = `音效模式：显示 ${filtered.length} / ${sfxCatalog.stats.total} 个（WAV ${sfxCatalog.stats.wav} · MP3 ${sfxCatalog.stats.mp3}）`;
+        for (const x of filtered.slice(0, state.shown)) {
+          const card = document.createElement("article");
+          card.className = "sfx-card";
 
-        const img = document.createElement("img");
-        img.loading = "lazy";
-        img.decoding = "async";
-        img.src = encodePath(x.path);
-        img.alt = x.text || x.subcategory;
-        wrap.appendChild(img);
+          const title = document.createElement("div");
+          title.className = "caption";
+          const cm = sfxCatalog.categories[x.category];
+          title.textContent = `${cm ? cm.emoji : "🔊"} ${x.text}`;
 
-        if (x.is_animated) {
-          const b = document.createElement("span");
-          b.className = "badge";
-          b.textContent = "GIF";
-          wrap.appendChild(b);
+          const scene = document.createElement("div");
+          scene.className = "sfx-scene";
+          scene.textContent = `适用场景：${x.scene}`;
+
+          const audio = document.createElement("audio");
+          audio.controls = true;
+          audio.preload = "none";
+          audio.src = encodePath(x.path);
+
+          const foot = document.createElement("div");
+          foot.className = "sfx-foot";
+          const info = document.createElement("span");
+          info.textContent = `${x.id} · ${x.format} · ${x.duration_sec > 0 ? x.duration_sec + "s" : "-"} · ${(x.size_bytes / 1024).toFixed(0)} KB`;
+          const copyBtn = document.createElement("button");
+          copyBtn.className = "btn";
+          copyBtn.textContent = "复制路径";
+          copyBtn.addEventListener("click", () => navigator.clipboard?.writeText(x.path));
+          foot.append(info, copyBtn);
+
+          card.append(title, scene, audio, foot);
+          frag.appendChild(card);
         }
+      } else {
+        statsEl.textContent = `图库模式：显示 ${Math.min(state.shown, filtered.length)} / ${filtered.length} 张（图库 ${imgCatalog.stats.total} 张 · 音效 ${sfxCatalog?.stats.total || 0} 个）`;
+        for (const x of filtered.slice(0, state.shown)) {
+          const card = document.createElement("article");
+          card.className = "card";
+          card.tabIndex = 0;
 
-        const meta = document.createElement("div");
-        meta.className = "meta";
+          const wrap = document.createElement("div");
+          wrap.className = "thumb-wrap";
+          const img = document.createElement("img");
+          img.loading = "lazy";
+          img.decoding = "async";
+          img.src = encodePath(x.path);
+          img.alt = x.text || x.subcategory;
+          wrap.appendChild(img);
 
-        const cap = document.createElement("div");
-        cap.className = "caption";
-        cap.textContent = x.text || x.subcategory;
+          if (x.is_animated) {
+            const b = document.createElement("span");
+            b.className = "badge";
+            b.textContent = "GIF";
+            wrap.appendChild(b);
+          }
 
-        const sub = document.createElement("div");
-        sub.className = "sub";
-        const left = document.createElement("span");
-        const cm = catalog.categories[x.category];
-        left.textContent = `${cm ? cm.emoji : ""} ${x.subcategory}`;
-        const right = document.createElement("span");
-        right.textContent = x.id;
-        sub.append(left, right);
+          const meta = document.createElement("div");
+          meta.className = "meta";
+          const cap = document.createElement("div");
+          cap.className = "caption";
+          cap.textContent = x.text || x.subcategory;
+          const sub = document.createElement("div");
+          sub.className = "sub";
+          const cm = imgCatalog.categories[x.category];
+          const left = document.createElement("span");
+          left.textContent = `${cm ? cm.emoji : ""} ${x.subcategory}`;
+          const right = document.createElement("span");
+          right.textContent = x.id;
+          sub.append(left, right);
 
-        meta.append(cap, sub);
-        card.append(wrap, meta);
-        card.addEventListener("click", () => openDialog(x));
-        card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDialog(x); } });
-        frag.appendChild(card);
+          meta.append(cap, sub);
+          card.append(wrap, meta);
+          card.addEventListener("click", () => openDialog(x));
+          card.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openDialog(x); } });
+          frag.appendChild(card);
+        }
       }
+
       grid.appendChild(frag);
       loadMoreBtn.hidden = state.shown >= filtered.length;
     }
@@ -382,59 +404,41 @@
 
     document.getElementById("close-dlg").addEventListener("click", () => dlg.close());
     dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
-    document.getElementById("copy-text").addEventListener("click", () => {
-      if (activeItem) navigator.clipboard?.writeText(activeItem.text || activeItem.subcategory);
+    document.getElementById("copy-text").addEventListener("click", () => { if (activeItem) navigator.clipboard?.writeText(activeItem.text || activeItem.subcategory); });
+    document.getElementById("copy-path").addEventListener("click", () => { if (activeItem) navigator.clipboard?.writeText(activeItem.path); });
+    document.getElementById("q").addEventListener("input", (e) => { state.q = e.target.value; applyFilter(); });
+    document.querySelectorAll("[data-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const prevIsSfx = state.mode === "sfx";
+        state.mode = btn.dataset.mode;
+        if (prevIsSfx !== (state.mode === "sfx")) {
+          state.cat = "all";
+          rebuildCategoryBar();
+        }
+        document.querySelectorAll("[data-mode]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+        applyFilter();
+      });
     });
-    document.getElementById("copy-path").addEventListener("click", () => {
-      if (activeItem) navigator.clipboard?.writeText(activeItem.path);
-    });
-    document.getElementById("q").addEventListener("input", (e) => {
-      state.q = e.target.value;
+    catBar.addEventListener("click", (e) => {
+      const btn = e.target.closest("button[data-cat]");
+      if (!btn) return;
+      state.cat = btn.dataset.cat;
+      catBar.querySelectorAll("button[data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
       applyFilter();
     });
-    document.querySelectorAll("[data-type]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        state.type = btn.dataset.type;
-        document.querySelectorAll("[data-type]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-        applyFilter();
-      });
-    });
-    loadMoreBtn.addEventListener("click", () => {
-      state.shown += PAGE_SIZE;
-      render();
-    });
+    loadMoreBtn.addEventListener("click", () => { state.shown += PAGE_SIZE; render(); });
 
-    fetch("data/catalog.json")
-      .then((r) => r.json())
-      .then((data) => {
-        catalog = data;
-        const allBtn = document.createElement("button");
-        allBtn.className = "pill";
-        allBtn.textContent = `全部分类 (${data.stats.total})`;
-        allBtn.dataset.cat = "all";
-        allBtn.setAttribute("aria-pressed", "true");
-        catBar.appendChild(allBtn);
-
-        for (const [k, meta] of Object.entries(data.categories)) {
-          const b = document.createElement("button");
-          b.className = "pill";
-          b.textContent = `${meta.emoji} ${meta.title} (${meta.count})`;
-          b.dataset.cat = k;
-          b.setAttribute("aria-pressed", "false");
-          catBar.appendChild(b);
-        }
-        catBar.addEventListener("click", (e) => {
-          const btn = e.target.closest("button[data-cat]");
-          if (!btn) return;
-          state.cat = btn.dataset.cat;
-          catBar.querySelectorAll("button[data-cat]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-          applyFilter();
-        });
-        applyFilter();
-      })
-      .catch((err) => {
-        statsEl.textContent = "加载 data/catalog.json 失败（请通过本地 HTTP 服务或 GitHub Pages 打开）：" + err;
-      });
+    Promise.all([
+      fetch("data/catalog.json").then((r) => r.json()),
+      fetch("data/sfx-catalog.json").then((r) => r.json()).catch(() => null),
+    ]).then(([imgs, sfx]) => {
+      imgCatalog = imgs;
+      sfxCatalog = sfx;
+      rebuildCategoryBar();
+      applyFilter();
+    }).catch((err) => {
+      statsEl.textContent = "加载目录失败（请通过本地 HTTP 服务或 GitHub Pages 打开）：" + err;
+    });
   </script>
 </body>
 </html>

@@ -36,6 +36,22 @@
 | <img src="media/07-programmer-and-work/07_041_%E5%9C%A8%E6%94%B9.gif" width="120"> | 💻 [技术人与AI梗图](media/07-programmer-and-work/README.md) | **在改** | <img src="media/07-programmer-and-work/07_049_%E5%88%AB%E8%B7%91%E5%9B%9E%E6%9D%A5%E6%8A%8A%E4%BB%A3%E7%A0%81%E5%86%99%E5%AE%8C.gif" width="120"> | 💻 [技术人与AI梗图](media/07-programmer-and-work/README.md) | **别跑回来把代码写完** |
 | <img src="media/08-chinese-classics-and-life/08_004_%E5%A4%96%E6%98%9F%E8%AF%AD%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4%E9%98%BF%E5%B7%B4.gif" width="120"> | 🏮 [中式打电话与干饭](media/08-chinese-classics-and-life/README.md) | **外星语阿巴阿巴阿巴** | <img src="media/08-chinese-classics-and-life/08_003_%E4%BD%A0%E7%9A%84%E5%AE%9D%E5%AE%9D%E4%B8%8D%E6%83%B3%E5%92%8C%E4%BD%A0%E8%AF%B4%E8%AF%9D%E4%BA%86.gif" width="120"> | 🏮 [中式打电话与干饭](media/08-chinese-classics-and-life/README.md) | **你的宝宝不想和你说话了** |
 
+
+## 🔊 剪辑常用音效库（100 个精选 · 6.7 MB）
+
+配套自媒体与视频剪辑高频音效（WAV + MP3，零重复、中文语义命名 + 适用场景标注），可在 [`sfx/README.md`](sfx/README.md) 浏览或直接在 [`index.html`](index.html) 网页画廊点击试听：
+
+| 音效目录 | 主题 | 数量 | 常用配图/剪辑场景 |
+|---|---|---:|---|
+| [`sfx/01-pops-and-ui`](sfx/01-pops-and-ui/README.md) | ✨ **弹出 / 气泡 / 提示音** | 24 | 花字弹出、贴纸/表情包入场、消息通知、点赞加购与成就达成提示。 |
+| [`sfx/02-funny-and-comedy`](sfx/02-funny-and-comedy/README.md) | 😂 **搞笑 / 综艺 / 经典玩梗** | 25 | 掌声鼓掌、魔性大笑、二次元哇哦、Bruh无语、翻车号角、破防敲钟、吃金币等。 |
+| [`sfx/03-impacts-and-tension`](sfx/03-impacts-and-tension/README.md) | 💥 **震惊 / 反转 / 骤停 / 蓄力** | 20 | 电影 Boom 重击、磁带急停冷场、破防下坠、悬念拉升、玻璃碎裂与卡点命中。 |
+| [`sfx/04-transitions-and-whoosh`](sfx/04-transitions-and-whoosh/README.md) | 💨 **转场 / 嗖声 / 翻页 / 故障** | 20 | 空气与电影甩镜嗖声、卡片翻页、划屏平移、VHS 故障闪切与旋转闪白转场。 |
+| [`sfx/05-daily-and-foley`](sfx/05-daily-and-foley/README.md) | 🎬 **日常拟音 / 相机 / 科技 HUD** | 11 | 相机快门定格、复古电话铃、火焰点燃、机械开关、科技数据 HUD 扫描与锁定。 |
+
+- 音效索引：[`data/sfx-catalog.json`](data/sfx-catalog.json) · [`data/sfx-catalog.csv`](data/sfx-catalog.csv)
+- 命令行搜音效：`python3 scripts/search.py --sfx 震惊` / `python3 scripts/search.py --sfx 弹出`
+
 ## 🔍 索引与检索方式
 
 1. **文字 ↔ 图片速查总表**：直接打开 [`data/text-index.md`](data/text-index.md) 按关键词搜索文字找图。

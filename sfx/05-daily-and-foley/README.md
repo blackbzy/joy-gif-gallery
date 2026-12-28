@@ -1,0 +1,19 @@
+# 🎬 日常拟音 / 相机 / 科技 HUD
+
+> 相机快门定格、复古电话铃、火焰点燃、机械开关、科技数据 HUD 扫描与锁定。
+
+- **总数**：11 个 · [← 返回音效总览](../README.md) · [🏠 返回仓库首页](../../README.md)
+
+| ID | 音效名称 | 适用剪辑场景 | 格式与时长 | 文件 | 来源 |
+|---|---|---|---|---|---|
+| `sfx-05-001` | **相机快门咔嚓声 1** | 照片定格/拍立得截图/名场面留念 | MP3 · 0.39s · 15.3 KB | [`sfx_05_001_相机快门咔嚓声_1.mp3`](sfx_05_001_%E7%9B%B8%E6%9C%BA%E5%BF%AB%E9%97%A8%E5%92%94%E5%9A%93%E5%A3%B0_1.mp3) | [zup2885-cell/sound-effects-library](https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/cam-1.mp3) |
+| `sfx-05-002` | **复古电话铃声** | “喂？”打电话表情包/情景剧 | MP3 · 1.33s · 52.1 KB | [`sfx_05_002_复古电话铃声.mp3`](sfx_05_002_%E5%A4%8D%E5%8F%A4%E7%94%B5%E8%AF%9D%E9%93%83%E5%A3%B0.mp3) | [zup2885-cell/sound-effects-library](https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/phone-2.mp3) |
+| `sfx-05-003` | **火焰点燃爆发声** | 燃起来了/火冒三丈/高能开场 | MP3 · 2.01s · 78.6 KB | [`sfx_05_003_火焰点燃爆发声.mp3`](sfx_05_003_%E7%81%AB%E7%84%B0%E7%82%B9%E7%87%83%E7%88%86%E5%8F%91%E5%A3%B0.mp3) | [zup2885-cell/sound-effects-library](https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/burn-combo-1.mp3) |
+| `sfx-05-004` | **微弱电流/篝火噼啪声** | 氛围垫底/复古胶片质感 | MP3 · 1.20s · 47.0 KB | [`sfx_05_004_微弱电流_篝火噼啪声.mp3`](sfx_05_004_%E5%BE%AE%E5%BC%B1%E7%94%B5%E6%B5%81_%E7%AF%9D%E7%81%AB%E5%99%BC%E5%95%AA%E5%A3%B0.mp3) | [zup2885-cell/sound-effects-library](https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/crackle.mp3) |
+| `sfx-05-005` | **机械开关拨动音** | 切换状态/开灯关灯/思路切换 | WAV · 0.21s · 19.8 KB | [`sfx_05_005_机械开关拨动音.wav`](sfx_05_005_%E6%9C%BA%E6%A2%B0%E5%BC%80%E5%85%B3%E6%8B%A8%E5%8A%A8%E9%9F%B3.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Dial_Flick_028.wav) |
+| `sfx-05-006` | **清脆指响/咔哒声** | 灵机一动/打响指换装 | WAV · 0.22s · 20.8 KB | [`sfx_05_006_清脆指响_咔哒声.wav`](sfx_05_006_%E6%B8%85%E8%84%86%E6%8C%87%E5%93%8D_%E5%92%94%E5%93%92%E5%A3%B0.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Glass_Switch_021.wav) |
+| `sfx-05-007` | **玻璃清脆轻弹音** | 精致好物展示/细节特写 | WAV · 0.25s · 23.7 KB | [`sfx_05_007_玻璃清脆轻弹音.wav`](sfx_05_007_%E7%8E%BB%E7%92%83%E6%B8%85%E8%84%86%E8%BD%BB%E5%BC%B9%E9%9F%B3.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Mech_Knock_002.wav) |
+| `sfx-05-008` | **节奏轻敲桌面音** | 敲黑板/提醒注意看 | WAV · 0.14s · 13.1 KB | [`sfx_05_008_节奏轻敲桌面音.wav`](sfx_05_008_%E8%8A%82%E5%A5%8F%E8%BD%BB%E6%95%B2%E6%A1%8C%E9%9D%A2%E9%9F%B3.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Metal_Tap_019.wav) |
+| `sfx-05-009` | **科技 HUD 确认提示** | 数据图表弹出/参数对比确认 | WAV · 0.54s · 51.1 KB | [`sfx_05_009_科技_HUD_确认提示.wav`](sfx_05_009_%E7%A7%91%E6%8A%80_HUD_%E7%A1%AE%E8%AE%A4%E6%8F%90%E7%A4%BA.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Core_Confirm_035.wav) |
+| `sfx-05-010` | **目标锁定扫描音** | 红框圈出重点/放大追踪 | WAV · 0.42s · 39.8 KB | [`sfx_05_010_目标锁定扫描音.wav`](sfx_05_010_%E7%9B%AE%E6%A0%87%E9%94%81%E5%AE%9A%E6%89%AB%E6%8F%8F%E9%9F%B3.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Cyber_Pulse_014.wav) |
+| `sfx-05-011` | **AI 雷达探测滴声** | 数码测评/AI 科普画面 | WAV · 0.30s · 28.2 KB | [`sfx_05_011_AI_雷达探测滴声.wav`](sfx_05_011_AI_%E9%9B%B7%E8%BE%BE%E6%8E%A2%E6%B5%8B%E6%BB%B4%E5%A3%B0.wav) | [raitech-studio/kineticsfx-v1](https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Holo_LockOn_016.wav) |
