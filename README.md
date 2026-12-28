@@ -7,7 +7,7 @@
 - 🖼️ **总收录数**：**1979** 张（全部经 Pillow 解码校验 & SHA-256 去重）
 - 🎞️ **动态 GIF**：**825** 张 · **静态图片**：**1154** 张
 - 💬 **带对应文字/配文**：**1818** 张（91.9%）
-- 📦 **总体积**：**314.3 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
+- 📦 **总体积**：**367.1 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
 - 🗂️ **分类数量**：**8** 大主题分类
 
 ## 🗂️ 分类导航
@@ -50,7 +50,18 @@
 | [`sfx/05-daily-and-foley`](sfx/05-daily-and-foley/README.md) | 🎬 **日常拟音 / 相机 / 科技 HUD** | 11 | 相机快门定格、复古电话铃、火焰点燃、机械开关、科技数据 HUD 扫描与锁定。 |
 
 - 音效索引：[`data/sfx-catalog.json`](data/sfx-catalog.json) · [`data/sfx-catalog.csv`](data/sfx-catalog.csv)
-- 命令行搜音效：`python3 scripts/search.py --sfx 震惊` / `python3 scripts/search.py --sfx 弹出`
+- 12 大剪辑节拍「画面 + 音效」预配组合包：[`data/combos.json`](data/combos.json)
+
+## 🤖 AI 自动剪辑直连调用（推荐工作流）
+
+本仓库已针对 **AI Agent 自动化视频剪辑**（Premiere Pro / 剪映 / DaVinci / FFmpeg）完成全量 NLE 规格适配（0 个 `.webp`，100% 原生 JPG/PNG/GIF/WAV/MP3），并内置智能选材工具，详见 [`AGENT_GUIDE.md`](AGENT_GUIDE.md)：
+
+```bash
+# 按口播台词自动识别剪辑节拍，返回高分画面 + 配套音效（JSON）
+python3 scripts/pick_for_edit.py --script-line "结果代码一上线直接报错崩了" --with-sfx --abs-path --json
+# 只要透明底角标贴纸且过滤高版权风险 IP
+python3 scripts/pick_for_edit.py --beat cute --alpha --no-high-copyright --with-sfx
+```
 
 ## 🔍 索引与检索方式
 

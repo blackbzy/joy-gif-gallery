@@ -1,7 +1,7 @@
 {
   "name": "joy-gif-gallery-sfx",
   "description": "100 个剪辑与自媒体高频常用音效（弹出/搞笑/震惊反转/转场嗖声/日常拟音），全部带中文命名与使用场景说明",
-  "generated_at": "2026-12-28T00:07:06Z",
+  "generated_at": "2026-12-28T00:10:45Z",
   "stats": {
     "total": 100,
     "wav": 50,
@@ -67,7 +67,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Bright_Click_007.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Bright_Click_007.wav",
-      "sha256": "a9ecd07b5875046a05254351c47dc313dde6beddf7e7fe50f77d4a04ce79cfac"
+      "sha256": "a9ecd07b5875046a05254351c47dc313dde6beddf7e7fe50f77d4a04ce79cfac",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-002",
@@ -94,7 +99,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Bright_Pop_006.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Bright_Pop_006.wav",
-      "sha256": "e81b25d1f783824c0ff6e45bd8c113fd2db4d749f048c598bf024a21fc6cac72"
+      "sha256": "e81b25d1f783824c0ff6e45bd8c113fd2db4d749f048c598bf024a21fc6cac72",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-003",
@@ -121,7 +131,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Clean_Pluck_004.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Clean_Pluck_004.wav",
-      "sha256": "0060b1a267600b430360dbadcff1b8b9def6d38289d5fde59f6164dbcca1cd09"
+      "sha256": "0060b1a267600b430360dbadcff1b8b9def6d38289d5fde59f6164dbcca1cd09",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "praise",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-004",
@@ -148,7 +164,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Crisp_Ping_020.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Crisp_Ping_020.wav",
-      "sha256": "fe2bafcc4b964b5752bb8d0fbcb0c0f79dbd4a5fdaccd670e5d88d2c0966c248"
+      "sha256": "fe2bafcc4b964b5752bb8d0fbcb0c0f79dbd4a5fdaccd670e5d88d2c0966c248",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cute",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-005",
@@ -175,7 +197,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Modern_Ding_023.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Modern_Ding_023.wav",
-      "sha256": "308aaa2ce714b1b585d3c23a9ef8215b5354e9525fa4c302fffd2a2c80c82f4b"
+      "sha256": "308aaa2ce714b1b585d3c23a9ef8215b5354e9525fa4c302fffd2a2c80c82f4b",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-006",
@@ -202,7 +229,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Quick_Click_027.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Quick_Click_027.wav",
-      "sha256": "7d12645bf8924621454e4418656669e292218aca2067924e1cbfc0cdf6445415"
+      "sha256": "7d12645bf8924621454e4418656669e292218aca2067924e1cbfc0cdf6445415",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-007",
@@ -229,7 +261,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Quick_Pop_026.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Quick_Pop_026.wav",
-      "sha256": "3feb94e0f474804b015a782ba52e60b150261d5654c95e0cb9a48319ad99044d"
+      "sha256": "3feb94e0f474804b015a782ba52e60b150261d5654c95e0cb9a48319ad99044d",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-008",
@@ -256,7 +293,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Soft_Pluck_014.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Soft_Pluck_014.wav",
-      "sha256": "65576ab0aa1036419183e0f3992df17c769e07bbed0c1dfebdc82dd4c6a8d9da"
+      "sha256": "65576ab0aa1036419183e0f3992df17c769e07bbed0c1dfebdc82dd4c6a8d9da",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "praise",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-009",
@@ -283,7 +326,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Subtle_Ping_040.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Subtle_Ping_040.wav",
-      "sha256": "97acca799f3d33ff6ca233db105deb8fbdee8dc9ce802db17d5ca4968b7679d2"
+      "sha256": "97acca799f3d33ff6ca233db105deb8fbdee8dc9ce802db17d5ca4968b7679d2",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-010",
@@ -310,7 +358,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Warm_Ding_033.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/05_Creator_Pops_Accents/Pop_Warm_Ding_033.wav",
-      "sha256": "fb043ff7bc076f8536854b3980891ba0c97c128f790ca71659c67612799b01fc"
+      "sha256": "fb043ff7bc076f8536854b3980891ba0c97c128f790ca71659c67612799b01fc",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "cute",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-011",
@@ -337,7 +392,14 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/arcade/achievement.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/arcade/achievement.mp3",
-      "sha256": "80ed89f8969a2c9eaa491349328437cc40e9fcad277ce2870850910ae4191252"
+      "sha256": "80ed89f8969a2c9eaa491349328437cc40e9fcad277ce2870850910ae4191252",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "praise",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-012",
@@ -364,7 +426,13 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/arcade/bonus.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/arcade/bonus.mp3",
-      "sha256": "37819b60c1879d0accfe10862c13cc2d4e6cbcdad1f1c050b5b52e6d427f56d2"
+      "sha256": "37819b60c1879d0accfe10862c13cc2d4e6cbcdad1f1c050b5b52e6d427f56d2",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "praise",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-013",
@@ -391,7 +459,14 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/arcade/level-up.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/arcade/level-up.mp3",
-      "sha256": "b0dbd2ae10322381131781b39fd3691cf51c52cdbe94f8e68af4093983e955a0"
+      "sha256": "b0dbd2ae10322381131781b39fd3691cf51c52cdbe94f8e68af4093983e955a0",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "praise",
+        "celebrate",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-014",
@@ -417,7 +492,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/arcade/complete.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/arcade/complete.mp3",
-      "sha256": "97517d89b0b2f927c440d73d444e813a23d818f8f4fa66c501ebd9a89fbb636f"
+      "sha256": "97517d89b0b2f927c440d73d444e813a23d818f8f4fa66c501ebd9a89fbb636f",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-015",
@@ -443,7 +523,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/arcade/badge.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/arcade/badge.mp3",
-      "sha256": "0d8bdf4067bc69ace8616b79fba439479087a60d218a4daeb49da4883c570ce4"
+      "sha256": "0d8bdf4067bc69ace8616b79fba439479087a60d218a4daeb49da4883c570ce4",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-016",
@@ -470,7 +555,13 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/arcade/error.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/arcade/error.mp3",
-      "sha256": "b8670ddbb1771c9044ae52f5f7c31cb715dfb064fa89756c45bdb9f5b4014ee6"
+      "sha256": "b8670ddbb1771c9044ae52f5f7c31cb715dfb064fa89756c45bdb9f5b4014ee6",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "fail",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-017",
@@ -497,7 +588,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/glass/mention.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/glass/mention.mp3",
-      "sha256": "674a89800633bf0b144708a97f9f8a2e7d50e1d148dba9742296af76740583f5"
+      "sha256": "674a89800633bf0b144708a97f9f8a2e7d50e1d148dba9742296af76740583f5",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-018",
@@ -524,7 +620,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/glass/check.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/glass/check.mp3",
-      "sha256": "fe96fc73f32cb31a9fe19e6837a2d6d8a87ffdc78122568aa11bb3c69b0aaca9"
+      "sha256": "fe96fc73f32cb31a9fe19e6837a2d6d8a87ffdc78122568aa11bb3c69b0aaca9",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-019",
@@ -550,7 +651,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/glass/info.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/glass/info.mp3",
-      "sha256": "410ab8c1bc19b610679b7fc117d8fcc348b8a31b024ae9a2fc35e9d1f89dc6e5"
+      "sha256": "410ab8c1bc19b610679b7fc117d8fcc348b8a31b024ae9a2fc35e9d1f89dc6e5",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-020",
@@ -577,7 +683,13 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/rubber/drop.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/rubber/drop.mp3",
-      "sha256": "148a0428793665121f0c9a803d33d949d1901ba55c811f0b0cbb01b5d6257fa3"
+      "sha256": "148a0428793665121f0c9a803d33d949d1901ba55c811f0b0cbb01b5d6257fa3",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cute",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-021",
@@ -603,7 +715,14 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/rubber/double-click.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/rubber/double-click.mp3",
-      "sha256": "e3bc98698b011118cb460ed9d7615e114d608dddaebe1263198e10139a60ed91"
+      "sha256": "e3bc98698b011118cb460ed9d7615e114d608dddaebe1263198e10139a60ed91",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "praise",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-022",
@@ -630,7 +749,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/organic/add-to-cart.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/organic/add-to-cart.mp3",
-      "sha256": "66da781ce5bc3e75fa5c493ea0c2c127a11574a990bd01ca035c22266cb046e3"
+      "sha256": "66da781ce5bc3e75fa5c493ea0c2c127a11574a990bd01ca035c22266cb046e3",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-023",
@@ -657,7 +781,14 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/dreamy/coupon.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/dreamy/coupon.mp3",
-      "sha256": "a87dce0549b7b49c73d6ad41f233a8c0ad196c73bf8856f4c5d65675d84f3c80"
+      "sha256": "a87dce0549b7b49c73d6ad41f233a8c0ad196c73bf8856f4c5d65675d84f3c80",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cute",
+        "praise",
+        "cta"
+      ]
     },
     {
       "id": "sfx-01-024",
@@ -683,7 +814,12 @@
       "source_repo": "romainsimon/uisfx",
       "source_path": "packages/uisfx/sounds/studio/blocked.mp3",
       "source_url": "https://github.com/romainsimon/uisfx/blob/main/packages/uisfx/sounds/studio/blocked.mp3",
-      "sha256": "c891ab45b213842a854e0ff8cc951f31525e399c274e862c27aa5718aa05af15"
+      "sha256": "c891ab45b213842a854e0ff8cc951f31525e399c274e862c27aa5718aa05af15",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-02-001",
@@ -710,7 +846,13 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/applause_1.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/applause_1.mp3",
-      "sha256": "cb0b95882ff777bf005f6a23129f407620243c8983cbc96d2e47a4b274707c84"
+      "sha256": "cb0b95882ff777bf005f6a23129f407620243c8983cbc96d2e47a4b274707c84",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "praise"
+      ]
     },
     {
       "id": "sfx-02-002",
@@ -737,7 +879,13 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/laughing-kid.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/laughing-kid.mp3",
-      "sha256": "cd6bb7ee4967c67425e64f6c2ee4199861641190184fccecda021a343fefcb5a"
+      "sha256": "cd6bb7ee4967c67425e64f6c2ee4199861641190184fccecda021a343fefcb5a",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "cute"
+      ]
     },
     {
       "id": "sfx-02-003",
@@ -764,7 +912,12 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/laught_2.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/laught_2.mp3",
-      "sha256": "806da302cb9b918e3e78240e83cae3626937ae221e685759851e33099dbf0eef"
+      "sha256": "806da302cb9b918e3e78240e83cae3626937ae221e685759851e33099dbf0eef",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh"
+      ]
     },
     {
       "id": "sfx-02-004",
@@ -791,7 +944,13 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/kiss.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/kiss.mp3",
-      "sha256": "06eecbf7a7f7f1aa0d5d3ddd595ba44440e316853a01dd9cec151110beb9bbb5"
+      "sha256": "06eecbf7a7f7f1aa0d5d3ddd595ba44440e316853a01dd9cec151110beb9bbb5",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "cute"
+      ]
     },
     {
       "id": "sfx-02-005",
@@ -818,7 +977,12 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/magic.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/magic.mp3",
-      "sha256": "e138587e85395c1910d3d14d1c3a85ab22e53b3a23c14ae9f2e9f3bf229a555b"
+      "sha256": "e138587e85395c1910d3d14d1c3a85ab22e53b3a23c14ae9f2e9f3bf229a555b",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh"
+      ]
     },
     {
       "id": "sfx-02-006",
@@ -845,7 +1009,14 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/sonic-ring.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/sonic-ring.mp3",
-      "sha256": "eb1c0012a6ee2239a3f1ffd730cd243cd638655704220e86ca05d74018c7174f"
+      "sha256": "eb1c0012a6ee2239a3f1ffd730cd243cd638655704220e86ca05d74018c7174f",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "celebrate",
+        "cozy"
+      ]
     },
     {
       "id": "sfx-02-007",
@@ -872,7 +1043,14 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/winning.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/winning.mp3",
-      "sha256": "f1df9fcf393d5e866774cf5b361d7e7a7d092ab5a5ca893ce3d100808304fd76"
+      "sha256": "f1df9fcf393d5e866774cf5b361d7e7a7d092ab5a5ca893ce3d100808304fd76",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "speechless",
+        "celebrate"
+      ]
     },
     {
       "id": "sfx-02-008",
@@ -899,7 +1077,14 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/wrong.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/wrong.mp3",
-      "sha256": "5df6aa7fe437788df321439bda19f878e6d131f2aa12bf4d0bc321a1ec460594"
+      "sha256": "5df6aa7fe437788df321439bda19f878e6d131f2aa12bf4d0bc321a1ec460594",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "speechless",
+        "fail"
+      ]
     },
     {
       "id": "sfx-02-009",
@@ -926,7 +1111,12 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/door-bell.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/door-bell.mp3",
-      "sha256": "823372303532e117d82a6c6f30e0691402ecca9ce53672efd96a00a7ae976cae"
+      "sha256": "823372303532e117d82a6c6f30e0691402ecca9ce53672efd96a00a7ae976cae",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh"
+      ]
     },
     {
       "id": "sfx-02-010",
@@ -953,7 +1143,12 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/gong.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/gong.mp3",
-      "sha256": "21ddca2611b95f0fbf32ebb5f68653582a7200325a263e743d24356558a2e78b"
+      "sha256": "21ddca2611b95f0fbf32ebb5f68653582a7200325a263e743d24356558a2e78b",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh"
+      ]
     },
     {
       "id": "sfx-02-011",
@@ -980,7 +1175,14 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/snoring.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/snoring.mp3",
-      "sha256": "d1dc77281804e1964420b3382bac7e411c3b5ad71b1b9bdc64e0e53541f8802f"
+      "sha256": "d1dc77281804e1964420b3382bac7e411c3b5ad71b1b9bdc64e0e53541f8802f",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "work",
+        "cozy"
+      ]
     },
     {
       "id": "sfx-02-012",
@@ -1007,7 +1209,15 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/stop.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/stop.mp3",
-      "sha256": "e505440139ec9bb0e5988a25986d743bdf7f1f315f8ba137f6884fb4436cc8e9"
+      "sha256": "e505440139ec9bb0e5988a25986d743bdf7f1f315f8ba137f6884fb4436cc8e9",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "laugh",
+        "speechless",
+        "fail"
+      ]
     },
     {
       "id": "sfx-02-013",
@@ -1034,7 +1244,14 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/alarm.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/alarm.mp3",
-      "sha256": "12379be6b25cc6e340f0f64efe6a7b54686164333d61d3f19493150306756a33"
+      "sha256": "12379be6b25cc6e340f0f64efe6a7b54686164333d61d3f19493150306756a33",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "laugh",
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-02-014",
@@ -1062,7 +1279,15 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Anime Wow.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Anime%20Wow.mp3",
-      "sha256": "6d800937da5868a20860ef11464c0c993f501dfb5c3295dafb2d3e8f15bbb700"
+      "sha256": "6d800937da5868a20860ef11464c0c993f501dfb5c3295dafb2d3e8f15bbb700",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "shock",
+        "laugh",
+        "cute",
+        "speechless"
+      ]
     },
     {
       "id": "sfx-02-015",
@@ -1090,7 +1315,14 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/2000 Years Later - Spongebob.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/2000%20Years%20Later%20-%20Spongebob.mp3",
-      "sha256": "8ebf68a5cf5122758340537b338f4a9f050c6f930dcabfe9ddb78ac4f7ccf2ba"
+      "sha256": "8ebf68a5cf5122758340537b338f4a9f050c6f930dcabfe9ddb78ac4f7ccf2ba",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-02-016",
@@ -1118,7 +1350,13 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Bruh.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Bruh.mp3",
-      "sha256": "38328e4376000a112824363b18bcf5302daae0e130c7e2052ce247309fb0690b"
+      "sha256": "38328e4376000a112824363b18bcf5302daae0e130c7e2052ce247309fb0690b",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "speechless"
+      ]
     },
     {
       "id": "sfx-02-017",
@@ -1146,7 +1384,15 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Click, Noice.wav",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Click%2C%20Noice.wav",
-      "sha256": "f5721346a0a06a083d25f39688061055fedc9e4616cbf5d673bba8a2d2055ef3"
+      "sha256": "f5721346a0a06a083d25f39688061055fedc9e4616cbf5d673bba8a2d2055ef3",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "praise",
+        "fail",
+        "cta"
+      ]
     },
     {
       "id": "sfx-02-018",
@@ -1174,7 +1420,13 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Dial Up Internet - Sound Effect (HD).mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Dial%20Up%20Internet%20-%20Sound%20Effect%20%28HD%29.mp3",
-      "sha256": "6e793c1b57cbf5080e4c3a3166ee3346c26ad6910072953c219d1d2248d207a1"
+      "sha256": "6e793c1b57cbf5080e4c3a3166ee3346c26ad6910072953c219d1d2248d207a1",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "question"
+      ]
     },
     {
       "id": "sfx-02-019",
@@ -1202,7 +1454,14 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Kids Cheering.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Kids%20Cheering.mp3",
-      "sha256": "1f4eacde9d7e04b7c90a1d024051ceb3a17ecbfbe537c5aaf76c68fa8d7219bd"
+      "sha256": "1f4eacde9d7e04b7c90a1d024051ceb3a17ecbfbe537c5aaf76c68fa8d7219bd",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "work",
+        "celebrate"
+      ]
     },
     {
       "id": "sfx-02-020",
@@ -1230,7 +1489,14 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Losing Horn - The Price Is Right.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Losing%20Horn%20-%20The%20Price%20Is%20Right.mp3",
-      "sha256": "21ddcd39b42f875fec9fb361f5ba8722d6c8a59bb4232b2bc64a1bcaf1b140ce"
+      "sha256": "21ddcd39b42f875fec9fb361f5ba8722d6c8a59bb4232b2bc64a1bcaf1b140ce",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "fail",
+        "celebrate"
+      ]
     },
     {
       "id": "sfx-02-021",
@@ -1258,7 +1524,13 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Roblox Oof.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Roblox%20Oof.mp3",
-      "sha256": "44d6cc02d6ccf476abd4d35210d768edbf033aad7ee871a329cd2ed045130b29"
+      "sha256": "44d6cc02d6ccf476abd4d35210d768edbf033aad7ee871a329cd2ed045130b29",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "fail"
+      ]
     },
     {
       "id": "sfx-02-022",
@@ -1286,7 +1558,13 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Taco Bell Bong.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Taco%20Bell%20Bong.mp3",
-      "sha256": "49ea674c6b90274f1c5b3206ac6bfd0591ba21a9bc011b9f62646fc5ad297d7e"
+      "sha256": "49ea674c6b90274f1c5b3206ac6bfd0591ba21a9bc011b9f62646fc5ad297d7e",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh",
+        "fail"
+      ]
     },
     {
       "id": "sfx-02-023",
@@ -1313,7 +1591,13 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Suprise Sound.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Suprise%20Sound.mp3",
-      "sha256": "70b5d30a5c388b7ad970f4188e07503288fa4fca924d688d1e21e7e575a1375f"
+      "sha256": "70b5d30a5c388b7ad970f4188e07503288fa4fca924d688d1e21e7e575a1375f",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "shock",
+        "laugh"
+      ]
     },
     {
       "id": "sfx-02-024",
@@ -1340,7 +1624,12 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Woody Laugh1.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Woody%20Laugh1.mp3",
-      "sha256": "d905215c3aeedbc5bc3f86986551812b3071bcabfbe7b6f0c3b40ae8f1ff31a3"
+      "sha256": "d905215c3aeedbc5bc3f86986551812b3071bcabfbe7b6f0c3b40ae8f1ff31a3",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh"
+      ]
     },
     {
       "id": "sfx-02-025",
@@ -1367,7 +1656,12 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Hahahahaha.wav",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Hahahahaha.wav",
-      "sha256": "cbb9fe02757826698664140b438ee249ea885599f779132badaeb42536fffbc7"
+      "sha256": "cbb9fe02757826698664140b438ee249ea885599f779132badaeb42536fffbc7",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "laugh"
+      ]
     },
     {
       "id": "sfx-03-001",
@@ -1392,7 +1686,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Dark_Boom_016.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Dark_Boom_016.wav",
-      "sha256": "d763a76b773c1c50be57262c15d65bb40cc56b6f7a0c8dd30cbdb8370259ca19"
+      "sha256": "d763a76b773c1c50be57262c15d65bb40cc56b6f7a0c8dd30cbdb8370259ca19",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "cute"
+      ]
     },
     {
       "id": "sfx-03-002",
@@ -1417,7 +1717,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Earth_Drop_034.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Earth_Drop_034.wav",
-      "sha256": "d28992a74c7122addbaa3fb195fbbc3387e4ff9d8b8b1f96a10164d4082cadf1"
+      "sha256": "d28992a74c7122addbaa3fb195fbbc3387e4ff9d8b8b1f96a10164d4082cadf1",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-003",
@@ -1442,7 +1747,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Heavy_Hit_012.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Heavy_Hit_012.wav",
-      "sha256": "f2544ca9619bf7975e0d5799a8ae608679bd192c33cc7567d25fe1a8a39ea17e"
+      "sha256": "f2544ca9619bf7975e0d5799a8ae608679bd192c33cc7567d25fe1a8a39ea17e",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-03-004",
@@ -1467,7 +1779,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Metal_Slam_023.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Metal_Slam_023.wav",
-      "sha256": "191cd2c731984d7e3d5f7794e7ae12bdc4cd2da1b52a468d61087c9f143ea253"
+      "sha256": "191cd2c731984d7e3d5f7794e7ae12bdc4cd2da1b52a468d61087c9f143ea253",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-005",
@@ -1492,7 +1809,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Punch_Thud_030.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Punch_Thud_030.wav",
-      "sha256": "84fa3b032969b08d344fd75f00af18c9e9a34b124d40641db3a5455ef27aaa10"
+      "sha256": "84fa3b032969b08d344fd75f00af18c9e9a34b124d40641db3a5455ef27aaa10",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-006",
@@ -1517,7 +1839,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Trailer_Boom_006.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/02_Cinematic_Impacts_Hits/Impact_Trailer_Boom_006.wav",
-      "sha256": "7c6a44fc8b7bb06cb350d03a5dc2400b066b3e74e6823a45cc20fdad7872db2f"
+      "sha256": "7c6a44fc8b7bb06cb350d03a5dc2400b066b3e74e6823a45cc20fdad7872db2f",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-007",
@@ -1543,7 +1870,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Cinema_Brake_021.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Cinema_Brake_021.wav",
-      "sha256": "c4510be08bbe296a18774d3fbdee8e9cdcfaee4b665163e1628d00186645b78d"
+      "sha256": "c4510be08bbe296a18774d3fbdee8e9cdcfaee4b665163e1628d00186645b78d",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "speechless",
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-008",
@@ -1569,7 +1903,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Cyber_Drop_040.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Cyber_Drop_040.wav",
-      "sha256": "70d49ffba25856e8a7fb2b032cc59eddc4edab4ef11058b011cee494a68a776e"
+      "sha256": "70d49ffba25856e8a7fb2b032cc59eddc4edab4ef11058b011cee494a68a776e",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "speechless",
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-009",
@@ -1595,7 +1936,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Heavy_Fall_028.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Heavy_Fall_028.wav",
-      "sha256": "7b39bf85d9261d8d72532598b032f907406fe465e1a65e59b628c4d22455c180"
+      "sha256": "7b39bf85d9261d8d72532598b032f907406fe465e1a65e59b628c4d22455c180",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "speechless",
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-010",
@@ -1621,7 +1969,15 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Power_Sink_019.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Power_Sink_019.wav",
-      "sha256": "c80d031709503b6414e5cf21eeb9a1b0ffbb19357423ebd941f21d88cabda7f9"
+      "sha256": "c80d031709503b6414e5cf21eeb9a1b0ffbb19357423ebd941f21d88cabda7f9",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "speechless",
+        "fail",
+        "work"
+      ]
     },
     {
       "id": "sfx-03-011",
@@ -1647,7 +2003,15 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Smooth_Stop_032.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Smooth_Stop_032.wav",
-      "sha256": "ff771dea2fd1ce24606f549b1d2ccafd5428ff67a3a7c0ceb02d45c1fb6f1db6"
+      "sha256": "ff771dea2fd1ce24606f549b1d2ccafd5428ff67a3a7c0ceb02d45c1fb6f1db6",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "speechless",
+        "fail",
+        "cta"
+      ]
     },
     {
       "id": "sfx-03-012",
@@ -1673,7 +2037,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Tape_Brake_006.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/07_Downers_Tape_Stops/Downer_Tape_Brake_006.wav",
-      "sha256": "8b06083d09b30971508977614c1196a03d3b40932bf06edb4c410c5390c9aebf"
+      "sha256": "8b06083d09b30971508977614c1196a03d3b40932bf06edb4c410c5390c9aebf",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "speechless",
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-013",
@@ -1698,7 +2069,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Bright_Ascent_020.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Bright_Ascent_020.wav",
-      "sha256": "806f4c4574a2b9a632c79873879c6118e1ca437fd8f72de1a52adde2ad7a2e6b"
+      "sha256": "806f4c4574a2b9a632c79873879c6118e1ca437fd8f72de1a52adde2ad7a2e6b",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-014",
@@ -1723,7 +2099,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Cinema_Lift_004.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Cinema_Lift_004.wav",
-      "sha256": "8a90e5c7824fac1017eb57a406bd001bd44a00eff759a83b50ce3c43772e122d"
+      "sha256": "8a90e5c7824fac1017eb57a406bd001bd44a00eff759a83b50ce3c43772e122d",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-015",
@@ -1748,7 +2129,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Dark_Build_013.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Dark_Build_013.wav",
-      "sha256": "da3961c8465ef2838f1c6265ea9846d656f4e95fa3d9ea07b9dd9f93491165e9"
+      "sha256": "da3961c8465ef2838f1c6265ea9846d656f4e95fa3d9ea07b9dd9f93491165e9",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-016",
@@ -1773,7 +2159,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Fast_Swell_036.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/03_Risers_Tension/Riser_Fast_Swell_036.wav",
-      "sha256": "f01534db441c98fb68f81088dca7402d6aaf06f42cad6c7725a245a0fa4584a1"
+      "sha256": "f01534db441c98fb68f81088dca7402d6aaf06f42cad6c7725a245a0fa4584a1",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock"
+      ]
     },
     {
       "id": "sfx-03-017",
@@ -1797,7 +2188,13 @@
       "source_repo": "ChenPeleg/effects",
       "source_path": "src/assets/audio/glass-breaking.mp3",
       "source_url": "https://github.com/ChenPeleg/effects/blob/main/src/assets/audio/glass-breaking.mp3",
-      "sha256": "7e4c95cb2a098c6f9fd10d7b0c7a33a47b313a3192497a58530f401072ea36e2"
+      "sha256": "7e4c95cb2a098c6f9fd10d7b0c7a33a47b313a3192497a58530f401072ea36e2",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "shock",
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-018",
@@ -1821,7 +2218,13 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Hitmarker.wav",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Hitmarker.wav",
-      "sha256": "2f772373baaed1f5ec16b28ff63a9301b3bdd0195e9bcfdabb3c7ed1c89e92a0"
+      "sha256": "2f772373baaed1f5ec16b28ff63a9301b3bdd0195e9bcfdabb3c7ed1c89e92a0",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "shock",
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-019",
@@ -1846,7 +2249,12 @@
       "source_repo": "jschiro99/MemeSoundboard",
       "source_path": "Soundboard/Wasted.mp3",
       "source_url": "https://github.com/jschiro99/MemeSoundboard/blob/main/Soundboard/Wasted.mp3",
-      "sha256": "f0bc774d58811f01071f3154d72589b8975abf75b974e168259b6826139d2d04"
+      "sha256": "f0bc774d58811f01071f3154d72589b8975abf75b974e168259b6826139d2d04",
+      "nle_compatible": true,
+      "copyright_tier": "high",
+      "beats": [
+        "fail"
+      ]
     },
     {
       "id": "sfx-03-020",
@@ -1870,7 +2278,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/rise-1.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/rise-1.mp3",
-      "sha256": "8b14dcf300fc477494990b3cb690d094e7d830dadb197705679f573eabbc10db"
+      "sha256": "8b14dcf300fc477494990b3cb690d094e7d830dadb197705679f573eabbc10db",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-001",
@@ -1895,7 +2309,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Air_Flyby_017.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Air_Flyby_017.wav",
-      "sha256": "d5370fdac6242e7d8c83cb0b6f46f458a1555521e7379350eb44faf868a2a146"
+      "sha256": "d5370fdac6242e7d8c83cb0b6f46f458a1555521e7379350eb44faf868a2a146",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-002",
@@ -1920,7 +2340,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Cinema_Pass_015.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Cinema_Pass_015.wav",
-      "sha256": "5f75fc9d41e2c25d19533ae257c1ec8e76fc6295ce0ddfc8e426f18405714364"
+      "sha256": "5f75fc9d41e2c25d19533ae257c1ec8e76fc6295ce0ddfc8e426f18405714364",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-003",
@@ -1945,7 +2371,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Deep_Sweep_008.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Deep_Sweep_008.wav",
-      "sha256": "641a62bf9a15df9bb5ef9cf6f4b1281fd01225e59dddcf1150031d8f8bb83df5"
+      "sha256": "641a62bf9a15df9bb5ef9cf6f4b1281fd01225e59dddcf1150031d8f8bb83df5",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-004",
@@ -1970,7 +2402,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Fast_Swipe_001.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Fast_Swipe_001.wav",
-      "sha256": "11551180c4cc1d4c20b6750144774e25c82e1acd0a3619c5318d0cf88e160abc"
+      "sha256": "11551180c4cc1d4c20b6750144774e25c82e1acd0a3619c5318d0cf88e160abc",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-005",
@@ -1995,7 +2433,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Sharp_Whip_034.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Sharp_Whip_034.wav",
-      "sha256": "96bb320c09e9e9a9dd36a022bb9594fa3db96f344a4e696e4ae28c8de384cc68"
+      "sha256": "96bb320c09e9e9a9dd36a022bb9594fa3db96f344a4e696e4ae28c8de384cc68",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-006",
@@ -2020,7 +2465,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Sub_Flyby_022.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/01_Whooshes_Swooshes/Whoosh_Sub_Flyby_022.wav",
-      "sha256": "23988742a12d487165261f76db6fd638189f6ad5abcca69e692956c05fe59cdf"
+      "sha256": "23988742a12d487165261f76db6fd638189f6ad5abcca69e692956c05fe59cdf",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-007",
@@ -2045,7 +2496,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Air_Flip_021.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Air_Flip_021.wav",
-      "sha256": "8eee4dabf83596b8190e8c402687ef6bafc793a95cc2d0cc555da2d8b0dc71ec"
+      "sha256": "8eee4dabf83596b8190e8c402687ef6bafc793a95cc2d0cc555da2d8b0dc71ec",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-008",
@@ -2070,7 +2527,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Card_Shift_004.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Card_Shift_004.wav",
-      "sha256": "8715d2037f6c32531477af49c74386c50578bb2a0a142f5e8bce6e507ed9c108"
+      "sha256": "8715d2037f6c32531477af49c74386c50578bb2a0a142f5e8bce6e507ed9c108",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-009",
@@ -2095,7 +2558,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Page_Glide_007.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Page_Glide_007.wav",
-      "sha256": "f9ad825de5d995953e4505f8ea53d6dacbfc3e1c0c45b8846718b1c9c97e1519"
+      "sha256": "f9ad825de5d995953e4505f8ea53d6dacbfc3e1c0c45b8846718b1c9c97e1519",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-010",
@@ -2120,7 +2589,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Quick_Turn_018.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/09_Swipes_Page_Turns/Swipe_Quick_Turn_018.wav",
-      "sha256": "3c8823f0ee962ec451b160e070b964d42034457a52e87ca007bd6e09bb571d0a"
+      "sha256": "3c8823f0ee962ec451b160e070b964d42034457a52e87ca007bd6e09bb571d0a",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-011",
@@ -2145,7 +2620,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Bit_Cut_025.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Bit_Cut_025.wav",
-      "sha256": "d844d7be60cc7e7edd837fb5c084a08c8c65d6995bd4c0fcd1b0502811a21bb2"
+      "sha256": "d844d7be60cc7e7edd837fb5c084a08c8c65d6995bd4c0fcd1b0502811a21bb2",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-012",
@@ -2170,7 +2651,14 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Circuit_Warp_032.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Circuit_Warp_032.wav",
-      "sha256": "6872545e21295451183e8eee22a41e6cc4d73a2486edfb895a5e2467a95b0f4c"
+      "sha256": "6872545e21295451183e8eee22a41e6cc4d73a2486edfb895a5e2467a95b0f4c",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-013",
@@ -2195,7 +2683,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Data_Slice_008.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Data_Slice_008.wav",
-      "sha256": "23dc5e18cccc27b1d3ba7cac3f9a426d0dfea61a7216269346ac6e962a158c36"
+      "sha256": "23dc5e18cccc27b1d3ba7cac3f9a426d0dfea61a7216269346ac6e962a158c36",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-014",
@@ -2220,7 +2714,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Neon_Zap_029.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/04_Glitch_Digital_Transitions/Glitch_Neon_Zap_029.wav",
-      "sha256": "d5c12f6135fde208431bfd5c926fa51691899f072dc64fc2e654cd80212f2671"
+      "sha256": "d5c12f6135fde208431bfd5c926fa51691899f072dc64fc2e654cd80212f2671",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-015",
@@ -2244,7 +2744,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/spin-alt1.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/spin-alt1.mp3",
-      "sha256": "251f02834faadaeb8dea5dd120e539bd87c8ae2e68327d11427f08f624e831c3"
+      "sha256": "251f02834faadaeb8dea5dd120e539bd87c8ae2e68327d11427f08f624e831c3",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-016",
@@ -2268,7 +2774,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/spin-alt2.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/spin-alt2.mp3",
-      "sha256": "74a3f4df8de4b4a758cb8dfdd293563dfe748b47fcddf2ee06d9a2e2e76c35a6"
+      "sha256": "74a3f4df8de4b4a758cb8dfdd293563dfe748b47fcddf2ee06d9a2e2e76c35a6",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-017",
@@ -2292,7 +2804,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/flash-1.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/flash-1.mp3",
-      "sha256": "c84cb2d783b4ae1d5bad5401d9f01cddb4dc75de058d1ff5f7b3daaee4a2490c"
+      "sha256": "c84cb2d783b4ae1d5bad5401d9f01cddb4dc75de058d1ff5f7b3daaee4a2490c",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-018",
@@ -2316,7 +2834,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/slide-3.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/slide-3.mp3",
-      "sha256": "8338248764f46fb8ce6e143998609d8acd8e186bc43afd6ecfbec9eb5e229e3b"
+      "sha256": "8338248764f46fb8ce6e143998609d8acd8e186bc43afd6ecfbec9eb5e229e3b",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-019",
@@ -2340,7 +2864,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/paper-1.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/paper-1.mp3",
-      "sha256": "fb532274baa823411cda8180fffc4fa7f1fdd18441e0373cc7deb3a5e50b22c2"
+      "sha256": "fb532274baa823411cda8180fffc4fa7f1fdd18441e0373cc7deb3a5e50b22c2",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-04-020",
@@ -2364,7 +2894,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/glitch-3.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/glitch-3.mp3",
-      "sha256": "c94b8c8d13beb2bab1451f615b5bec36a047c6aaf073486e0ec018dcbe921e93"
+      "sha256": "c94b8c8d13beb2bab1451f615b5bec36a047c6aaf073486e0ec018dcbe921e93",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "bye_run",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-001",
@@ -2391,7 +2927,12 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/cam-1.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/cam-1.mp3",
-      "sha256": "fc92ee68705e07478589719e75d367ebfd6760dcd0113447e863c39714b81d89"
+      "sha256": "fc92ee68705e07478589719e75d367ebfd6760dcd0113447e863c39714b81d89",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-002",
@@ -2417,7 +2958,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/phone-2.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/phone-2.mp3",
-      "sha256": "68aacfe5427b9e2cdaaa6f27a70ecc515036e38991cd2acd63aa19fa5df4324b"
+      "sha256": "68aacfe5427b9e2cdaaa6f27a70ecc515036e38991cd2acd63aa19fa5df4324b",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-003",
@@ -2444,7 +2991,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/burn-combo-1.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/burn-combo-1.mp3",
-      "sha256": "73abf761b4942d25c4431641ed021a98fb22877c84af1832ddef58c04aee2a24"
+      "sha256": "73abf761b4942d25c4431641ed021a98fb22877c84af1832ddef58c04aee2a24",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-004",
@@ -2470,7 +3023,13 @@
       "source_repo": "zup2885-cell/sound-effects-library",
       "source_path": "docs/audio/mp3/crackle.mp3",
       "source_url": "https://github.com/zup2885-cell/sound-effects-library/blob/main/docs/audio/mp3/crackle.mp3",
-      "sha256": "bd1589a3e43a48c4ada036a5316a3ea112d132697d84aded36b3a2d865870d59"
+      "sha256": "bd1589a3e43a48c4ada036a5316a3ea112d132697d84aded36b3a2d865870d59",
+      "nle_compatible": true,
+      "copyright_tier": "medium",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-005",
@@ -2495,7 +3054,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Dial_Flick_028.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Dial_Flick_028.wav",
-      "sha256": "92e9039afdda3e20976461ad7861bf20190545f05b75bc07b86452e098e6980a"
+      "sha256": "92e9039afdda3e20976461ad7861bf20190545f05b75bc07b86452e098e6980a",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-006",
@@ -2520,7 +3085,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Glass_Switch_021.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Glass_Switch_021.wav",
-      "sha256": "a7f622146cd82213af6a865da4de1f6837b2f9d465730fee5e52eb54717203ad"
+      "sha256": "a7f622146cd82213af6a865da4de1f6837b2f9d465730fee5e52eb54717203ad",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-007",
@@ -2545,7 +3116,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Mech_Knock_002.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Mech_Knock_002.wav",
-      "sha256": "718c226e38291c9eae92257ebfb2d0c7d895adde5df0cd41d6f9b2375b24820d"
+      "sha256": "718c226e38291c9eae92257ebfb2d0c7d895adde5df0cd41d6f9b2375b24820d",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-008",
@@ -2570,7 +3147,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Metal_Tap_019.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/06_Foley_Texture_Clicks/Foley_Metal_Tap_019.wav",
-      "sha256": "11d56096956f057f2aaf266aa1165813c45145aa41d8da1bc7a7faea0a014dec"
+      "sha256": "11d56096956f057f2aaf266aa1165813c45145aa41d8da1bc7a7faea0a014dec",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-009",
@@ -2596,7 +3179,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Core_Confirm_035.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Core_Confirm_035.wav",
-      "sha256": "37c609a5c7583068a17becb9b8132f836fe1b366ba09dc000518a266f6446f32"
+      "sha256": "37c609a5c7583068a17becb9b8132f836fe1b366ba09dc000518a266f6446f32",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-010",
@@ -2622,7 +3211,13 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Cyber_Pulse_014.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Cyber_Pulse_014.wav",
-      "sha256": "d15a59518fcd5fb8db06d44eb665b58a9610dadca5238e98dad33522a258a888"
+      "sha256": "d15a59518fcd5fb8db06d44eb665b58a9610dadca5238e98dad33522a258a888",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work",
+        "cta"
+      ]
     },
     {
       "id": "sfx-05-011",
@@ -2648,7 +3243,12 @@
       "source_repo": "raitech-studio/kineticsfx-v1",
       "source_path": "KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Holo_LockOn_016.wav",
       "source_url": "https://github.com/raitech-studio/kineticsfx-v1/blob/main/KineticSFX_v1.0_Master/10_Tech_SciFi_HUD/SciFi_Holo_LockOn_016.wav",
-      "sha256": "2458b88e9a73d6ccd7ee478f4b6dec5f778e26a12010584345dcf98790313784"
+      "sha256": "2458b88e9a73d6ccd7ee478f4b6dec5f778e26a12010584345dcf98790313784",
+      "nle_compatible": true,
+      "copyright_tier": "low",
+      "beats": [
+        "work"
+      ]
     }
   ]
 }

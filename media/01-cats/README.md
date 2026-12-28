@@ -15,7 +15,7 @@
 | `01-003` | <img src="01_003_KFC.jpg" width="130" alt="KFC"> | **KFC** | JPEG<br>735×761 · 48.3 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/KFC.jpg) |
 | `01-004` | <img src="01_004_McDonald_s_2.jpg" width="130" alt="McDonald's 2"> | **McDonald's 2** | JPEG<br>736×575 · 26.6 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/McDonald%27s%202.jpeg) |
 | `01-005` | <img src="01_005_Patrick_Star.jpg" width="130" alt="Patrick Star"> | **Patrick Star** | JPEG<br>640×640 · 34.2 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/Patrick%20Star.jpeg) |
-| `01-006` | <img src="01_006_airport.webp" width="130" alt="airport"> | **airport** | WEBP<br>976×880 · 88.4 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/airport.webp) |
+| `01-006` | <img src="01_006_airport.png" width="130" alt="airport"> | **airport** | PNG<br>976×880 · 914.6 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/airport.webp) |
 | `01-007` | <img src="01_007_backrooms.jpg" width="130" alt="backrooms"> | **backrooms** | JPEG<br>735×618 · 37.1 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/backrooms.jpeg) |
 | `01-008` | <img src="01_008_bee.jpg" width="130" alt="bee"> | **bee** | JPEG<br>736×736 · 37.9 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/bee.jpeg) |
 | `01-009` | <img src="01_009_blublublublu.jpg" width="130" alt="blublublublu"> | **blublublublu** | JPEG<br>735×715 · 28.9 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/blublublublu.jpg) |
@@ -30,7 +30,7 @@
 | `01-018` | <img src="01_018_costco.jpg" width="130" alt="costco"> | **costco** | JPEG<br>735×649 · 57.7 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/costco.jpeg) |
 | `01-019` | <img src="01_019_couble.jpg" width="130" alt="couble"> | **couble** | JPEG<br>735×744 · 26.5 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/couble.jpg) |
 | `01-020` | <img src="01_020_cow_boy.jpg" width="130" alt="cow boy"> | **cow boy** | JPEG<br>1200×1200 · 36.7 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/cow%20boy.jpg) |
-| `01-021` | <img src="01_021_desk.webp" width="130" alt="desk"> | **desk** | WEBP<br>976×949 · 46.2 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/desk.webp) |
+| `01-021` | <img src="01_021_desk.png" width="130" alt="desk"> | **desk** | PNG<br>976×949 · 608.6 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/desk.webp) |
 | `01-022` | <img src="01_022_double.jpg" width="130" alt="double"> | **double** | JPEG<br>735×663 · 25.0 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/double.jpg) |
 | `01-023` | <img src="01_023_driving.jpg" width="130" alt="driving"> | **driving** | JPEG<br>680×510 · 22.3 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/driving.jpeg) |
 | `01-024` | <img src="01_024_drooling_life_cycle.jpg" width="130" alt="drooling life cycle"> | **drooling life cycle** | JPEG<br>680×680 · 22.3 KB | [shehap0/Drooling-Cats](https://github.com/shehap0/Drooling-Cats/blob/main/drooling%20life%20cycle.jpeg) |
@@ -302,16 +302,16 @@
 | ID | 预览 | 对应文字 / 描述 | 类型与规格 | 来源 |
 |---|---|---|---|---|
 | `01-181` | <img src="01_181_Funny_Cat_Action_1.gif" width="130" alt="Funny Cat Action #1"> | **Funny Cat Action #1** | GIF · 63帧<br>220×275 · 893.9 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/1.gif) |
-| `01-182` | <img src="01_182_Funny_Cat_Action_10.webp" width="130" alt="Funny Cat Action #10"> | **Funny Cat Action #10** | GIF · 25帧<br>336×480 · 830.0 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/10.gif) |
+| `01-182` | <img src="01_182_Funny_Cat_Action_10.gif" width="130" alt="Funny Cat Action #10"> | **Funny Cat Action #10** | GIF · 25帧<br>336×480 · 1.55 MB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/10.gif) |
 | `01-183` | <img src="01_183_Funny_Cat_Action_11.gif" width="130" alt="Funny Cat Action #11"> | **Funny Cat Action #11** | GIF · 12帧<br>500×281 · 557.1 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/11.gif) |
-| `01-184` | <img src="01_184_Funny_Cat_Action_2.webp" width="130" alt="Funny Cat Action #2"> | **Funny Cat Action #2** | GIF · 13帧<br>248×331 · 58.9 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/2.gif) |
-| `01-185` | <img src="01_185_Funny_Cat_Action_3.webp" width="130" alt="Funny Cat Action #3"> | **Funny Cat Action #3** | GIF · 15帧<br>480×480 · 315.8 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/3.gif) |
-| `01-186` | <img src="01_186_Funny_Cat_Action_4.webp" width="130" alt="Funny Cat Action #4"> | **Funny Cat Action #4** | GIF · 6帧<br>480×400 · 351.8 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/4.gif) |
-| `01-187` | <img src="01_187_Funny_Cat_Action_5.webp" width="130" alt="Funny Cat Action #5"> | **Funny Cat Action #5** | GIF · 35帧<br>406×332 · 554.6 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/5.gif) |
+| `01-184` | <img src="01_184_Funny_Cat_Action_2.gif" width="130" alt="Funny Cat Action #2"> | **Funny Cat Action #2** | GIF · 13帧<br>248×331 · 356.9 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/2.gif) |
+| `01-185` | <img src="01_185_Funny_Cat_Action_3.gif" width="130" alt="Funny Cat Action #3"> | **Funny Cat Action #3** | GIF · 15帧<br>480×480 · 825.2 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/3.gif) |
+| `01-186` | <img src="01_186_Funny_Cat_Action_4.gif" width="130" alt="Funny Cat Action #4"> | **Funny Cat Action #4** | GIF · 6帧<br>480×400 · 617.7 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/4.gif) |
+| `01-187` | <img src="01_187_Funny_Cat_Action_5.gif" width="130" alt="Funny Cat Action #5"> | **Funny Cat Action #5** | GIF · 35帧<br>406×332 · 1.21 MB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/5.gif) |
 | `01-188` | <img src="01_188_Funny_Cat_Action_6.gif" width="130" alt="Funny Cat Action #6"> | **Funny Cat Action #6** | GIF · 80帧<br>168×168 · 793.2 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/6.gif) |
-| `01-189` | <img src="01_189_Funny_Cat_Action_7.webp" width="130" alt="Funny Cat Action #7"> | **Funny Cat Action #7** | GIF · 22帧<br>500×281 · 476.3 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/7.gif) |
-| `01-190` | <img src="01_190_Funny_Cat_Action_8.webp" width="130" alt="Funny Cat Action #8"> | **Funny Cat Action #8** | GIF · 19帧<br>480×250 · 412.0 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/8.gif) |
-| `01-191` | <img src="01_191_Funny_Cat_Action_9.webp" width="130" alt="Funny Cat Action #9"> | **Funny Cat Action #9** | GIF · 66帧<br>372×364 · 703.3 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/9.gif) |
+| `01-189` | <img src="01_189_Funny_Cat_Action_7.gif" width="130" alt="Funny Cat Action #7"> | **Funny Cat Action #7** | GIF · 22帧<br>500×281 · 1.05 MB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/7.gif) |
+| `01-190` | <img src="01_190_Funny_Cat_Action_8.gif" width="130" alt="Funny Cat Action #8"> | **Funny Cat Action #8** | GIF · 19帧<br>480×250 · 841.4 KB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/8.gif) |
+| `01-191` | <img src="01_191_Funny_Cat_Action_9.gif" width="130" alt="Funny Cat Action #9"> | **Funny Cat Action #9** | GIF · 66帧<br>372×364 · 2.58 MB | [ruairidhwm/action-cats](https://github.com/ruairidhwm/action-cats/blob/master/assets/9.gif) |
 
 ## 带字喵星人 (1)
 

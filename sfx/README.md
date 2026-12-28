@@ -2,7 +2,7 @@
 
 > 精选 **100** 个视频剪辑（PR / 剪映 / 达芬奇）与自媒体高频常用音效（**50 个 WAV + 50 个 MP3**，总大小仅 **6.7 MB**），全部中文语义命名、附带剪辑适用场景，支持 Everything / Finder / Billfish / XnView MP / Eagle 毫秒检索。
 
-- [← 返回仓库首页](../README.md) · [📄 JSON 索引](../data/sfx-catalog.json) · [📊 CSV 表格](../data/sfx-catalog.csv)
+- [← 返回仓库首页](../README.md) · [🤖 AI 自动剪辑调用指南](../AGENT_GUIDE.md) · [📄 JSON 索引](../data/sfx-catalog.json) · [📊 CSV 表格](../data/sfx-catalog.csv)
 
 ## 🗂️ 音效分类导航
 

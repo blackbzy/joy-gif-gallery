@@ -1,0 +1,2456 @@
+{
+  "beats": {
+    "shock": {
+      "beat": "shock",
+      "zh": "震惊 / 反转 / 瞳孔地震",
+      "trigger_keywords": [
+        "震惊",
+        "没想到",
+        "竟然",
+        "居然",
+        "离谱",
+        "惊了",
+        "反转",
+        "吓",
+        "目瞪口呆",
+        "瞳孔",
+        "卧",
+        "what"
+      ],
+      "default_overlay_sec": 1.6,
+      "total_visuals": 18,
+      "total_sfx": 21,
+      "top_visuals": [
+        {
+          "id": "06-254",
+          "path": "media/06-chinese-memes-with-text/06_254_吓得我都坐在地上了.jpg",
+          "text": "吓得我都坐在地上了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-258",
+          "path": "media/06-chinese-memes-with-text/06_258_震惊.jpg",
+          "text": "震惊",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-292",
+          "path": "media/06-chinese-memes-with-text/06_292_吓得我成斗鸡眼了.jpg",
+          "text": "吓得我成斗鸡眼了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-133",
+          "path": "media/06-chinese-memes-with-text/06_133_卧槽_好牛逼_快鼓掌.gif",
+          "text": "卧槽,好牛逼,快鼓掌",
+          "resolution_tier": "medium",
+          "is_animated": true,
+          "duration_sec": 0.2,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-065",
+          "path": "media/01-cats/01_065_震惊猫.gif",
+          "text": "震惊猫",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 1.47,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "03-118",
+          "path": "media/03-pandas-and-animals/03_118_卧槽.gif",
+          "text": "卧槽",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 1.0,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "03-165",
+          "path": "media/03-pandas-and-animals/03_165_吓到跌倒.gif",
+          "text": "吓到跌倒",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 1.5,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "04-011",
+          "path": "media/04-cute-and-wholesome/04_011_震惊_首批常用.gif",
+          "text": "震惊 [首批常用]",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 1.1,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "04-032",
+          "path": "media/04-cute-and-wholesome/04_032_离谱_对不合理情况感到荒谬.gif",
+          "text": "离谱（对不合理情况感到荒谬）",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 1.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "05-062",
+          "path": "media/05-funny-reactions/05_062_bamboozled_astonished.gif",
+          "text": "bamboozled astonished",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 1.75,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "06-158",
+          "path": "media/06-chinese-memes-with-text/06_158_我吓得都飞到了天上.gif",
+          "text": "我吓得都飞到了天上",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 0.6,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "07-048",
+          "path": "media/07-programmer-and-work/07_048_吓得我代码都出BUG了.gif",
+          "text": "吓得我代码都出BUG了",
+          "resolution_tier": "sticker",
+          "is_animated": true,
+          "duration_sec": 3.5,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-03-004",
+          "path": "sfx/03-impacts-and-tension/sfx_03_004_大地闷响冲击.wav",
+          "text": "大地闷响冲击",
+          "scene": "霸气登场/压力拉满",
+          "duration_sec": 1.0,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-001",
+          "path": "sfx/03-impacts-and-tension/sfx_03_001_深沉电影重击_Boom.wav",
+          "text": "深沉电影重击 Boom",
+          "scene": "震惊猫/大事不好/重磅结论砸出",
+          "duration_sec": 1.05,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-010",
+          "path": "sfx/03-impacts-and-tension/sfx_03_010_能量骤降断电.wav",
+          "text": "能量骤降断电",
+          "scene": "电量耗尽/下班累瘫/摆烂",
+          "duration_sec": 1.05,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-006",
+          "path": "sfx/03-impacts-and-tension/sfx_03_006_史诗级震撼收尾.wav",
+          "text": "史诗级震撼收尾",
+          "scene": "大结局/核心金句定格",
+          "duration_sec": 1.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-007",
+          "path": "sfx/03-impacts-and-tension/sfx_03_007_电影感磁带急停.wav",
+          "text": "电影感磁带急停",
+          "scene": "突然冷场/画风突变/尴尬定格",
+          "duration_sec": 1.24,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-002",
+          "path": "sfx/03-impacts-and-tension/sfx_03_002_低频震撼坠落.wav",
+          "text": "低频震撼坠落",
+          "scene": "突发反转/震撼数据落地",
+          "duration_sec": 1.28,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "laugh": {
+      "beat": "laugh",
+      "zh": "爆笑 / 搞笑 / 沙雕瞬间",
+      "trigger_keywords": [
+        "笑",
+        "哈哈",
+        "滑稽",
+        "沙雕",
+        "乐",
+        "幽默",
+        "皮",
+        "搞笑",
+        "开心",
+        "funny",
+        "laugh",
+        "lol"
+      ],
+      "default_overlay_sec": 1.8,
+      "total_visuals": 1570,
+      "total_sfx": 28,
+      "top_visuals": [
+        {
+          "id": "01-084",
+          "path": "media/01-cats/01_084_舔舔爪子猫.gif",
+          "text": "舔舔爪子猫",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.2,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-098",
+          "path": "media/01-cats/01_098_左右互博_左右摇摆猫.gif",
+          "text": "左右互博 左右摇摆猫",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.1,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-099",
+          "path": "media/01-cats/01_099_击掌猫.gif",
+          "text": "击掌猫",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.3,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-149",
+          "path": "media/01-cats/01_149_lazy.gif",
+          "text": "lazy",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 3.9,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "01-183",
+          "path": "media/01-cats/01_183_Funny_Cat_Action_11.gif",
+          "text": "Funny Cat Action #11",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.44,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-189",
+          "path": "media/01-cats/01_189_Funny_Cat_Action_7.gif",
+          "text": "Funny Cat Action #7",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.76,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "05-081",
+          "path": "media/05-funny-reactions/05_081_heh_huh.gif",
+          "text": "heh huh",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 5.1,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "05-154",
+          "path": "media/05-funny-reactions/05_154_旋转滑稽2.gif",
+          "text": "旋转滑稽2",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.77,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "06-093",
+          "path": "media/06-chinese-memes-with-text/06_093_敲桌子.gif",
+          "text": "敲桌子",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.2,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "06-168",
+          "path": "media/06-chinese-memes-with-text/06_168_夹心酱.gif",
+          "text": "夹心酱",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 2.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-064",
+          "path": "media/01-cats/01_064_公主你的士兵报道猫.jpg",
+          "text": "公主你的士兵报道猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-066",
+          "path": "media/01-cats/01_066_我一脚丫子踹死你猫.jpg",
+          "text": "我一脚丫子踹死你猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-010",
+          "path": "sfx/01-pops-and-ui/sfx_01_010_俏皮弹性啵声.wav",
+          "text": "俏皮弹性啵声（Pop Warm Ding 033）",
+          "scene": "萌宠/搞笑贴纸弹跳",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-021",
+          "path": "sfx/01-pops-and-ui/sfx_01_021_俏皮双击确认音.mp3",
+          "text": "俏皮双击确认音",
+          "scene": "双击点赞/鼠标连点画面",
+          "duration_sec": 0.31,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-006",
+          "path": "sfx/02-funny-and-comedy/sfx_02_006_吃金币叮铃声.mp3",
+          "text": "吃金币叮铃声",
+          "scene": "搞钱/发红包/收益到账",
+          "duration_sec": 1.01,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-011",
+          "path": "sfx/01-pops-and-ui/sfx_01_011_成就达成提示音.mp3",
+          "text": "成就达成提示音",
+          "scene": "目标完成/高光时刻/点赞鼓励",
+          "duration_sec": 1.1,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-005",
+          "path": "sfx/02-funny-and-comedy/sfx_02_005_魔法变身闪耀.mp3",
+          "text": "魔法变身闪耀",
+          "scene": "神奇操作/变装/大变活人",
+          "duration_sec": 1.8,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-008",
+          "path": "sfx/02-funny-and-comedy/sfx_02_008_答错尴尬嗡嗡.mp3",
+          "text": "答错尴尬嗡嗡",
+          "scene": "翻车/回答错误/避坑打叉",
+          "duration_sec": 2.09,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "cute": {
+      "beat": "cute",
+      "zh": "单纯可爱 / 萌宠 / 治愈",
+      "trigger_keywords": [
+        "可爱",
+        "萌",
+        "猫",
+        "小猫",
+        "熊猫",
+        "狗",
+        "汪",
+        "鸭",
+        "企鹅",
+        "仓鼠",
+        "比心",
+        "心心"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 1122,
+      "total_sfx": 8,
+      "top_visuals": [
+        {
+          "id": "01-084",
+          "path": "media/01-cats/01_084_舔舔爪子猫.gif",
+          "text": "舔舔爪子猫",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.2,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-098",
+          "path": "media/01-cats/01_098_左右互博_左右摇摆猫.gif",
+          "text": "左右互博 左右摇摆猫",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.1,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-099",
+          "path": "media/01-cats/01_099_击掌猫.gif",
+          "text": "击掌猫",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.3,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-149",
+          "path": "media/01-cats/01_149_lazy.gif",
+          "text": "lazy",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 3.9,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "01-183",
+          "path": "media/01-cats/01_183_Funny_Cat_Action_11.gif",
+          "text": "Funny Cat Action #11",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.44,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-189",
+          "path": "media/01-cats/01_189_Funny_Cat_Action_7.gif",
+          "text": "Funny Cat Action #7",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.76,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "03-046",
+          "path": "media/03-pandas-and-animals/03_046_可爱大熊猫动态瞬间_1_冷知识_Giant_pandas_are_nat.gif",
+          "text": "可爱大熊猫动态瞬间 #1（冷知识：Giant pandas are native to China.）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 4.08,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "03-049",
+          "path": "media/03-pandas-and-animals/03_049_可爱大熊猫动态瞬间_12_冷知识_They_are_excellent.gif",
+          "text": "可爱大熊猫动态瞬间 #12（冷知识：They are excellent climbers.）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.8,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "03-050",
+          "path": "media/03-pandas-and-animals/03_050_可爱大熊猫动态瞬间_13_冷知识_Pandas_have_strong.gif",
+          "text": "可爱大熊猫动态瞬间 #13（冷知识：Pandas have strong jaws and teeth for crushing bamboo.）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.35,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-063",
+          "path": "media/03-pandas-and-animals/03_063_可爱大熊猫动态瞬间_31_冷知识_They_are_crepuscula.gif",
+          "text": "可爱大熊猫动态瞬间 #31（冷知识：They are crepuscular, meaning they are most active during dawn and dusk.）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.92,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "03-071",
+          "path": "media/03-pandas-and-animals/03_071_可爱大熊猫动态瞬间_42_冷知识_They_have_a_keen_se.gif",
+          "text": "可爱大熊猫动态瞬间 #42（冷知识：They have a keen sense of spatial orientation.）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.3,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-080",
+          "path": "media/03-pandas-and-animals/03_080_可爱大熊猫动态瞬间_53_冷知识_Pandas_have_an_enla.gif",
+          "text": "可爱大熊猫动态瞬间 #53（冷知识：Pandas have an enlarged bone in their forelimbs that functions like a thumb.）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.43,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-004",
+          "path": "sfx/01-pops-and-ui/sfx_01_004_轻快拨弦弹出.wav",
+          "text": "轻快拨弦弹出（Pop Crisp Ping 020）",
+          "scene": "可爱贴纸/小图标跳出",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-010",
+          "path": "sfx/01-pops-and-ui/sfx_01_010_俏皮弹性啵声.wav",
+          "text": "俏皮弹性啵声（Pop Warm Ding 033）",
+          "scene": "萌宠/搞笑贴纸弹跳",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-020",
+          "path": "sfx/01-pops-and-ui/sfx_01_020_Q弹软萌落地音.mp3",
+          "text": "Q弹软萌落地音",
+          "scene": "可爱表情包/萌宠掉落入场",
+          "duration_sec": 0.37,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-023",
+          "path": "sfx/01-pops-and-ui/sfx_01_023_梦幻星光闪烁音.mp3",
+          "text": "梦幻星光闪烁音",
+          "scene": "治愈画面/变美变帅/梦幻登场",
+          "duration_sec": 0.97,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-001",
+          "path": "sfx/03-impacts-and-tension/sfx_03_001_深沉电影重击_Boom.wav",
+          "text": "深沉电影重击 Boom",
+          "scene": "震惊猫/大事不好/重磅结论砸出",
+          "duration_sec": 1.05,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-002",
+          "path": "sfx/02-funny-and-comedy/sfx_02_002_可爱童声大笑.mp3",
+          "text": "可爱童声大笑",
+          "scene": "萌娃/萌宠/纯粹好笑瞬间",
+          "duration_sec": 9.76,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "praise": {
+      "beat": "praise",
+      "zh": "夸夸 / 鼓掌 / 点赞瑞思拜",
+      "trigger_keywords": [
+        "赞",
+        "棒",
+        "厉害",
+        "强",
+        "大佬",
+        "鼓掌",
+        "佩服",
+        "优秀",
+        "帅",
+        "美",
+        "夸",
+        "可以"
+      ],
+      "default_overlay_sec": 1.8,
+      "total_visuals": 88,
+      "total_sfx": 9,
+      "top_visuals": [
+        {
+          "id": "02-048",
+          "path": "media/02-dogs/02_048_强颜欢笑.jpg",
+          "text": "强颜欢笑",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "02-056",
+          "path": "media/02-dogs/02_056_柠檬美容.jpg",
+          "text": "柠檬美容",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-012",
+          "path": "media/03-pandas-and-animals/03_012_对不起可爱真的是可以为所欲为.jpg",
+          "text": "对不起可爱真的是可以为所欲为",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-251",
+          "path": "media/03-pandas-and-animals/03_251_今天我也是个帅鸽呢.jpg",
+          "text": "今天我也是个帅鸽呢",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-120",
+          "path": "media/06-chinese-memes-with-text/06_120_全是冰的_大佬喝什么自己选.jpg",
+          "text": "全是冰的，大佬喝什么自己选",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-123",
+          "path": "media/06-chinese-memes-with-text/06_123_大佬_大佬.jpg",
+          "text": "大佬，大佬",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-124",
+          "path": "media/06-chinese-memes-with-text/06_124_我离大佬只差这么点.jpg",
+          "text": "我离大佬只差这么点",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-125",
+          "path": "media/06-chinese-memes-with-text/06_125_我说自己菜和大佬说自己菜.jpg",
+          "text": "我说自己菜和大佬说自己菜",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-140",
+          "path": "media/06-chinese-memes-with-text/06_140_大佬.jpg",
+          "text": "大佬",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-146",
+          "path": "media/06-chinese-memes-with-text/06_146_你将会失去优秀的我.jpg",
+          "text": "你将会失去优秀的我",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-148",
+          "path": "media/06-chinese-memes-with-text/06_148_像我这种帅哥_装个逼有错吗.jpg",
+          "text": "像我这种帅哥，装个逼有错吗",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-348",
+          "path": "media/06-chinese-memes-with-text/06_348_好了_可以了_再说就烦了.jpg",
+          "text": "好了，可以了，再说就烦了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-008",
+          "path": "sfx/01-pops-and-ui/sfx_01_008_清亮铃音强调.wav",
+          "text": "清亮铃音强调（Pop Soft Pluck 014）",
+          "scene": "知识点标记/加分",
+          "duration_sec": 0.13,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-003",
+          "path": "sfx/01-pops-and-ui/sfx_01_003_清脆叮咚强调.wav",
+          "text": "清脆叮咚强调（Pop Clean Pluck 004）",
+          "scene": "金句高亮/划重点",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-021",
+          "path": "sfx/01-pops-and-ui/sfx_01_021_俏皮双击确认音.mp3",
+          "text": "俏皮双击确认音",
+          "scene": "双击点赞/鼠标连点画面",
+          "duration_sec": 0.31,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-012",
+          "path": "sfx/01-pops-and-ui/sfx_01_012_额外奖励叮铃.mp3",
+          "text": "额外奖励叮铃",
+          "scene": "加分/彩蛋出现/福利提示",
+          "duration_sec": 0.81,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-013",
+          "path": "sfx/01-pops-and-ui/sfx_01_013_升级通关音效.mp3",
+          "text": "升级通关音效",
+          "scene": "进阶对比/前后蜕变/干货升级",
+          "duration_sec": 0.86,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-023",
+          "path": "sfx/01-pops-and-ui/sfx_01_023_梦幻星光闪烁音.mp3",
+          "text": "梦幻星光闪烁音",
+          "scene": "治愈画面/变美变帅/梦幻登场",
+          "duration_sec": 0.97,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "speechless": {
+      "beat": "speechless",
+      "zh": "无语 / 冷场 / 尴尬 / 敷衍",
+      "trigger_keywords": [
+        "无语",
+        "尴尬",
+        "冷场",
+        "敷衍",
+        "沉默",
+        "行吧",
+        "行8",
+        "哦",
+        "呵呵",
+        "白眼",
+        "没眼看",
+        "麻了"
+      ],
+      "default_overlay_sec": 1.8,
+      "total_visuals": 59,
+      "total_sfx": 11,
+      "top_visuals": [
+        {
+          "id": "01-059",
+          "path": "media/01-cats/01_059_没生气哦.jpg",
+          "text": "没生气哦",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-226",
+          "path": "media/01-cats/01_226_伤脑筋哦猫.jpg",
+          "text": "伤脑筋哦猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-255",
+          "path": "media/01-cats/01_255_爱你哦猫.jpg",
+          "text": "爱你哦猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "02-044",
+          "path": "media/02-dogs/02_044_一脸平静.jpg",
+          "text": "一脸平静",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-015",
+          "path": "media/03-pandas-and-animals/03_015_没眼看鸭.jpg",
+          "text": "没眼看鸭",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-268",
+          "path": "media/03-pandas-and-animals/03_268_晚上说好了哦_没问题.jpg",
+          "text": "晚上说好了哦，没问题",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "04-263",
+          "path": "media/04-cute-and-wholesome/04_263_哦豁.jpg",
+          "text": "哦豁",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-053",
+          "path": "media/06-chinese-memes-with-text/06_053_哦呦_好屌.jpg",
+          "text": "哦呦，好屌",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-054",
+          "path": "media/06-chinese-memes-with-text/06_054_啪_我死了_别说了.jpg",
+          "text": "啪，我死了，别说了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-056",
+          "path": "media/06-chinese-memes-with-text/06_056_好了_你不要再说了.jpg",
+          "text": "好了，你不要再说了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-348",
+          "path": "media/06-chinese-memes-with-text/06_348_好了_可以了_再说就烦了.jpg",
+          "text": "好了，可以了，再说就烦了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-349",
+          "path": "media/06-chinese-memes-with-text/06_349_完全没搞懂.jpg",
+          "text": "完全没搞懂",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-03-010",
+          "path": "sfx/03-impacts-and-tension/sfx_03_010_能量骤降断电.wav",
+          "text": "能量骤降断电",
+          "scene": "电量耗尽/下班累瘫/摆烂",
+          "duration_sec": 1.05,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-007",
+          "path": "sfx/03-impacts-and-tension/sfx_03_007_电影感磁带急停.wav",
+          "text": "电影感磁带急停",
+          "scene": "突然冷场/画风突变/尴尬定格",
+          "duration_sec": 1.24,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-009",
+          "path": "sfx/03-impacts-and-tension/sfx_03_009_失重坠落音效.wav",
+          "text": "失重坠落音效",
+          "scene": "翻车瞬间/社死现场",
+          "duration_sec": 1.39,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-008",
+          "path": "sfx/03-impacts-and-tension/sfx_03_008_低沉破防下坠.wav",
+          "text": "低沉破防下坠",
+          "scene": "心态崩了/梦想破灭/跌入谷底",
+          "duration_sec": 1.44,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-011",
+          "path": "sfx/03-impacts-and-tension/sfx_03_011_赛博磁带刹车.wav",
+          "text": "赛博磁带刹车",
+          "scene": "电子故障式突然打断",
+          "duration_sec": 1.68,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-012",
+          "path": "sfx/03-impacts-and-tension/sfx_03_012_快速下沉收音.wav",
+          "text": "快速下沉收音",
+          "scene": "情绪急转直下/反转铺垫",
+          "duration_sec": 1.74,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "fail": {
+      "beat": "fail",
+      "zh": "翻车 / 崩溃 / 破防 / 委屈",
+      "trigger_keywords": [
+        "翻车",
+        "崩溃",
+        "破防",
+        "完蛋",
+        "凉了",
+        "委屈",
+        "哭",
+        "难过",
+        "惨",
+        "倒霉",
+        "错",
+        "失败"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 42,
+      "total_sfx": 16,
+      "top_visuals": [
+        {
+          "id": "01-068",
+          "path": "media/01-cats/01_068_哭了猫.jpg",
+          "text": "哭了猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-105",
+          "path": "media/01-cats/01_105_捂住嘴巴不让自己哭出声猫.jpg",
+          "text": "捂住嘴巴不让自己哭出声猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-155",
+          "path": "media/01-cats/01_155_sad.jpg",
+          "text": "sad",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-156",
+          "path": "media/01-cats/01_156_sad1.jpg",
+          "text": "sad1",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-194",
+          "path": "media/01-cats/01_194_凉了猫.jpg",
+          "text": "凉了猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-205",
+          "path": "media/03-pandas-and-animals/03_205_我错了鸭.jpg",
+          "text": "我错了鸭",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "04-289",
+          "path": "media/04-cute-and-wholesome/04_289_哭心心.jpg",
+          "text": "哭心心",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-148",
+          "path": "media/06-chinese-memes-with-text/06_148_像我这种帅哥_装个逼有错吗.jpg",
+          "text": "像我这种帅哥，装个逼有错吗",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-232",
+          "path": "media/06-chinese-memes-with-text/06_232_宝宝委屈_但宝宝不说.jpg",
+          "text": "宝宝委屈，但宝宝不说",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-234",
+          "path": "media/06-chinese-memes-with-text/06_234_宝宝心里苦_但宝宝说了.png",
+          "text": "宝宝心里苦，但宝宝说了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-235",
+          "path": "media/06-chinese-memes-with-text/06_235_悲伤辣磨大.png",
+          "text": "悲伤辣磨大",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-239",
+          "path": "media/06-chinese-memes-with-text/06_239_本宝宝不开心了_本宝宝有小情绪了.jpg",
+          "text": "本宝宝不开心了，本宝宝有小情绪了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-016",
+          "path": "sfx/01-pops-and-ui/sfx_01_016_错误提示哔声.mp3",
+          "text": "错误提示哔声",
+          "scene": "吐槽纠错/避坑提醒/红叉弹出",
+          "duration_sec": 0.63,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-010",
+          "path": "sfx/03-impacts-and-tension/sfx_03_010_能量骤降断电.wav",
+          "text": "能量骤降断电",
+          "scene": "电量耗尽/下班累瘫/摆烂",
+          "duration_sec": 1.05,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-007",
+          "path": "sfx/03-impacts-and-tension/sfx_03_007_电影感磁带急停.wav",
+          "text": "电影感磁带急停",
+          "scene": "突然冷场/画风突变/尴尬定格",
+          "duration_sec": 1.24,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-009",
+          "path": "sfx/03-impacts-and-tension/sfx_03_009_失重坠落音效.wav",
+          "text": "失重坠落音效",
+          "scene": "翻车瞬间/社死现场",
+          "duration_sec": 1.39,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-008",
+          "path": "sfx/03-impacts-and-tension/sfx_03_008_低沉破防下坠.wav",
+          "text": "低沉破防下坠",
+          "scene": "心态崩了/梦想破灭/跌入谷底",
+          "duration_sec": 1.44,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-03-017",
+          "path": "sfx/03-impacts-and-tension/sfx_03_017_玻璃碎裂声.mp3",
+          "text": "玻璃碎裂声",
+          "scene": "心碎/幻想破灭/破防名场面",
+          "duration_sec": 1.57,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "question": {
+      "beat": "question",
+      "zh": "问号 / 疑惑 / 听不懂 / 大脑宕机",
+      "trigger_keywords": [
+        "问号",
+        "疑问",
+        "迷茫",
+        "不懂",
+        "啥",
+        "什么",
+        "为什么",
+        "干嘛",
+        "啊这",
+        "尊嘟假嘟",
+        "huh",
+        "confused"
+      ],
+      "default_overlay_sec": 1.5,
+      "total_visuals": 96,
+      "total_sfx": 49,
+      "top_visuals": [
+        {
+          "id": "05-081",
+          "path": "media/05-funny-reactions/05_081_heh_huh.gif",
+          "text": "heh huh",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 5.1,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "01-139",
+          "path": "media/01-cats/01_139_confused.jpg",
+          "text": "confused",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-227",
+          "path": "media/01-cats/01_227_想问为什么_我不再是你的快乐猫.jpg",
+          "text": "想问为什么 我不再是你的快乐猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-234",
+          "path": "media/01-cats/01_234_疑问猫.jpg",
+          "text": "疑问猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-244",
+          "path": "media/01-cats/01_244_在干嘛有点想你猫.jpg",
+          "text": "在干嘛有点想你猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "02-036",
+          "path": "media/02-dogs/02_036_迷茫.jpg",
+          "text": "迷茫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-013",
+          "path": "media/03-pandas-and-animals/03_013_你在干嘛鸭.jpg",
+          "text": "你在干嘛鸭",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-156",
+          "path": "media/03-pandas-and-animals/03_156_你吼那么大声干嘛.jpg",
+          "text": "你吼那么大声干嘛",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-252",
+          "path": "media/03-pandas-and-animals/03_252_你一定要相信我_鸽鸽什么时候骗过你.jpg",
+          "text": "你一定要相信我，鸽鸽什么时候骗过你",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-026",
+          "path": "media/06-chinese-memes-with-text/06_026_你这句话什么意思_我不喜欢_撤回去.jpg",
+          "text": "你这句话什么意思，我不喜欢，撤回去",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-037",
+          "path": "media/06-chinese-memes-with-text/06_037_你到底要干嘛.jpg",
+          "text": "你到底要干嘛",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-120",
+          "path": "media/06-chinese-memes-with-text/06_120_全是冰的_大佬喝什么自己选.jpg",
+          "text": "全是冰的，大佬喝什么自己选",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-008",
+          "path": "sfx/01-pops-and-ui/sfx_01_008_清亮铃音强调.wav",
+          "text": "清亮铃音强调（Pop Soft Pluck 014）",
+          "scene": "知识点标记/加分",
+          "duration_sec": 0.13,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-004",
+          "path": "sfx/01-pops-and-ui/sfx_01_004_轻快拨弦弹出.wav",
+          "text": "轻快拨弦弹出（Pop Crisp Ping 020）",
+          "scene": "可爱贴纸/小图标跳出",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-005",
+          "path": "sfx/01-pops-and-ui/sfx_01_005_高音叮声提示.wav",
+          "text": "高音叮声提示（Pop Modern Ding 023）",
+          "scene": "灵感闪现/正确提示",
+          "duration_sec": 0.17,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-003",
+          "path": "sfx/01-pops-and-ui/sfx_01_003_清脆叮咚强调.wav",
+          "text": "清脆叮咚强调（Pop Clean Pluck 004）",
+          "scene": "金句高亮/划重点",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-010",
+          "path": "sfx/01-pops-and-ui/sfx_01_010_俏皮弹性啵声.wav",
+          "text": "俏皮弹性啵声（Pop Warm Ding 033）",
+          "scene": "萌宠/搞笑贴纸弹跳",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-009",
+          "path": "sfx/01-pops-and-ui/sfx_01_009_木质轻敲弹出.wav",
+          "text": "木质轻敲弹出（Pop Subtle Ping 040）",
+          "scene": "自然系科普图文弹出",
+          "duration_sec": 0.22,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "work": {
+      "beat": "work",
+      "zh": "打工人 / 程序员 / 摸鱼 / 加班",
+      "trigger_keywords": [
+        "上班",
+        "下班",
+        "加班",
+        "打工",
+        "搬砖",
+        "摸鱼",
+        "代码",
+        "bug",
+        "程序员",
+        "需求",
+        "背锅",
+        "辞职"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 189,
+      "total_sfx": 16,
+      "top_visuals": [
+        {
+          "id": "01-006",
+          "path": "media/01-cats/01_006_airport.png",
+          "text": "airport",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-011",
+          "path": "media/01-cats/01_011_brain_wash.jpg",
+          "text": "brain wash",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "02-009",
+          "path": "media/02-dogs/02_009_代码狗.jpg",
+          "text": "代码狗",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-018",
+          "path": "media/03-pandas-and-animals/03_018_刚下班鸭.jpg",
+          "text": "刚下班鸭",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "04-261",
+          "path": "media/04-cute-and-wholesome/04_261_章鱼哥爱上蟹老板.jpg",
+          "text": "章鱼哥爱上蟹老板",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-024",
+          "path": "media/06-chinese-memes-with-text/06_024_老板大格局.jpg",
+          "text": "老板大格局",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-208",
+          "path": "media/06-chinese-memes-with-text/06_208_你不能跟一个程序员说.jpg",
+          "text": "你不能跟一个程序员说",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-210",
+          "path": "media/06-chinese-memes-with-text/06_210_加班和是否单身有关系吗.jpg",
+          "text": "加班和是否单身有关系吗",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-216",
+          "path": "media/06-chinese-memes-with-text/06_216_客户的需求.jpg",
+          "text": "客户的需求",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "07-001",
+          "path": "media/07-programmer-and-work/07_001_下班啦_还有谁能管我.jpg",
+          "text": "下班啦！还有谁能管我！",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "07-004",
+          "path": "media/07-programmer-and-work/07_004_乞讨和上班的区别.jpg",
+          "text": "乞讨和上班的区别",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "07-005",
+          "path": "media/07-programmer-and-work/07_005_今天剑也不亮了_就看你吹牛逼了.jpg",
+          "text": "今天剑也不亮了，就看你吹牛逼了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-05-008",
+          "path": "sfx/05-daily-and-foley/sfx_05_008_节奏轻敲桌面音.wav",
+          "text": "节奏轻敲桌面音",
+          "scene": "敲黑板/提醒注意看",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-005",
+          "path": "sfx/05-daily-and-foley/sfx_05_005_机械开关拨动音.wav",
+          "text": "机械开关拨动音",
+          "scene": "切换状态/开灯关灯/思路切换",
+          "duration_sec": 0.21,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-006",
+          "path": "sfx/05-daily-and-foley/sfx_05_006_清脆指响_咔哒声.wav",
+          "text": "清脆指响/咔哒声",
+          "scene": "灵机一动/打响指换装",
+          "duration_sec": 0.22,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-007",
+          "path": "sfx/05-daily-and-foley/sfx_05_007_玻璃清脆轻弹音.wav",
+          "text": "玻璃清脆轻弹音",
+          "scene": "精致好物展示/细节特写",
+          "duration_sec": 0.25,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-012",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_012_电路电流切镜音.wav",
+          "text": "电路电流切镜音",
+          "scene": "科技/AI/数码频道转场",
+          "duration_sec": 0.27,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-011",
+          "path": "sfx/05-daily-and-foley/sfx_05_011_AI_雷达探测滴声.wav",
+          "text": "AI 雷达探测滴声",
+          "scene": "数码测评/AI 科普画面",
+          "duration_sec": 0.3,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "celebrate": {
+      "beat": "celebrate",
+      "zh": "庆祝 / 欢呼 / 拜年 / 搞钱",
+      "trigger_keywords": [
+        "庆祝",
+        "欢呼",
+        "拜年",
+        "新年",
+        "春节",
+        "红包",
+        "发财",
+        "钱",
+        "胜利",
+        "通关",
+        "撒花",
+        "干杯"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 88,
+      "total_sfx": 5,
+      "top_visuals": [
+        {
+          "id": "01-106",
+          "path": "media/01-cats/01_106_GiveMeFive_给我5毛钱猫.jpg",
+          "text": "GiveMeFive 给我5毛钱猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-142",
+          "path": "media/01-cats/01_142_happy.jpg",
+          "text": "happy",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-193",
+          "path": "media/01-cats/01_193_给我5块钱猫.jpg",
+          "text": "给我5块钱猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-197",
+          "path": "media/06-chinese-memes-with-text/06_197_你自己留着买QQ星吧.jpg",
+          "text": "你自己留着买QQ星吧",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-200",
+          "path": "media/06-chinese-memes-with-text/06_200_大爷_不用了.jpg",
+          "text": "大爷，不用了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-201",
+          "path": "media/06-chinese-memes-with-text/06_201_大街地上有5角你不捡_qq红包0_01你狂点.gif",
+          "text": "大街地上有5角你不捡，qq红包0.01你狂点",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-206",
+          "path": "media/06-chinese-memes-with-text/06_206_送祝福的正确方式.jpg",
+          "text": "送祝福的正确方式",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-207",
+          "path": "media/06-chinese-memes-with-text/06_207_阿姨_使不得.jpg",
+          "text": "阿姨，使不得",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-260",
+          "path": "media/06-chinese-memes-with-text/06_260_不用客气_拿去花.jpg",
+          "text": "不用客气，拿去花",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-267",
+          "path": "media/06-chinese-memes-with-text/06_267_你从我脸上看到了什么_穷.jpg",
+          "text": "你从我脸上看到了什么，穷",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-268",
+          "path": "media/06-chinese-memes-with-text/06_268_你们玩吧_我已经没有钱了.jpg",
+          "text": "你们玩吧，我已经没有钱了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "08-044",
+          "path": "media/08-chinese-classics-and-life/08_044_花钱一时爽一直花钱一直爽.jpg",
+          "text": "花钱一时爽一直花钱一直爽",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-013",
+          "path": "sfx/01-pops-and-ui/sfx_01_013_升级通关音效.mp3",
+          "text": "升级通关音效",
+          "scene": "进阶对比/前后蜕变/干货升级",
+          "duration_sec": 0.86,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-006",
+          "path": "sfx/02-funny-and-comedy/sfx_02_006_吃金币叮铃声.mp3",
+          "text": "吃金币叮铃声",
+          "scene": "搞钱/发红包/收益到账",
+          "duration_sec": 1.01,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-007",
+          "path": "sfx/02-funny-and-comedy/sfx_02_007_胜利欢呼通关.mp3",
+          "text": "胜利欢呼通关",
+          "scene": "赢麻了/考试通过/项目上线",
+          "duration_sec": 3.74,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-02-019",
+          "path": "sfx/02-funny-and-comedy/sfx_02_019_小朋友欢呼耶.mp3",
+          "text": "小朋友欢呼耶（Yay）",
+          "scene": "庆祝/下班啦/开心撒花",
+          "duration_sec": 4.15,
+          "copyright_tier": "high"
+        },
+        {
+          "id": "sfx-02-020",
+          "path": "sfx/02-funny-and-comedy/sfx_02_020_翻车失败滑稽号角.mp3",
+          "text": "翻车失败滑稽号角",
+          "scene": "计划落空/倒霉翻车/痛失好局",
+          "duration_sec": 5.07,
+          "copyright_tier": "high"
+        }
+      ]
+    },
+    "cozy": {
+      "beat": "cozy",
+      "zh": "干饭 / 睡觉 / 躺平 / 吃瓜",
+      "trigger_keywords": [
+        "吃",
+        "干饭",
+        "奶茶",
+        "可乐",
+        "睡",
+        "困",
+        "哈欠",
+        "躺平",
+        "咸鱼",
+        "吃瓜",
+        "看戏",
+        "喝茶"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 133,
+      "total_sfx": 36,
+      "top_visuals": [
+        {
+          "id": "03-113",
+          "path": "media/03-pandas-and-animals/03_113_吃胡萝卜.gif",
+          "text": "吃胡萝卜",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 2.32,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "01-076",
+          "path": "media/01-cats/01_076_吃屁猫.png",
+          "text": "吃屁猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "01-157",
+          "path": "media/01-cats/01_157_sleepy.jpg",
+          "text": "sleepy",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-213",
+          "path": "media/01-cats/01_213_我睡着惹_晚安_我睡着了猫.jpg",
+          "text": "我睡着惹 晚安 我睡着了猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "01-265",
+          "path": "media/01-cats/01_265_弱小可怜又无助但能吃_猫.jpg",
+          "text": "弱小可怜又无助但能吃 猫",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-132",
+          "path": "media/03-pandas-and-animals/03_132_晚安睡了.jpg",
+          "text": "晚安睡了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-133",
+          "path": "media/03-pandas-and-animals/03_133_睡了.jpg",
+          "text": "睡了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-147",
+          "path": "media/03-pandas-and-animals/03_147_吃撑了.jpg",
+          "text": "吃撑了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-261",
+          "path": "media/03-pandas-and-animals/03_261_我吃个饭就回来.jpg",
+          "text": "我吃个饭就回来",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "04-285",
+          "path": "media/04-cute-and-wholesome/04_285_吃心心.jpg",
+          "text": "吃心心",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "04-335",
+          "path": "media/04-cute-and-wholesome/04_335_吃瓜.png",
+          "text": "吃瓜",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "04-336",
+          "path": "media/04-cute-and-wholesome/04_336_吃药.png",
+          "text": "吃药",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-05-008",
+          "path": "sfx/05-daily-and-foley/sfx_05_008_节奏轻敲桌面音.wav",
+          "text": "节奏轻敲桌面音",
+          "scene": "敲黑板/提醒注意看",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-005",
+          "path": "sfx/05-daily-and-foley/sfx_05_005_机械开关拨动音.wav",
+          "text": "机械开关拨动音",
+          "scene": "切换状态/开灯关灯/思路切换",
+          "duration_sec": 0.21,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-006",
+          "path": "sfx/05-daily-and-foley/sfx_05_006_清脆指响_咔哒声.wav",
+          "text": "清脆指响/咔哒声",
+          "scene": "灵机一动/打响指换装",
+          "duration_sec": 0.22,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-007",
+          "path": "sfx/05-daily-and-foley/sfx_05_007_玻璃清脆轻弹音.wav",
+          "text": "玻璃清脆轻弹音",
+          "scene": "精致好物展示/细节特写",
+          "duration_sec": 0.25,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-011",
+          "path": "sfx/05-daily-and-foley/sfx_05_011_AI_雷达探测滴声.wav",
+          "text": "AI 雷达探测滴声",
+          "scene": "数码测评/AI 科普画面",
+          "duration_sec": 0.3,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-010",
+          "path": "sfx/05-daily-and-foley/sfx_05_010_目标锁定扫描音.wav",
+          "text": "目标锁定扫描音",
+          "scene": "红框圈出重点/放大追踪",
+          "duration_sec": 0.42,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "bye_run": {
+      "beat": "bye_run",
+      "zh": "跑路 / 溜了 / 再见 / 撤回",
+      "trigger_keywords": [
+        "溜了",
+        "跑",
+        "撤回",
+        "告辞",
+        "再见",
+        "拜拜",
+        "鸽",
+        "放鸽子",
+        "逃避",
+        "下线",
+        "bye",
+        "run"
+      ],
+      "default_overlay_sec": 1.5,
+      "total_visuals": 169,
+      "total_sfx": 23,
+      "top_visuals": [
+        {
+          "id": "01-049",
+          "path": "media/01-cats/01_049_我是福朗多_Frundles.jpg",
+          "text": "我是福朗多 — Frundles",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-140",
+          "path": "media/03-pandas-and-animals/03_140_鸽子_我在鸽的边缘试探.jpg",
+          "text": "鸽子 我在鸽的边缘试探",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-141",
+          "path": "media/03-pandas-and-animals/03_141_鸽子_一位冷酷的鸽子路过.jpg",
+          "text": "鸽子 一位冷酷的鸽子路过",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-142",
+          "path": "media/03-pandas-and-animals/03_142_鸽子_今晚有事来不了了.jpg",
+          "text": "鸽子 今晚有事来不了了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-146",
+          "path": "media/03-pandas-and-animals/03_146_你怎么回事小老弟.jpg",
+          "text": "你怎么回事小老弟",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-147",
+          "path": "media/03-pandas-and-animals/03_147_吃撑了.jpg",
+          "text": "吃撑了",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-155",
+          "path": "media/03-pandas-and-animals/03_155_今天也要开心鸭.jpg",
+          "text": "今天也要开心鸭",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-156",
+          "path": "media/03-pandas-and-animals/03_156_你吼那么大声干嘛.jpg",
+          "text": "你吼那么大声干嘛",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-162",
+          "path": "media/03-pandas-and-animals/03_162_似乎达成了某种共识.jpg",
+          "text": "似乎达成了某种共识",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-164",
+          "path": "media/03-pandas-and-animals/03_164_口气不小_我马上就叫人来打你.jpg",
+          "text": "口气不小，我马上就叫人来打你",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-166",
+          "path": "media/03-pandas-and-animals/03_166_我能怎么办_我也很绝望呀.jpg",
+          "text": "我能怎么办，我也很绝望呀",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-227",
+          "path": "media/03-pandas-and-animals/03_227_抬头.jpg",
+          "text": "抬头",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-04-012",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_012_电路电流切镜音.wav",
+          "text": "电路电流切镜音",
+          "scene": "科技/AI/数码频道转场",
+          "duration_sec": 0.27,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-010",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_010_轻柔平移切换音.wav",
+          "text": "轻柔平移切换音",
+          "scene": "PPT/信息面板平移动画",
+          "duration_sec": 0.28,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-013",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_013_数字卡顿撕裂音.wav",
+          "text": "数字卡顿撕裂音",
+          "scene": "鬼畜卡顿/时间跳跃",
+          "duration_sec": 0.28,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-008",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_008_清脆翻书翻页音.wav",
+          "text": "清脆翻书翻页音",
+          "scene": "干货章节切换/笔记翻页",
+          "duration_sec": 0.3,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-009",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_009_空气顺滑划屏音.wav",
+          "text": "空气顺滑划屏音",
+          "scene": "手机滑屏/小红书滑图特效",
+          "duration_sec": 0.3,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-007",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_007_卡片快速翻转音.wav",
+          "text": "卡片快速翻转音",
+          "scene": "图文卡片切换/前后对比",
+          "duration_sec": 0.32,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "cta": {
+      "beat": "cta",
+      "zh": "一键三连 / 提示弹出 / 转场强调",
+      "trigger_keywords": [
+        "三连",
+        "点赞",
+        "关注",
+        "收藏",
+        "投币",
+        "重点",
+        "提示",
+        "弹出",
+        "弹窗",
+        "勾选",
+        "快门",
+        "翻页"
+      ],
+      "default_overlay_sec": 1.5,
+      "total_visuals": 86,
+      "total_sfx": 60,
+      "top_visuals": [
+        {
+          "id": "06-001",
+          "path": "media/06-chinese-memes-with-text/06_001_佛系三连.jpg",
+          "text": "佛系三连",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-182",
+          "path": "media/06-chinese-memes-with-text/06_182_扁鹊三连.jpg",
+          "text": "扁鹊三连",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-183",
+          "path": "media/06-chinese-memes-with-text/06_183_挠头三连.jpg",
+          "text": "挠头三连",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-185",
+          "path": "media/06-chinese-memes-with-text/06_185_绝交三连.jpg",
+          "text": "绝交三连",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "06-186",
+          "path": "media/06-chinese-memes-with-text/06_186_表白三连.jpg",
+          "text": "表白三连",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "03-035",
+          "path": "media/03-pandas-and-animals/03_035_142d7c7b.gif",
+          "text": "",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "03-081",
+          "path": "media/03-pandas-and-animals/03_081_可爱大熊猫动态瞬间_54_冷知识_A_panda_s_daily_sch.gif",
+          "text": "可爱大熊猫动态瞬间 #54（冷知识：A panda's daily schedule revolves around eating and sleeping.）",
+          "resolution_tier": "medium",
+          "is_animated": true,
+          "duration_sec": 2.5,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "06-007",
+          "path": "media/06-chinese-memes-with-text/06_007_素质三连.gif",
+          "text": "素质三连",
+          "resolution_tier": "medium",
+          "is_animated": true,
+          "duration_sec": 3.0,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "06-025",
+          "path": "media/06-chinese-memes-with-text/06_025_你又撤回了什么见不得人的消息.gif",
+          "text": "你又撤回了什么见不得人的消息",
+          "resolution_tier": "medium",
+          "is_animated": true,
+          "duration_sec": 0.8,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-028",
+          "path": "media/06-chinese-memes-with-text/06_028_发送完消息又撤回_就好比拉的屎又拿起来吃.jpg",
+          "text": "发送完消息又撤回，就好比拉的屎又拿起来吃",
+          "resolution_tier": "medium",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-177",
+          "path": "media/06-chinese-memes-with-text/06_177_佩服三连.jpg",
+          "text": "佩服三连",
+          "resolution_tier": "medium",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "06-178",
+          "path": "media/06-chinese-memes-with-text/06_178_华佗三连.jpg",
+          "text": "华佗三连",
+          "resolution_tier": "medium",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-008",
+          "path": "sfx/01-pops-and-ui/sfx_01_008_清亮铃音强调.wav",
+          "text": "清亮铃音强调（Pop Soft Pluck 014）",
+          "scene": "知识点标记/加分",
+          "duration_sec": 0.13,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-004",
+          "path": "sfx/01-pops-and-ui/sfx_01_004_轻快拨弦弹出.wav",
+          "text": "轻快拨弦弹出（Pop Crisp Ping 020）",
+          "scene": "可爱贴纸/小图标跳出",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-008",
+          "path": "sfx/05-daily-and-foley/sfx_05_008_节奏轻敲桌面音.wav",
+          "text": "节奏轻敲桌面音",
+          "scene": "敲黑板/提醒注意看",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-005",
+          "path": "sfx/01-pops-and-ui/sfx_01_005_高音叮声提示.wav",
+          "text": "高音叮声提示（Pop Modern Ding 023）",
+          "scene": "灵感闪现/正确提示",
+          "duration_sec": 0.17,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-003",
+          "path": "sfx/01-pops-and-ui/sfx_01_003_清脆叮咚强调.wav",
+          "text": "清脆叮咚强调（Pop Clean Pluck 004）",
+          "scene": "金句高亮/划重点",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-010",
+          "path": "sfx/01-pops-and-ui/sfx_01_010_俏皮弹性啵声.wav",
+          "text": "俏皮弹性啵声（Pop Warm Ding 033）",
+          "scene": "萌宠/搞笑贴纸弹跳",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        }
+      ]
+    }
+  }
+}
