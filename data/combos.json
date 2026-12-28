@@ -18,140 +18,140 @@
         "what"
       ],
       "default_overlay_sec": 1.6,
-      "total_visuals": 18,
+      "total_visuals": 320,
       "total_sfx": 21,
       "top_visuals": [
         {
-          "id": "06-254",
-          "path": "media/06-chinese-memes-with-text/06_254_吓得我都坐在地上了.jpg",
-          "text": "吓得我都坐在地上了",
+          "id": "09-0015",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0015_激动兴奋_10.gif",
+          "text": "激动兴奋 #10",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 1.2,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-258",
-          "path": "media/06-chinese-memes-with-text/06_258_震惊.jpg",
-          "text": "震惊",
+          "id": "09-0043",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0043_同意点头_5.gif",
+          "text": "同意点头 #5",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
+          "is_animated": true,
+          "duration_sec": 1.4,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0053",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0053_嫌弃脸_3.gif",
+          "text": "嫌弃脸 #3",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.68,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0073",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0073_鼓掌喝彩_3.gif",
+          "text": "鼓掌喝彩 #3",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.32,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0093",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0093_鼓掌喝彩_8.gif",
+          "text": "鼓掌喝彩 #8",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.7,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0103",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0103_笑到不行_2.gif",
+          "text": "笑到不行 #2",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.42,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0112",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0112_笑到不行_1.gif",
+          "text": "笑到不行 #1",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.12,
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
         },
         {
-          "id": "06-292",
-          "path": "media/06-chinese-memes-with-text/06_292_吓得我成斗鸡眼了.jpg",
-          "text": "吓得我成斗鸡眼了",
+          "id": "09-0199",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0199_鼓掌喝彩_7.gif",
+          "text": "鼓掌喝彩 #7",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-133",
-          "path": "media/06-chinese-memes-with-text/06_133_卧槽_好牛逼_快鼓掌.gif",
-          "text": "卧槽,好牛逼,快鼓掌",
-          "resolution_tier": "medium",
-          "is_animated": true,
-          "duration_sec": 0.2,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "01-065",
-          "path": "media/01-cats/01_065_震惊猫.gif",
-          "text": "震惊猫",
-          "resolution_tier": "sticker",
-          "is_animated": true,
-          "duration_sec": 1.47,
-          "has_alpha": true,
-          "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
-        },
-        {
-          "id": "03-118",
-          "path": "media/03-pandas-and-animals/03_118_卧槽.gif",
-          "text": "卧槽",
-          "resolution_tier": "sticker",
-          "is_animated": true,
-          "duration_sec": 1.0,
-          "has_alpha": true,
-          "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
-        },
-        {
-          "id": "03-165",
-          "path": "media/03-pandas-and-animals/03_165_吓到跌倒.gif",
-          "text": "吓到跌倒",
-          "resolution_tier": "sticker",
           "is_animated": true,
           "duration_sec": 1.5,
-          "has_alpha": false,
+          "has_alpha": true,
           "copyright_tier": "medium",
           "recommended_placement": "corner_sticker"
         },
         {
-          "id": "04-011",
-          "path": "media/04-cute-and-wholesome/04_011_震惊_首批常用.gif",
-          "text": "震惊 [首批常用]",
-          "resolution_tier": "sticker",
+          "id": "09-0252",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0252_鼓掌喝彩_6.gif",
+          "text": "鼓掌喝彩 #6",
+          "resolution_tier": "hd",
           "is_animated": true,
-          "duration_sec": 1.1,
-          "has_alpha": false,
+          "duration_sec": 0.36,
+          "has_alpha": true,
           "copyright_tier": "medium",
           "recommended_placement": "corner_sticker"
         },
         {
-          "id": "04-032",
-          "path": "media/04-cute-and-wholesome/04_032_离谱_对不合理情况感到荒谬.gif",
-          "text": "离谱（对不合理情况感到荒谬）",
-          "resolution_tier": "sticker",
+          "id": "09-0312",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0312_同意点头_6.gif",
+          "text": "同意点头 #6",
+          "resolution_tier": "hd",
           "is_animated": true,
-          "duration_sec": 1.12,
-          "has_alpha": false,
+          "duration_sec": 1.97,
+          "has_alpha": true,
           "copyright_tier": "medium",
           "recommended_placement": "corner_sticker"
         },
         {
-          "id": "05-062",
-          "path": "media/05-funny-reactions/05_062_bamboozled_astonished.gif",
-          "text": "bamboozled astonished",
-          "resolution_tier": "sticker",
+          "id": "09-0317",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0317_你在乎我.gif",
+          "text": "你在乎我",
+          "resolution_tier": "hd",
           "is_animated": true,
-          "duration_sec": 1.75,
+          "duration_sec": 1.82,
           "has_alpha": false,
           "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
+          "recommended_placement": "fullscreen"
         },
         {
-          "id": "06-158",
-          "path": "media/06-chinese-memes-with-text/06_158_我吓得都飞到了天上.gif",
-          "text": "我吓得都飞到了天上",
-          "resolution_tier": "sticker",
+          "id": "09-0335",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0335_你做了什么.gif",
+          "text": "你做了什么",
+          "resolution_tier": "hd",
           "is_animated": true,
-          "duration_sec": 0.6,
+          "duration_sec": 1.44,
           "has_alpha": false,
           "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
-        },
-        {
-          "id": "07-048",
-          "path": "media/07-programmer-and-work/07_048_吓得我代码都出BUG了.gif",
-          "text": "吓得我代码都出BUG了",
-          "resolution_tier": "sticker",
-          "is_animated": true,
-          "duration_sec": 3.5,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
+          "recommended_placement": "fullscreen"
         }
       ],
       "top_sfx": [
@@ -223,7 +223,7 @@
         "lol"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 1570,
+      "total_visuals": 2582,
       "total_sfx": 28,
       "top_visuals": [
         {
@@ -337,26 +337,26 @@
           "recommended_placement": "fullscreen"
         },
         {
-          "id": "01-064",
-          "path": "media/01-cats/01_064_公主你的士兵报道猫.jpg",
-          "text": "公主你的士兵报道猫",
+          "id": "09-0015",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0015_激动兴奋_10.gif",
+          "text": "激动兴奋 #10",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 1.2,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "01-066",
-          "path": "media/01-cats/01_066_我一脚丫子踹死你猫.jpg",
-          "text": "我一脚丫子踹死你猫",
+          "id": "09-0043",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0043_同意点头_5.gif",
+          "text": "同意点头 #5",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 1.4,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         }
       ],
       "top_sfx": [
@@ -428,7 +428,7 @@
         "心心"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1122,
+      "total_visuals": 1351,
       "total_sfx": 8,
       "top_visuals": [
         {
@@ -633,137 +633,137 @@
         "可以"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 88,
+      "total_visuals": 331,
       "total_sfx": 9,
       "top_visuals": [
         {
-          "id": "02-048",
-          "path": "media/02-dogs/02_048_强颜欢笑.jpg",
-          "text": "强颜欢笑",
+          "id": "09-0015",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0015_激动兴奋_10.gif",
+          "text": "激动兴奋 #10",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 1.2,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "02-056",
-          "path": "media/02-dogs/02_056_柠檬美容.jpg",
-          "text": "柠檬美容",
+          "id": "09-0043",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0043_同意点头_5.gif",
+          "text": "同意点头 #5",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 1.4,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "03-012",
-          "path": "media/03-pandas-and-animals/03_012_对不起可爱真的是可以为所欲为.jpg",
-          "text": "对不起可爱真的是可以为所欲为",
+          "id": "09-0053",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0053_嫌弃脸_3.gif",
+          "text": "嫌弃脸 #3",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 0.68,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "03-251",
-          "path": "media/03-pandas-and-animals/03_251_今天我也是个帅鸽呢.jpg",
-          "text": "今天我也是个帅鸽呢",
+          "id": "09-0073",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0073_鼓掌喝彩_3.gif",
+          "text": "鼓掌喝彩 #3",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 0.32,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-120",
-          "path": "media/06-chinese-memes-with-text/06_120_全是冰的_大佬喝什么自己选.jpg",
-          "text": "全是冰的，大佬喝什么自己选",
+          "id": "09-0093",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0093_鼓掌喝彩_8.gif",
+          "text": "鼓掌喝彩 #8",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 0.7,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-123",
-          "path": "media/06-chinese-memes-with-text/06_123_大佬_大佬.jpg",
-          "text": "大佬，大佬",
+          "id": "09-0103",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0103_笑到不行_2.gif",
+          "text": "笑到不行 #2",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 0.42,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-124",
-          "path": "media/06-chinese-memes-with-text/06_124_我离大佬只差这么点.jpg",
-          "text": "我离大佬只差这么点",
+          "id": "09-0112",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0112_笑到不行_1.gif",
+          "text": "笑到不行 #1",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-125",
-          "path": "media/06-chinese-memes-with-text/06_125_我说自己菜和大佬说自己菜.jpg",
-          "text": "我说自己菜和大佬说自己菜",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
+          "is_animated": true,
+          "duration_sec": 1.12,
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
         },
         {
-          "id": "06-140",
-          "path": "media/06-chinese-memes-with-text/06_140_大佬.jpg",
-          "text": "大佬",
+          "id": "09-0199",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0199_鼓掌喝彩_7.gif",
+          "text": "鼓掌喝彩 #7",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 1.5,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-146",
-          "path": "media/06-chinese-memes-with-text/06_146_你将会失去优秀的我.jpg",
-          "text": "你将会失去优秀的我",
+          "id": "09-0252",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0252_鼓掌喝彩_6.gif",
+          "text": "鼓掌喝彩 #6",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 0.36,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-148",
-          "path": "media/06-chinese-memes-with-text/06_148_像我这种帅哥_装个逼有错吗.jpg",
-          "text": "像我这种帅哥，装个逼有错吗",
+          "id": "09-0276",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0276_shaq_shimmy.gif",
+          "text": "shaq shimmy",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
+          "is_animated": true,
+          "duration_sec": 0.96,
+          "has_alpha": true,
           "copyright_tier": "medium",
-          "recommended_placement": "pip"
+          "recommended_placement": "corner_sticker"
         },
         {
-          "id": "06-348",
-          "path": "media/06-chinese-memes-with-text/06_348_好了_可以了_再说就烦了.jpg",
-          "text": "好了，可以了，再说就烦了",
+          "id": "09-0312",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0312_同意点头_6.gif",
+          "text": "同意点头 #6",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
+          "is_animated": true,
+          "duration_sec": 1.97,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0317",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0317_你在乎我.gif",
+          "text": "你在乎我",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.82,
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
@@ -838,9 +838,75 @@
         "麻了"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 59,
+      "total_visuals": 289,
       "total_sfx": 11,
       "top_visuals": [
+        {
+          "id": "09-0317",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0317_你在乎我.gif",
+          "text": "你在乎我",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.82,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "09-0335",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0335_你做了什么.gif",
+          "text": "你做了什么",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.44,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "09-0694",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0694_c544601f.gif",
+          "text": "",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.16,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "09-0702",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0702_d6179741.gif",
+          "text": "",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.16,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "09-0704",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0704_af143b8b.gif",
+          "text": "",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.16,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "09-0707",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0707_b18dac52.gif",
+          "text": "",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.16,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
         {
           "id": "01-059",
           "path": "media/01-cats/01_059_没生气哦.jpg",
@@ -906,72 +972,6 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "pip"
-        },
-        {
-          "id": "04-263",
-          "path": "media/04-cute-and-wholesome/04_263_哦豁.jpg",
-          "text": "哦豁",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-053",
-          "path": "media/06-chinese-memes-with-text/06_053_哦呦_好屌.jpg",
-          "text": "哦呦，好屌",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-054",
-          "path": "media/06-chinese-memes-with-text/06_054_啪_我死了_别说了.jpg",
-          "text": "啪，我死了，别说了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-056",
-          "path": "media/06-chinese-memes-with-text/06_056_好了_你不要再说了.jpg",
-          "text": "好了，你不要再说了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-348",
-          "path": "media/06-chinese-memes-with-text/06_348_好了_可以了_再说就烦了.jpg",
-          "text": "好了，可以了，再说就烦了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "06-349",
-          "path": "media/06-chinese-memes-with-text/06_349_完全没搞懂.jpg",
-          "text": "完全没搞懂",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
         }
       ],
       "top_sfx": [
@@ -1043,7 +1043,7 @@
         "失败"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 42,
+      "total_visuals": 56,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1248,7 +1248,7 @@
         "confused"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 96,
+      "total_visuals": 111,
       "total_sfx": 49,
       "top_visuals": [
         {
@@ -1261,6 +1261,17 @@
           "has_alpha": true,
           "copyright_tier": "medium",
           "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0335",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0335_你做了什么.gif",
+          "text": "你做了什么",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.44,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
         },
         {
           "id": "01-139",
@@ -1371,17 +1382,6 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "06-120",
-          "path": "media/06-chinese-memes-with-text/06_120_全是冰的_大佬喝什么自己选.jpg",
-          "text": "全是冰的，大佬喝什么自己选",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
         }
       ],
       "top_sfx": [
@@ -1453,7 +1453,7 @@
         "辞职"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 189,
+      "total_visuals": 248,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1658,7 +1658,7 @@
         "干杯"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 88,
+      "total_visuals": 110,
       "total_sfx": 5,
       "top_visuals": [
         {
@@ -1855,7 +1855,7 @@
         "喝茶"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 133,
+      "total_visuals": 221,
       "total_sfx": 36,
       "top_visuals": [
         {
@@ -1870,122 +1870,122 @@
           "recommended_placement": "corner_sticker"
         },
         {
-          "id": "01-076",
-          "path": "media/01-cats/01_076_吃屁猫.png",
-          "text": "吃屁猫",
+          "id": "09-0015",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0015_激动兴奋_10.gif",
+          "text": "激动兴奋 #10",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "01-157",
-          "path": "media/01-cats/01_157_sleepy.jpg",
-          "text": "sleepy",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "01-213",
-          "path": "media/01-cats/01_213_我睡着惹_晚安_我睡着了猫.jpg",
-          "text": "我睡着惹 晚安 我睡着了猫",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "01-265",
-          "path": "media/01-cats/01_265_弱小可怜又无助但能吃_猫.jpg",
-          "text": "弱小可怜又无助但能吃 猫",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "03-132",
-          "path": "media/03-pandas-and-animals/03_132_晚安睡了.jpg",
-          "text": "晚安睡了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "03-133",
-          "path": "media/03-pandas-and-animals/03_133_睡了.jpg",
-          "text": "睡了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "03-147",
-          "path": "media/03-pandas-and-animals/03_147_吃撑了.jpg",
-          "text": "吃撑了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "03-261",
-          "path": "media/03-pandas-and-animals/03_261_我吃个饭就回来.jpg",
-          "text": "我吃个饭就回来",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "04-285",
-          "path": "media/04-cute-and-wholesome/04_285_吃心心.jpg",
-          "text": "吃心心",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "04-335",
-          "path": "media/04-cute-and-wholesome/04_335_吃瓜.png",
-          "text": "吃瓜",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
+          "is_animated": true,
+          "duration_sec": 1.2,
           "has_alpha": true,
           "copyright_tier": "medium",
           "recommended_placement": "corner_sticker"
         },
         {
-          "id": "04-336",
-          "path": "media/04-cute-and-wholesome/04_336_吃药.png",
-          "text": "吃药",
+          "id": "09-0043",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0043_同意点头_5.gif",
+          "text": "同意点头 #5",
           "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
+          "is_animated": true,
+          "duration_sec": 1.4,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0053",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0053_嫌弃脸_3.gif",
+          "text": "嫌弃脸 #3",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.68,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0073",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0073_鼓掌喝彩_3.gif",
+          "text": "鼓掌喝彩 #3",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.32,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0093",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0093_鼓掌喝彩_8.gif",
+          "text": "鼓掌喝彩 #8",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.7,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0103",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0103_笑到不行_2.gif",
+          "text": "笑到不行 #2",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.42,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0112",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0112_笑到不行_1.gif",
+          "text": "笑到不行 #1",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "09-0199",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0199_鼓掌喝彩_7.gif",
+          "text": "鼓掌喝彩 #7",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.5,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0252",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0252_鼓掌喝彩_6.gif",
+          "text": "鼓掌喝彩 #6",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.36,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0312",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0312_同意点头_6.gif",
+          "text": "同意点头 #6",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.97,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "09-0339",
+          "path": "media/09-life-twist-and-comedy-gifs/09_0339_miscellaneous_3.gif",
+          "text": "miscellaneous #3",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.33,
           "has_alpha": true,
           "copyright_tier": "medium",
           "recommended_placement": "corner_sticker"
@@ -2060,7 +2060,7 @@
         "run"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 169,
+      "total_visuals": 171,
       "total_sfx": 23,
       "top_visuals": [
         {
@@ -2265,7 +2265,7 @@
         "翻页"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 86,
+      "total_visuals": 88,
       "total_sfx": 60,
       "top_visuals": [
         {
