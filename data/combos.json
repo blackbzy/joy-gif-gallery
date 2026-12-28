@@ -18,7 +18,7 @@
         "what"
       ],
       "default_overlay_sec": 1.6,
-      "total_visuals": 326,
+      "total_visuals": 368,
       "total_sfx": 21,
       "top_visuals": [
         {
@@ -223,7 +223,7 @@
         "lol"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 2788,
+      "total_visuals": 3586,
       "total_sfx": 28,
       "top_visuals": [
         {
@@ -428,7 +428,7 @@
         "心心"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1672,
+      "total_visuals": 2151,
       "total_sfx": 8,
       "top_visuals": [
         {
@@ -633,7 +633,7 @@
         "可以"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 426,
+      "total_visuals": 435,
       "total_sfx": 9,
       "top_visuals": [
         {
@@ -838,7 +838,7 @@
         "麻了"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 306,
+      "total_visuals": 310,
       "total_sfx": 11,
       "top_visuals": [
         {
@@ -1043,9 +1043,31 @@
         "失败"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 74,
+      "total_visuals": 171,
       "total_sfx": 16,
       "top_visuals": [
+        {
+          "id": "11-0696",
+          "path": "media/11-hiking-and-outdoors/out_1712_动态情绪反应GIF_051_爬山_户外剪辑万能贴纸.gif",
+          "text": "动态情绪反应GIF #051（爬山/户外剪辑万能贴纸）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "11-0697",
+          "path": "media/11-hiking-and-outdoors/out_1713_动态情绪反应GIF_071_爬山_户外剪辑万能贴纸.gif",
+          "text": "动态情绪反应GIF #071（爬山/户外剪辑万能贴纸）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
         {
           "id": "01-068",
           "path": "media/01-cats/01_068_哭了猫.jpg",
@@ -1155,28 +1177,6 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "pip"
-        },
-        {
-          "id": "06-235",
-          "path": "media/06-chinese-memes-with-text/06_235_悲伤辣磨大.png",
-          "text": "悲伤辣磨大",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-239",
-          "path": "media/06-chinese-memes-with-text/06_239_本宝宝不开心了_本宝宝有小情绪了.jpg",
-          "text": "本宝宝不开心了，本宝宝有小情绪了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
         }
       ],
       "top_sfx": [
@@ -1248,7 +1248,7 @@
         "confused"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 152,
+      "total_visuals": 160,
       "total_sfx": 49,
       "top_visuals": [
         {
@@ -1453,7 +1453,7 @@
         "辞职"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 641,
+      "total_visuals": 835,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1658,7 +1658,7 @@
         "干杯"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 153,
+      "total_visuals": 168,
       "total_sfx": 5,
       "top_visuals": [
         {
@@ -1855,7 +1855,7 @@
         "喝茶"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 368,
+      "total_visuals": 390,
       "total_sfx": 36,
       "top_visuals": [
         {
@@ -2060,7 +2060,7 @@
         "run"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 184,
+      "total_visuals": 212,
       "total_sfx": 23,
       "top_visuals": [
         {
@@ -2265,7 +2265,7 @@
         "翻页"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 95,
+      "total_visuals": 108,
       "total_sfx": 60,
       "top_visuals": [
         {
@@ -2335,6 +2335,28 @@
           "recommended_placement": "pip"
         },
         {
+          "id": "11-0451",
+          "path": "media/11-hiking-and-outdoors/out_1467_爆款户外梗图模板_Jack_Sparrow_Being_Chased.jpg",
+          "text": "爆款户外梗图模板：Jack Sparrow Being Chased｜例梗：ALL I SAID WAS I LIKE CAMPING ON FPS",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0494",
+          "path": "media/11-hiking-and-outdoors/out_1510_爆款户外梗图模板_Yo_Dawg_Heard_You_例梗_YO_D.jpg",
+          "text": "爆款户外梗图模板：Yo Dawg Heard You｜例梗：YO DAWG, HEARD YOU LIKE CAMPING SO I BURNED YOUR HOUSE DOWN",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
           "id": "03-035",
           "path": "media/03-pandas-and-animals/03_035_142d7c7b.gif",
           "text": "",
@@ -2374,28 +2396,6 @@
           "resolution_tier": "medium",
           "is_animated": true,
           "duration_sec": 0.8,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-028",
-          "path": "media/06-chinese-memes-with-text/06_028_发送完消息又撤回_就好比拉的屎又拿起来吃.jpg",
-          "text": "发送完消息又撤回，就好比拉的屎又拿起来吃",
-          "resolution_tier": "medium",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "06-177",
-          "path": "media/06-chinese-memes-with-text/06_177_佩服三连.jpg",
-          "text": "佩服三连",
-          "resolution_tier": "medium",
-          "is_animated": false,
-          "duration_sec": 0.0,
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "pip"
@@ -2448,6 +2448,211 @@
           "text": "俏皮弹性啵声（Pop Warm Ding 033）",
           "scene": "萌宠/搞笑贴纸弹跳",
           "duration_sec": 0.18,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "outdoor": {
+      "beat": "outdoor",
+      "zh": "爬山 / 徒步 / 露营 / 户外反差",
+      "trigger_keywords": [
+        "爬山",
+        "徒步",
+        "登山",
+        "露营",
+        "户外",
+        "山顶",
+        "下山",
+        "腿抖",
+        "腿软",
+        "帐篷",
+        "冲锋衣",
+        "旅行"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 1029,
+      "total_sfx": 56,
+      "top_visuals": [
+        {
+          "id": "11-0696",
+          "path": "media/11-hiking-and-outdoors/out_1712_动态情绪反应GIF_051_爬山_户外剪辑万能贴纸.gif",
+          "text": "动态情绪反应GIF #051（爬山/户外剪辑万能贴纸）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "11-0697",
+          "path": "media/11-hiking-and-outdoors/out_1713_动态情绪反应GIF_071_爬山_户外剪辑万能贴纸.gif",
+          "text": "动态情绪反应GIF #071（爬山/户外剪辑万能贴纸）",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 1.12,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "08-052",
+          "path": "media/08-chinese-classics-and-life/08_052_我能送你回家吗可能外面要下雨啦.jpg",
+          "text": "我能送你回家吗可能外面要下雨啦",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "pip"
+        },
+        {
+          "id": "11-0001",
+          "path": "media/11-hiking-and-outdoors/out_1017_户外云层与天气观测_altocumulus.jpg",
+          "text": "户外云层与天气观测：altocumulus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0002",
+          "path": "media/11-hiking-and-outdoors/out_1018_户外云层与天气观测_cirrocumulus.jpg",
+          "text": "户外云层与天气观测：cirrocumulus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0003",
+          "path": "media/11-hiking-and-outdoors/out_1019_户外云层与天气观测_cirrostratus.jpg",
+          "text": "户外云层与天气观测：cirrostratus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0004",
+          "path": "media/11-hiking-and-outdoors/out_1020_户外云层与天气观测_cirrus.jpg",
+          "text": "户外云层与天气观测：cirrus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0005",
+          "path": "media/11-hiking-and-outdoors/out_1021_户外云层与天气观测_clear.jpg",
+          "text": "户外云层与天气观测：clear",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0006",
+          "path": "media/11-hiking-and-outdoors/out_1022_户外云层与天气观测_cumulus.jpg",
+          "text": "户外云层与天气观测：cumulus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0007",
+          "path": "media/11-hiking-and-outdoors/out_1023_户外云层与天气观测_nimbostratus.jpg",
+          "text": "户外云层与天气观测：nimbostratus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0008",
+          "path": "media/11-hiking-and-outdoors/out_1024_户外云层与天气观测_stratocumulus.jpg",
+          "text": "户外云层与天气观测：stratocumulus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "11-0009",
+          "path": "media/11-hiking-and-outdoors/out_1025_户外云层与天气观测_stratus.jpg",
+          "text": "户外云层与天气观测：stratus",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-05-008",
+          "path": "sfx/05-daily-and-foley/sfx_05_008_节奏轻敲桌面音.wav",
+          "text": "节奏轻敲桌面音",
+          "scene": "敲黑板/提醒注意看",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-005",
+          "path": "sfx/05-daily-and-foley/sfx_05_005_机械开关拨动音.wav",
+          "text": "机械开关拨动音",
+          "scene": "切换状态/开灯关灯/思路切换",
+          "duration_sec": 0.21,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-006",
+          "path": "sfx/05-daily-and-foley/sfx_05_006_清脆指响_咔哒声.wav",
+          "text": "清脆指响/咔哒声",
+          "scene": "灵机一动/打响指换装",
+          "duration_sec": 0.22,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-05-007",
+          "path": "sfx/05-daily-and-foley/sfx_05_007_玻璃清脆轻弹音.wav",
+          "text": "玻璃清脆轻弹音",
+          "scene": "精致好物展示/细节特写",
+          "duration_sec": 0.25,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-012",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_012_电路电流切镜音.wav",
+          "text": "电路电流切镜音",
+          "scene": "科技/AI/数码频道转场",
+          "duration_sec": 0.27,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-04-010",
+          "path": "sfx/04-transitions-and-whoosh/sfx_04_010_轻柔平移切换音.wav",
+          "text": "轻柔平移切换音",
+          "scene": "PPT/信息面板平移动画",
+          "duration_sec": 0.28,
           "copyright_tier": "low"
         }
       ]

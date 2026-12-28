@@ -36,6 +36,7 @@ BEAT_TRIGGERS = {
     "cozy": ["吃", "干饭", "奶茶", "可乐", "睡", "困", "哈欠", "躺平", "咸鱼", "吃瓜", "看戏", "喝茶"],
     "bye_run": ["溜了", "跑路", "撤回", "告辞", "再见", "拜拜", "鸽", "放鸽子", "逃避", "下线", "转场"],
     "cta": ["三连", "点赞", "关注", "收藏", "投币", "重点", "提示", "弹出", "提醒", "总结", "下期"],
+    "outdoor": ["爬山", "徒步", "登山", "露营", "户外", "山顶", "下山", "腿抖", "腿软", "帐篷", "冲锋衣", "旅行", "旅游", "天气", "下雨", "暴晒", "防晒", "蚊子", "山野", "练腿", "拉伸", "hike", "hiking", "camp", "camping", "mountain", "trail", "outdoor"],
 }
 
 
@@ -104,7 +105,7 @@ def score_item(item: dict, tokens: list[str], target_beats: list[str], prefer_an
 
 def main():
     p = argparse.ArgumentParser(description="AI-Agent deterministic asset picker for video editing.")
-    p.add_argument("--beat", default="", help="Editing beat (shock, laugh, cute, praise, speechless, fail, question, work, celebrate, cozy, bye_run, cta).")
+    p.add_argument("--beat", default="", help="Editing beat (shock, laugh, cute, praise, speechless, fail, question, work, celebrate, cozy, bye_run, cta, outdoor).")
     p.add_argument("--query", default="", help="Space-separated search keywords.")
     p.add_argument("--script-line", default="", help="Raw transcript/script line to auto-detect editing beats & pick assets.")
     p.add_argument("--min-res", type=int, default=0, help="Minimum max(width,height) in pixels (e.g. 300 or 500).")
