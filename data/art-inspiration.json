@@ -1,0 +1,572 @@
+{
+  "title": "绘画、插画与画师搞笑内容拆解 & 灵感库",
+  "wave6_stats": {
+    "total_art_assets": 1014,
+    "animated_gifs": 111,
+    "static_images": 903,
+    "total_size_mb": 32.77,
+    "subcategories": {
+      "灵魂简笔画与涂鸦草图": 232,
+      "作画过程与多元画风展示": 92,
+      "名画大师与鲍勃罗斯油画": 191,
+      "像素画与动画精灵GIF": 45,
+      "手绘线条小人与沙雕漫画GIF": 216,
+      "设计封面与画师吐槽梗图": 238
+    },
+    "source_repos": {
+      "vietnh1009/QuickDraw": 232,
+      "cloveric/claude-drawing-skill": 92,
+      "jwilber/Bob_Ross_Paintings": 191,
+      "afspies/ClawdMoji": 23,
+      "kasperzackgames/chatgpt-pixel-effects": 6,
+      "cayden970207/nb3-pixel-craft": 16,
+      "statico/spittoon": 50,
+      "zhaoolee/ChineseBQB": 166,
+      "denitdao/o-rly-collection": 145,
+      "alpv95/Dank-Learning": 93
+    }
+  },
+  "imgflip_575k_mining": {
+    "total_memes_scanned": 575948,
+    "clean_art_memes_mined": 4783,
+    "top_templates": [
+      [
+        "Boardroom-Meeting-Suggestion",
+        386
+      ],
+      [
+        "Expanding-Brain",
+        259
+      ],
+      [
+        "One-Does-Not-Simply",
+        236
+      ],
+      [
+        "Bad-Luck-Brian",
+        186
+      ],
+      [
+        "Philosoraptor",
+        179
+      ],
+      [
+        "First-World-Problems",
+        158
+      ],
+      [
+        "Bad-Pun-Dog",
+        150
+      ],
+      [
+        "Futurama-Fry",
+        129
+      ],
+      [
+        "The-Most-Interesting-Man-In-The-World",
+        121
+      ],
+      [
+        "Change-My-Mind",
+        113
+      ],
+      [
+        "Y-U-No",
+        113
+      ],
+      [
+        "Two-Buttons",
+        112
+      ],
+      [
+        "Batman-Slapping-Robin",
+        107
+      ],
+      [
+        "The-Rock-Driving",
+        88
+      ],
+      [
+        "10-Guy",
+        83
+      ]
+    ],
+    "mechanisms": {
+      "expectation_vs_sketch": {
+        "title": "脑中神作 vs 手绘现实（火柴人 / 灵魂草图 / 教程跳步）",
+        "hits": 896,
+        "sample_jokes": [
+          "If the #2 pencil is so popular | Why isn’t it the #1 pencil?",
+          "My boss called me retarded. I was so upset, I choked on the crayon I was eating.",
+          "ISN'T IS STRANGE THAT WE HAVE ONE HAND THAT CAN DO EVERYTHING | AND THE OTHER ONE IS LIKE \"I DON'T KNOW HOW TO HOLD A PENCIL\"?",
+          "IF GIRLS COULD STOP SHAVING OFF THEIR EYEBROWS, AND DRAWING THEM BACK ON | THAT WOULD BE GREAT",
+          "Me: tapping pencil in desk during test because I'm anxious | The kid who understands morse code wondering why I want to bring back the USSR and commit genocide on turtles:",
+          "WHY SHOULDN’T YOU USE A DULL PENCIL? IT’S POINTLESS!"
+        ]
+      },
+      "modern_abstract_art": {
+        "title": "现代抽象艺术吐槽（随手一画卖百万 / 认真画无人问，抽象天下知）",
+        "hits": 105,
+        "sample_jokes": [
+          "WENT TO THE AIR & SPACE MUSEUM | BUT THERE WAS NOTHING THERE",
+          "IF YOU WANT TO SEE SOMETHING \"ORIGINAL\" GO TO AN ART GALLERY | THIS IS A MEME SITE",
+          "me: takes off my bandages | everyone else at the mummy museum",
+          "WHEN DOES \"MODERN ART\" | BECOME JUST \"ART\"?",
+          "I'M THINKING ABOUT GOING TO ART SCHOOL | MY HIGH SCHOOL ART TEACHER SAID THAT I WAS VERY AUTISTIC",
+          "SO, TWO INTERESTING THINGS I LEARNED AT THE CHILDREN'S MUSEUM TODAY | LIGHTENING BUGS ARE ACTUALLY BEETLES AND I HATE CHILDREN"
+        ]
+      },
+      "classical_painting_reframe": {
+        "title": "世界名画再解构（蒙娜丽莎 / 梵高 / 达芬奇 / Bob Ross）",
+        "hits": 75,
+        "sample_jokes": [
+          "ALL RIGHT WE NEED TO KICK RAYDOG FROM FIRST PLACE | MORE BOB ROSS MEMES | YOGA PANTS | MEMES THAT ARE ORIGINAL",
+          "GETS HIS PORTRAIT PAINTED BY BOB ROSS | BOB ROSS CALLS HIM A SAD LITTLE ACCIDENT",
+          "WHAT IF VAN GOGH CUT HIS EAR OFF BECAUSE SOMEONE TRAVELED BACK IN TIME AND WHISPERED A NICKELBACK SONG IN IT.",
+          "IMPRESSED MY PROFESSORS WITH AN EXTENSIVE KNOWLEDGE OF ITALIAN RENAISSANCE HISTORY LEARNED IT ALL FROM ASSASSIN'S CREED",
+          "I JUST WANT SOMEONE TO SEE ME | THE WAY BOB ROSS SEES ALASKA",
+          "A RENAISSANCE ARTIST MADE A SCULPTURE OF MY FRIEND MIKE AND HIS FAVORITE GELATIN SNACK | IT'S A MICHAEL-AND-JELLO"
+        ]
+      },
+      "digital_layer_photoshop": {
+        "title": "板绘与设计软件血泪史（忘开图层 / 忘保存 / Photoshop 翻车）",
+        "hits": 409,
+        "sample_jokes": [
+          "I PAINTED THAT HOUSE WITH MY SON | YOU SHOULD HAVE USED A BRUSH",
+          "THE BATTERIES IN MY ELECTRIC TOOTHBRUSH DIED AND I HAD TO BRUSH MY TEETH MANUALLY",
+          "So you can text, brush hair, apply makeup, eat, drink and floss teeth while driving | But you can't take a second to hit the directionals before turning?",
+          "THE FIRST RULE ABOUT CLEANING THE HOUSE TO MUSIC | THE TOILET BRUSH IS NEVER A MICROPHONE . ..NEVER",
+          "IF STEROIDS ARE ILLEGAL FOR ATHLETES SHOULDN'T PHOTOSHOP BE ILLEGAL FOR MODELS?",
+          "PLEASE EXPLAIN HOW YOU LEARNED HOW TO PHOTOSHOP, EDIT, POST AND RE-POST MEMES | BUT NEVER LEARNED HOW TO SPELL WORDS WITH MORE THAN 2 LETTERS"
+        ]
+      },
+      "artist_life_and_money": {
+        "title": "画师日常与甲方/预算/灵感哲学",
+        "hits": 280,
+        "sample_jokes": [
+          "I HATE IT WHEN I'M SINGING | AND THE ARTIST GETS THE WORDS WRONG",
+          "I'M THINKING ABOUT GOING TO ART SCHOOL | MY HIGH SCHOOL ART TEACHER SAID THAT I WAS VERY AUTISTIC",
+          "I BROKE MY PENCIL THIS MORNING | I TRIED TO USE IT ANYWAY BUT IT WAS POINTLESS",
+          "A RENAISSANCE ARTIST MADE A SCULPTURE OF MY FRIEND MIKE AND HIS FAVORITE GELATIN SNACK | IT'S A MICHAEL-AND-JELLO",
+          "Partially blind client points out geometric error on part we're working on. I say, \"Good eye!\"",
+          "I TOLD A CLIENT OF MY PSYCHIC SERVICES THAT HE WOULD FEEL THE IMPACT OF A GREAT FORTUNE | AN OBESE BILLIONAIRE FELL ON HIM FROM HIS 20TH FLOOR PENTHOUSE"
+        ]
+      }
+    }
+  },
+  "ready_to_use_templates": [
+    {
+      "no": 1,
+      "mechanism": "理想 vs 现实落差（脑中神作 vs 三笔灵魂草图）",
+      "format": "双图对比推文 / 短视频 2 秒闪切",
+      "hook_copy": "大脑里已经构思好的构图：光影史诗、笔触丝滑、发出去直接万赞封神。\n\n实际落笔十分钟后画布上的产物：一只连我自己都不敢认的抽象生物。\n\n有时候真的很想把脑子连根数据线直接导成 PNG，跳过「手」这个不靠谱的中间商。",
+      "visual_kws": [
+        "QuickDraw",
+        "灵魂简笔画",
+        "cat",
+        "horse",
+        "dog"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "磁带",
+        "急停",
+        "冷场",
+        "号角"
+      ],
+      "editing_beat": "先放 1 秒华丽插画（多元画风图）→ 「磁带急停」切 QuickDraw 灵魂简笔画",
+      "why_viral": "零门槛大众共鸣（哪怕不专业画画的人都经历过‘脑子会了手不会’），极易引发晒图接龙。",
+      "visual": {
+        "id": "12-0042",
+        "path": "media/12-art-and-drawing/art_0042_灵魂简笔画涂鸦_cat.png",
+        "format": "PNG",
+        "is_animated": false,
+        "text": "灵魂简笔画涂鸦：cat",
+        "source_repo": "vietnh1009/QuickDraw"
+      },
+      "sfx": {
+        "id": "sfx-03-007",
+        "path": "sfx/03-impacts-and-tension/sfx_03_007_电影感磁带急停.wav",
+        "text": "电影感磁带急停",
+        "duration_sec": 1.24
+      }
+    },
+    {
+      "no": 2,
+      "mechanism": "板绘终极照妖镜（水平翻转瞬间破防）",
+      "format": "漫画神表情配图 / 短视频定格",
+      "hook_copy": "画画两小时，越看越觉得自己今天手感爆棚，甚至开始想等会儿发 X 配什么低调的文案。\n\n直到我手贱按了一下「水平翻转画布」。\n\n脸是歪的、眼距能跑航母、脖子像刚经历过九级地震——原来过去两小时全是大脑在帮我自动美颜。",
+      "visual_kws": [
+        "grossed",
+        "shocked",
+        "spittoon",
+        "水平翻转",
+        "漫画"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "玻璃",
+        "碎裂",
+        "破防",
+        "敲钟"
+      ],
+      "editing_beat": "前句配得意微笑表情 → 说到「水平翻转」瞬间加「玻璃碎裂 / 灵魂敲钟」切崩溃漫画脸",
+      "why_viral": "所有画手 100% 踩过的坑（YouTube/X 百万播放经典母题），评论区瞬间炸出各种翻转惨案。",
+      "visual": {
+        "id": "12-0520",
+        "path": "media/12-art-and-drawing/art_0520_手绘漫画人物表情_bucket_暴怒改稿脸.png",
+        "format": "PNG",
+        "is_animated": false,
+        "text": "手绘漫画人物表情（bucket）：暴怒改稿脸",
+        "source_repo": "statico/spittoon"
+      },
+      "sfx": {
+        "id": "sfx-03-017",
+        "path": "sfx/03-impacts-and-tension/sfx_03_017_玻璃碎裂声.mp3",
+        "text": "玻璃碎裂声",
+        "duration_sec": 1.57
+      }
+    },
+    {
+      "no": 3,
+      "mechanism": "画错图层 & 忘按 Ctrl+S 血泪史",
+      "format": "手绘小人动图 / 画师吐槽",
+      "hook_copy": "当代画师最恐怖的三句鬼故事：\n\n1. 铺了四十分钟底色，抬头一看画在了「线稿层」上；\n2. 刚刚手滑点到合并图层，且撤回步数已经用完；\n3. 凌晨两点快画完时软件弹出「未响应」，而你上一次按 Ctrl+S 是昨晚十一点。",
+      "visual_kws": [
+        "surprised",
+        "spittoon",
+        "白色小人",
+        "034WhiteVillain"
+      ],
+      "prefer_anim": true,
+      "sfx_kws": [
+        "警报",
+        "重击",
+        "Boom",
+        "下坠"
+      ],
+      "editing_beat": "三条恐怖故事逐条弹出配「警报/Boom重击」，第三条切极简手绘崩溃动图",
+      "why_viral": "清单体高密度痛点轰炸，读到第三条所有人都会下意识去摸键盘 Ctrl+S，转发率极高。",
+      "visual": {
+        "id": "12-0558",
+        "path": "media/12-art-and-drawing/art_0558_手绘漫画人物表情_nibbles_surprised-42.png",
+        "format": "PNG",
+        "is_animated": false,
+        "text": "手绘漫画人物表情（nibbles）：surprised-42",
+        "source_repo": "statico/spittoon"
+      },
+      "sfx": {
+        "id": "sfx-03-001",
+        "path": "sfx/03-impacts-and-tension/sfx_03_001_深沉电影重击_Boom.wav",
+        "text": "深沉电影重击 Boom",
+        "duration_sec": 1.05
+      }
+    },
+    {
+      "no": 4,
+      "mechanism": "认真画画无人问，一朝抽象天下知",
+      "format": "X 流量反差吐槽 + 延时动图/简笔画",
+      "hook_copy": "互联网画画最魔幻的流量定律：\n\n熬夜三天、抠完光影和发丝的精细大图：点赞 7 个（其中 2 个是自己小号）。\n上厕所随手用三秒钟画出来的抽象沙雕草图：点赞 2.4 万，评论区全在求高清无水印当头像。\n\n懂了，以后直接跳过精细阶段，专攻灵魂抽象赛道。",
+      "visual_kws": [
+        "quickdraw.gif",
+        "灵魂简笔画",
+        "涂鸦头像",
+        "059_Couple"
+      ],
+      "prefer_anim": true,
+      "sfx_kws": [
+        "大笑",
+        "金币",
+        "翻车"
+      ],
+      "editing_beat": "先展示精致作画延时 GIF → 画面突然降维切成三笔简笔画 + 疯狂弹出「吃金币/点赞」音效",
+      "why_viral": "B站/X 画师区现象级爆梗，既有自嘲又有平台算法黑色幽默，创作者同行几乎必转。",
+      "visual": {
+        "id": "12-0097",
+        "path": "media/12-art-and-drawing/art_0097_灵魂简笔画涂鸦_hockey_puck.png",
+        "format": "PNG",
+        "is_animated": false,
+        "text": "灵魂简笔画涂鸦：hockey puck",
+        "source_repo": "vietnh1009/QuickDraw"
+      },
+      "sfx": {
+        "id": "sfx-02-002",
+        "path": "sfx/02-funny-and-comedy/sfx_02_002_可爱童声大笑.mp3",
+        "text": "可爱童声大笑",
+        "duration_sec": 9.76
+      }
+    },
+    {
+      "no": 5,
+      "mechanism": "教程跳步骗局（先画两个圆 → 好了骏马画完了）",
+      "format": "作画过程 GIF + 恶搞吐槽",
+      "hook_copy": "看大神绘画教程的真实体验：\n\n第 1 步：先轻轻画两个椭圆确定比例（嗯，我也会）；\n第 2 步：加几条辅助线勾出轮廓（还行，跟得上）；\n第 3 步：随便铺一点光影和细节——啪，一幅博物馆级插画完成了！\n\n不是，老师，你第 2 步和第 3 步之间是不是省略了八百个小时？！",
+      "visual_kws": [
+        "drawing_",
+        "作画延时过程动图",
+        "claude-drawing-skill"
+      ],
+      "prefer_anim": true,
+      "sfx_kws": [
+        "嗖",
+        "加速",
+        "哇哦",
+        "问号"
+      ],
+      "editing_beat": "用 `claude-drawing-skill` 丝滑作画延时 GIF 2倍速播放 → 结尾切满头问号定格",
+      "why_viral": "全球经久不衰的 ‘Rest of the Owl’ 教程跳跃梗，学习任何技能的网友都能瞬间代入。",
+      "visual": {
+        "id": "12-0314",
+        "path": "media/12-art-and-drawing/art_0314_作画延时过程动图_drybrush_noodle_counter.gif",
+        "format": "GIF",
+        "is_animated": true,
+        "text": "作画延时过程动图：drybrush noodle counter",
+        "source_repo": "cloveric/claude-drawing-skill"
+      },
+      "sfx": {
+        "id": "sfx-02-014",
+        "path": "sfx/02-funny-and-comedy/sfx_02_014_二次元哇哦惊艳.mp3",
+        "text": "二次元哇哦惊艳（Anime Wow）",
+        "duration_sec": 4.24
+      }
+    },
+    {
+      "no": 6,
+      "mechanism": "Bob Ross 哲学反差（没有失误，只有快乐小意外）",
+      "format": "经典油画配现代画手自我安慰",
+      "hook_copy": "画画心态修炼的最高境界，是把鲍勃·罗斯（Bob Ross）的语录刻进 DNA：\n\n线条画歪了？那不是画歪了，是「快乐小意外」。\n衣服涂出界了？加片树叶挡住，它现在是一幅森林主题作品。\n手实在画不出来？把手背在身后或者插进兜里，主打一个神秘松弛感。",
+      "visual_kws": [
+        "Bob_Ross_Paintings",
+        "鲍勃·罗斯油画",
+        "Bob Ross"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "治愈",
+        "闪耀",
+        "鼓掌",
+        "大笑"
+      ],
+      "editing_beat": "配一幅治愈系 Bob Ross 经典油画，语气温柔正经地讲画手偷懒逃避绝招，反差笑点拉满",
+      "why_viral": "借助 Bob Ross 全球顶级治愈系画师 IP + 画手藏手/遮丑真实小聪明，轻松好笑又治愈。",
+      "visual": {
+        "id": "12-0325",
+        "path": "media/12-art-and-drawing/art_0325_鲍勃_罗斯油画_Wintertime_Blues_S22E10_没有.jpg",
+        "format": "JPG",
+        "is_animated": false,
+        "text": "鲍勃·罗斯油画《Wintertime Blues》(S22E10)｜没有失误，只有快乐小意外",
+        "source_repo": "jwilber/Bob_Ross_Paintings"
+      },
+      "sfx": {
+        "id": "sfx-01-023",
+        "path": "sfx/01-pops-and-ui/sfx_01_023_梦幻星光闪烁音.mp3",
+        "text": "梦幻星光闪烁音",
+        "duration_sec": 0.97
+      }
+    },
+    {
+      "no": 7,
+      "mechanism": "永远画不好的「手」与「另一只眼睛」",
+      "format": "ImgFlip 高赞哲学脑洞本土化 + 简笔画/漫画",
+      "hook_copy": "人体美学两大未解之谜：\n\n1. 为什么我画完左眼觉得自己是达芬奇，画右眼的时候仿佛换了只脚在握笔？\n2. 为什么同样是长在自己身上的手，右手啥都能干，左手却像个第一次见到铅笔的陌生人？\n\n所以很多动漫角色永远把一只眼用刘海遮住、两只手插在兜里，真的不是为了耍帅，是为了救画师的命。",
+      "visual_kws": [
+        "hand",
+        "eye",
+        "QuickDraw",
+        "小幺鸡",
+        "026Chicken"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "叮",
+        "弹出",
+        "哇哦"
+      ],
+      "editing_beat": "直接改编自 ImgFlip 228 高赞哲学恐龙真实爆梗，配简笔画或漫画偷笑表情",
+      "why_viral": "用极其合理的荒诞解释回答童年动漫疑问（刘海遮眼+手插兜），评论区互动极高。",
+      "visual": {
+        "id": "12-0045",
+        "path": "media/12-art-and-drawing/art_0045_灵魂简笔画涂鸦_chandelier.png",
+        "format": "PNG",
+        "is_animated": false,
+        "text": "灵魂简笔画涂鸦：chandelier",
+        "source_repo": "vietnh1009/QuickDraw"
+      },
+      "sfx": {
+        "id": "sfx-01-001",
+        "path": "sfx/01-pops-and-ui/sfx_01_001_清脆气泡弹出.wav",
+        "text": "清脆气泡弹出（Pop Bright Click 007）",
+        "duration_sec": 0.27
+      }
+    },
+    {
+      "no": 8,
+      "mechanism": "屯工具与收藏夹吃灰症（差生文具多）",
+      "format": "恶搞封面梗图 / 画风展示",
+      "hook_copy": "每次决定认真练画画的完整流程：\n\n花 2 小时下载 300 套神仙笔刷；\n花 1 小时整理 Pinterest 参考图与色彩教程；\n花 30 分钟把桌面擦得一尘不染、泡好咖啡；\n打开新建画布盯着白屏 5 分钟——好累，今天就先学到这里吧，明天正式动笔。",
+      "visual_kws": [
+        "o-rly-collection",
+        "恶搞动物插画封面",
+        "多元画风插画参考"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "翻页",
+        "快门",
+        "冷场",
+        "Bruh"
+      ],
+      "editing_beat": "连续快切 3 张精美笔刷/画风参考图（翻页音效）→ 突然切恶搞书籍封面或白屏发呆",
+      "why_viral": "精准击中所有自学画画/剪辑/设计人群的‘准备仪式感过重’拖延症，极易被收藏转发。",
+      "visual": {
+        "id": "12-0737",
+        "path": "media/12-art-and-drawing/art_0737_恶搞动物插画封面梗图_10x_engineer.jpg",
+        "format": "JPG",
+        "is_animated": false,
+        "text": "恶搞动物插画封面梗图：10x engineer",
+        "source_repo": "denitdao/o-rly-collection"
+      },
+      "sfx": {
+        "id": "sfx-02-016",
+        "path": "sfx/02-funny-and-comedy/sfx_02_016_无语灵魂叹气.mp3",
+        "text": "无语灵魂叹气（Bruh）",
+        "duration_sec": 2.14
+      }
+    },
+    {
+      "no": 9,
+      "mechanism": "2B 铅笔与断笔冷笑话（高转发无害段子）",
+      "format": "短平快 X 脑洞金句（ImgFlip 305 赞原型）",
+      "hook_copy": "今天练素描时突然悟出两个极其离谱但无法反驳的事实：\n\n1. 既然 2B 铅笔在全世界卖得这么火，为什么厂家不干脆叫它 1B 铅笔？\n2. 刚刚铅笔芯断了，我还想凑合着继续画两笔，后来发现这事 literally 毫无「笔尖（pointless）」。",
+      "visual_kws": [
+        "pencil",
+        "crayon",
+        "QuickDraw",
+        "Dank-Learning"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "叮",
+        "鼓掌",
+        "大笑"
+      ],
+      "editing_beat": "来自 ImgFlip 305 赞 + 46 赞真实高赞冷笑话双拼，配铅笔简笔画或像素表情动图",
+      "why_viral": "短、脆、无攻击性，适合作为 X 账号日常轻互动调节节奏。",
+      "visual": {
+        "id": "12-0056",
+        "path": "media/12-art-and-drawing/art_0056_灵魂简笔画涂鸦_crayon.png",
+        "format": "PNG",
+        "is_animated": false,
+        "text": "灵魂简笔画涂鸦：crayon",
+        "source_repo": "vietnh1009/QuickDraw"
+      },
+      "sfx": {
+        "id": "sfx-01-001",
+        "path": "sfx/01-pops-and-ui/sfx_01_001_清脆气泡弹出.wav",
+        "text": "清脆气泡弹出（Pop Bright Click 007）",
+        "duration_sec": 0.27
+      }
+    },
+    {
+      "no": 10,
+      "mechanism": "甲方与改稿宇宙（第 18 版定稿选了第 1 版）",
+      "format": "恶搞封面梗图 + 漫画表情",
+      "hook_copy": "设计/插画接稿最经典的文件夹命名进化史：\n\n`海报_初稿.psd`\n`海报_终稿.psd`\n`海报_最终定稿.psd`\n`海报_绝不再改版.psd`\n`海报_真的最后一次_还是用回初稿吧.psd`\n\n有时候觉得，改稿不是为了更好看，是为了证明大家都在认真上班。",
+      "visual_kws": [
+        "angry",
+        "annoyed",
+        "o-rly-collection",
+        "spittoon"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "重击",
+        "敲钟",
+        "磁带"
+      ],
+      "editing_beat": "逐行打出文件名配键盘敲击/弹窗音 → 最后一行「用回初稿」切暴怒/无语漫画脸",
+      "why_viral": "设计师、插画师、剪辑师三界通吃的顶级痛点，几乎每发必有人在评论区晒自己的文件夹命名。",
+      "visual": {
+        "id": "12-0741",
+        "path": "media/12-art-and-drawing/art_0741_恶搞动物插画封面梗图_angry_admin.jpg",
+        "format": "JPG",
+        "is_animated": false,
+        "text": "恶搞动物插画封面梗图：angry admin",
+        "source_repo": "denitdao/o-rly-collection"
+      },
+      "sfx": {
+        "id": "sfx-02-022",
+        "path": "sfx/02-funny-and-comedy/sfx_02_022_灵魂大钟敲响.mp3",
+        "text": "灵魂大钟敲响（破防 Bong）",
+        "duration_sec": 1.96
+      }
+    },
+    {
+      "no": 11,
+      "mechanism": "像素画逐帧动画的极致魔性（8x8 像素的快乐）",
+      "format": "像素动图 GIF 串烧 / 独立审美分享",
+      "hook_copy": "有时候画 4K 超写实画到怀疑人生，回头看几张 32×32 的像素小动画反而瞬间被治愈。\n\n明明只有几十个小方块在来回跳，却比我抠了三小时的高清图更有灵魂——果然艺术的尽头不是分辨率，是「动起来够不够可爱」。",
+      "visual_kws": [
+        "ClawdMoji",
+        "nb3-pixel-craft",
+        "像素画"
+      ],
+      "prefer_anim": true,
+      "sfx_kws": [
+        "金币",
+        "弹出",
+        "气泡",
+        "升级"
+      ],
+      "editing_beat": "直接放可爱像素动画 GIF + 复古 8-bit 吃金币/升级音效，视听体验极佳",
+      "why_viral": "兼具审美分享与轻微反差，极易吸引像素画/独立游戏/创意插画高粘性粉丝关注。",
+      "visual": {
+        "id": "12-0504",
+        "path": "media/12-art-and-drawing/art_0504_像素风场景插画_characters.gif",
+        "format": "GIF",
+        "is_animated": true,
+        "text": "像素风场景插画：characters",
+        "source_repo": "cayden970207/nb3-pixel-craft"
+      },
+      "sfx": {
+        "id": "sfx-01-001",
+        "path": "sfx/01-pops-and-ui/sfx_01_001_清脆气泡弹出.wav",
+        "text": "清脆气泡弹出（Pop Bright Click 007）",
+        "duration_sec": 0.27
+      }
+    },
+    {
+      "no": 12,
+      "mechanism": "先自嘲画崩 → 再轻治愈收尾（画画防内耗共鸣）",
+      "format": "高收藏治愈金句 + 延时作画 / 油画配图",
+      "hook_copy": "虽然每次画画都要经历「画错图层、水平翻转破防、手怎么画都不对、收藏夹教程吃灰」四连暴击，\n\n但戴上耳机专心涂色那一个小时，脑子里根本没空想工作和焦虑。\n\n画得好不好没关系，反正 Bob Ross 说了，生活里没有画错的笔触，只有快乐的小意外。",
+      "visual_kws": [
+        "Bob_Ross_Paintings",
+        "docs/thumbs/",
+        "多元画风插画参考"
+      ],
+      "prefer_anim": false,
+      "sfx_kws": [
+        "治愈",
+        "闪耀",
+        "成就"
+      ],
+      "editing_beat": "前 60% 快节奏罗列画画翻车瞬间，最后 40% 放慢切治愈风景油画/画风美图收尾",
+      "why_viral": "与户外赛道的‘搞笑+治愈’双爆款结构完全同构，把爱画画的人从‘怕画不好’的焦虑中解救出来，极易被书签收藏。",
+      "visual": {
+        "id": "12-0233",
+        "path": "media/12-art-and-drawing/art_0233_多元画风插画参考_anime_summer.jpg",
+        "format": "JPG",
+        "is_animated": false,
+        "text": "多元画风插画参考：anime summer",
+        "source_repo": "cloveric/claude-drawing-skill"
+      },
+      "sfx": {
+        "id": "sfx-01-023",
+        "path": "sfx/01-pops-and-ui/sfx_01_023_梦幻星光闪烁音.mp3",
+        "text": "梦幻星光闪烁音",
+        "duration_sec": 0.97
+      }
+    }
+  ]
+}

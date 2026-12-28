@@ -4,11 +4,11 @@
 
 ## 📊 仓库概览
 
-- 🖼️ **总收录数**：**5000** 张（全部经 Pillow 解码校验 & SHA-256 去重）
-- 🎞️ **动态 GIF**：**2168** 张 · **静态图片**：**2832** 张
-- 💬 **带对应文字/配文**：**4651** 张（93.0%）
-- 📦 **总体积**：**830.4 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
-- 🗂️ **分类数量**：**11** 大主题分类
+- 🖼️ **总收录数**：**6014** 张（全部经 Pillow 解码校验 & SHA-256 去重）
+- 🎞️ **动态 GIF**：**2279** 张 · **静态图片**：**3735** 张
+- 💬 **带对应文字/配文**：**5665** 张（94.2%）
+- 📦 **总体积**：**863.2 MB**（单文件均控制在 2.6 MB 以内，浏览与克隆轻快流畅）
+- 🗂️ **分类数量**：**12** 大主题分类
 
 ## 🗂️ 分类导航
 
@@ -25,6 +25,7 @@
 | [`media/09-life-twist-and-comedy-gifs`](media/09-life-twist-and-comedy-gifs/README.md) | 🎭 **生活反差与沙雕搞笑 GIF** | 1000 | 1000 | 835 | 100% 纯动态 GIF！假笑尴尬、神转折反转、沙雕动物拟人、中式熊猫头吐槽、魔性戏精与爆笑名场面。 |
 | [`media/10-relatable-stereotypes`](media/10-relatable-stereotypes/README.md) | 🏷️ **人设与刻板印象梗图** | 1016 | 16 | 986 | 小红书程序员、职场HR/打工人、群聊潜水/敷衍/杠精、学生党与熬夜人设、中二/傲娇/推眼镜经典人设（无歧视、无政治）。 |
 | [`media/11-hiking-and-outdoors`](media/11-hiking-and-outdoors/README.md) | ⛰️ **爬山徒步与户外搞笑梗图** | 1020 | 334 | 1020 | 爬山体能与练腿拉伸GIF、户外露营与野外生存图鉴、爬山出门与天气累瘫表情、山野动物萌宠、经典爆款户外梗图模板与情绪反应（配套来源搞笑拆解手册）。 |
+| [`media/12-art-and-drawing`](media/12-art-and-drawing/README.md) | 🎨 **绘画插画与画师搞笑梗图** | 1014 | 111 | 1014 | 灵魂简笔画与涂鸦草图、手绘线条小人与漫画表情GIF、作画延时过程动图、鲍勃·罗斯经典油画、像素画精灵GIF与平面设计恶搞封面（配套来源搞笑拆解手册）。 |
 
 ## ✨ 精选一览
 
@@ -41,6 +42,7 @@
 | <img src="media/09-life-twist-and-comedy-gifs/09_0002_%E5%91%95%E5%90%90.gif" width="120"> | 🎭 [中式熊猫头与沙雕动图](media/09-life-twist-and-comedy-gifs/README.md) | **呕吐** | <img src="media/09-life-twist-and-comedy-gifs/09_0005_nubcat_iwanttocatyou.gif" width="120"> | 🎭 [社区高赞搞笑GIF](media/09-life-twist-and-comedy-gifs/README.md) | **nubcat iwanttocatyou** |
 | <img src="media/10-relatable-stereotypes/10_0018_%E5%9D%A6%E7%99%BD%E4%BB%8E%E5%AE%BD.gif" width="120"> | 🏷️ [群聊神回复人设](media/10-relatable-stereotypes/README.md) | **坦白从宽** | <img src="media/10-relatable-stereotypes/10_0069_%E7%9C%8B%E6%88%8F.gif" width="120"> | 🏷️ [阴阳滑稽人设](media/10-relatable-stereotypes/README.md) | **看戏** |
 | <img src="media/11-hiking-and-outdoors/out_1586_%E6%AD%A3%E7%BB%8F.gif" width="120"> | ⛰️ [山野动物与户外萌宠梗图](media/11-hiking-and-outdoors/README.md) | **正经** | <img src="media/11-hiking-and-outdoors/out_1590_%E6%91%B8%E5%A4%B4%E8%80%B3%E6%9C%B5.gif" width="120"> | ⛰️ [山野动物与户外萌宠梗图](media/11-hiking-and-outdoors/README.md) | **摸头耳朵** |
+| <img src="media/12-art-and-drawing/art_0577_%E6%9E%81%E7%AE%80%E6%89%8B%E7%BB%98%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%E8%A1%A8%E6%83%85_ain00743.gif" width="120"> | 🎨 [手绘线条小人与沙雕漫画GIF](media/12-art-and-drawing/README.md) | **极简手绘白色小人表情 (ain00743)** | <img src="media/12-art-and-drawing/art_0578_%E6%9E%81%E7%AE%80%E6%89%8B%E7%BB%98%E7%99%BD%E8%89%B2%E5%B0%8F%E4%BA%BA%E8%A1%A8%E6%83%85_ain00744.gif" width="120"> | 🎨 [手绘线条小人与沙雕漫画GIF](media/12-art-and-drawing/README.md) | **极简手绘白色小人表情 (ain00744)** |
 
 
 ## 🔊 剪辑常用音效库（100 个精选 · 6.7 MB）
@@ -56,8 +58,9 @@
 | [`sfx/05-daily-and-foley`](sfx/05-daily-and-foley/README.md) | 🎬 **日常拟音 / 相机 / 科技 HUD** | 11 | 相机快门定格、复古电话铃、火焰点燃、机械开关、科技数据 HUD 扫描与锁定。 |
 
 - 音效索引：[`data/sfx-catalog.json`](data/sfx-catalog.json) · [`data/sfx-catalog.csv`](data/sfx-catalog.csv)
-- 13 大剪辑节拍「画面 + 音效」预配组合包（含 `outdoor` 爬山/户外节拍）：[`data/combos.json`](data/combos.json)
+- 14 大剪辑节拍「画面 + 音效」预配组合包（含 `outdoor` 爬山户外 & `art` 绘画插画节拍）：[`data/combos.json`](data/combos.json)
 - ⛰️ **爬山 & 户外来源搞笑机制拆解 + 内容灵感库**：[`data/outdoor-comedy-playbook.md`](data/outdoor-comedy-playbook.md) · [`data/outdoor-inspiration.json`](data/outdoor-inspiration.json)
+- 🎨 **绘画 & 画师来源搞笑机制拆解 + 内容灵感库**：[`data/art-comedy-playbook.md`](data/art-comedy-playbook.md) · [`data/art-inspiration.json`](data/art-inspiration.json)
 
 ## 🤖 AI 自动剪辑直连调用（推荐工作流）
 
@@ -91,17 +94,21 @@ python3 scripts/pick_for_edit.py --beat cute --alpha --no-high-copyright --with-
 
 | 来源仓库 | 收录数量 |
 |---|---:|
-| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 1670 |
+| [`zhaoolee/ChineseBQB`](https://github.com/zhaoolee/ChineseBQB) | 1836 |
 | [`getActivity/EmojiPackage`](https://github.com/getActivity/EmojiPackage) | 1017 |
-| [`alpv95/Dank-Learning`](https://github.com/alpv95/Dank-Learning) | 267 |
+| [`alpv95/Dank-Learning`](https://github.com/alpv95/Dank-Learning) | 360 |
 | [`wangmuerxiao/exercises-dataset-zh`](https://github.com/wangmuerxiao/exercises-dataset-zh) | 259 |
+| [`vietnh1009/QuickDraw`](https://github.com/vietnh1009/QuickDraw) | 232 |
 | [`zeenaz/Zeena-s-Meme-Collections`](https://github.com/zeenaz/Zeena-s-Meme-Collections) | 227 |
 | [`SamuNatsu/suzume-stickers`](https://github.com/SamuNatsu/suzume-stickers) | 201 |
+| [`jwilber/Bob_Ross_Paintings`](https://github.com/jwilber/Bob_Ross_Paintings) | 191 |
 | [`milsyobtaf/gifs`](https://github.com/milsyobtaf/gifs) | 158 |
+| [`denitdao/o-rly-collection`](https://github.com/denitdao/o-rly-collection) | 145 |
 | [`hhff/reaction`](https://github.com/hhff/reaction) | 121 |
 | [`bormaxi8080/ITHRMemes`](https://github.com/bormaxi8080/ITHRMemes) | 108 |
 | [`mohiwalla/memes`](https://github.com/mohiwalla/memes) | 107 |
 | [`diwer/ai-biaoqingbao`](https://github.com/diwer/ai-biaoqingbao) | 102 |
+| [`cloveric/claude-drawing-skill`](https://github.com/cloveric/claude-drawing-skill) | 92 |
 | [`schesa/ImgFlip575K_Dataset`](https://github.com/schesa/ImgFlip575K_Dataset) | 87 |
 | [`kylecorry31/Trail-Sense`](https://github.com/kylecorry31/Trail-Sense) | 77 |
 | [`MobiSocialInc/ReactionGifs`](https://github.com/MobiSocialInc/ReactionGifs) | 73 |
@@ -110,13 +117,17 @@ python3 scripts/pick_for_edit.py --beat cute --alpha --no-high-copyright --with-
 | [`guoxiaolongonly/TravelGuaGuide`](https://github.com/guoxiaolongonly/TravelGuaGuide) | 63 |
 | [`iamyours/dango-travel`](https://github.com/iamyours/dango-travel) | 54 |
 | [`freyam/gysa-browser`](https://github.com/freyam/gysa-browser) | 50 |
+| [`statico/spittoon`](https://github.com/statico/spittoon) | 50 |
 | [`zhaoolee/xiaohongshu-programmer-memes`](https://github.com/zhaoolee/xiaohongshu-programmer-memes) | 45 |
 | [`yunline/LittleCatMemeCollection`](https://github.com/yunline/LittleCatMemeCollection) | 38 |
 | [`fisher-byte/NaiwaHub`](https://github.com/fisher-byte/NaiwaHub) | 35 |
 | [`shehap0/Drooling-Cats`](https://github.com/shehap0/Drooling-Cats) | 25 |
 | [`MastooraTurkmen/cats-memes`](https://github.com/MastooraTurkmen/cats-memes) | 24 |
+| [`afspies/ClawdMoji`](https://github.com/afspies/ClawdMoji) | 23 |
 | [`yabberyabber/Dog-memes`](https://github.com/yabberyabber/Dog-memes) | 18 |
+| [`cayden970207/nb3-pixel-craft`](https://github.com/cayden970207/nb3-pixel-craft) | 16 |
 | [`bennadel/Bens-Reaction-GIFs`](https://github.com/bennadel/Bens-Reaction-GIFs) | 15 |
 | [`ruairidhwm/action-cats`](https://github.com/ruairidhwm/action-cats) | 11 |
 | [`LoveBootCaptain/unicornhat_weather_icons`](https://github.com/LoveBootCaptain/unicornhat_weather_icons) | 9 |
 | [`LrWm3/water-dog-gifs`](https://github.com/LrWm3/water-dog-gifs) | 8 |
+| [`kasperzackgames/chatgpt-pixel-effects`](https://github.com/kasperzackgames/chatgpt-pixel-effects) | 6 |

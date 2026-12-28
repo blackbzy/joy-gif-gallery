@@ -18,7 +18,7 @@
         "what"
       ],
       "default_overlay_sec": 1.6,
-      "total_visuals": 368,
+      "total_visuals": 379,
       "total_sfx": 21,
       "top_visuals": [
         {
@@ -223,7 +223,7 @@
         "lol"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 3586,
+      "total_visuals": 4371,
       "total_sfx": 28,
       "top_visuals": [
         {
@@ -428,7 +428,7 @@
         "心心"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 2151,
+      "total_visuals": 2385,
       "total_sfx": 8,
       "top_visuals": [
         {
@@ -633,7 +633,7 @@
         "可以"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 435,
+      "total_visuals": 520,
       "total_sfx": 9,
       "top_visuals": [
         {
@@ -838,7 +838,7 @@
         "麻了"
       ],
       "default_overlay_sec": 1.8,
-      "total_visuals": 310,
+      "total_visuals": 314,
       "total_sfx": 11,
       "top_visuals": [
         {
@@ -1043,7 +1043,7 @@
         "失败"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 171,
+      "total_visuals": 193,
       "total_sfx": 16,
       "top_visuals": [
         {
@@ -1248,7 +1248,7 @@
         "confused"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 160,
+      "total_visuals": 163,
       "total_sfx": 49,
       "top_visuals": [
         {
@@ -1453,9 +1453,42 @@
         "辞职"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 835,
+      "total_visuals": 1042,
       "total_sfx": 16,
       "top_visuals": [
+        {
+          "id": "12-0321",
+          "path": "media/12-art-and-drawing/art_0321_作画延时过程动图_pixel_rainy_cafe.gif",
+          "text": "作画延时过程动图：pixel rainy cafe",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 6.65,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "12-0324",
+          "path": "media/12-art-and-drawing/art_0324_作画延时过程动图_spotillo_rainy_saturday.gif",
+          "text": "作画延时过程动图：spotillo rainy saturday",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 10.7,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0510",
+          "path": "media/12-art-and-drawing/art_0510_像素画角色与动画演示_action_tea_painted.gif",
+          "text": "像素画角色与动画演示：action tea painted",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 2.7,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
         {
           "id": "01-006",
           "path": "media/01-cats/01_006_airport.png",
@@ -1554,39 +1587,6 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "07-001",
-          "path": "media/07-programmer-and-work/07_001_下班啦_还有谁能管我.jpg",
-          "text": "下班啦！还有谁能管我！",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "07-004",
-          "path": "media/07-programmer-and-work/07_004_乞讨和上班的区别.jpg",
-          "text": "乞讨和上班的区别",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "07-005",
-          "path": "media/07-programmer-and-work/07_005_今天剑也不亮了_就看你吹牛逼了.jpg",
-          "text": "今天剑也不亮了，就看你吹牛逼了",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
         }
       ],
       "top_sfx": [
@@ -1658,7 +1658,7 @@
         "干杯"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 168,
+      "total_visuals": 192,
       "total_sfx": 5,
       "top_visuals": [
         {
@@ -1855,7 +1855,7 @@
         "喝茶"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 390,
+      "total_visuals": 393,
       "total_sfx": 36,
       "top_visuals": [
         {
@@ -2265,7 +2265,7 @@
         "翻页"
       ],
       "default_overlay_sec": 1.5,
-      "total_visuals": 108,
+      "total_visuals": 112,
       "total_sfx": 60,
       "top_visuals": [
         {
@@ -2357,45 +2357,45 @@
           "recommended_placement": "fullscreen"
         },
         {
+          "id": "12-0806",
+          "path": "media/12-art-and-drawing/art_0806_恶搞动物插画封面梗图_hoping_nobody_hacks.jpg",
+          "text": "恶搞动物插画封面梗图：hoping nobody hacks",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "12-0807",
+          "path": "media/12-art-and-drawing/art_0807_恶搞动物插画封面梗图_hoping_right_interview.jpg",
+          "text": "恶搞动物插画封面梗图：hoping right interview",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "12-0808",
+          "path": "media/12-art-and-drawing/art_0808_恶搞动物插画封面梗图_hoping_this_works.jpg",
+          "text": "恶搞动物插画封面梗图：hoping this works",
+          "resolution_tier": "hd",
+          "is_animated": false,
+          "duration_sec": 0.0,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
           "id": "03-035",
           "path": "media/03-pandas-and-animals/03_035_142d7c7b.gif",
           "text": "",
           "resolution_tier": "hd",
           "is_animated": false,
           "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "pip"
-        },
-        {
-          "id": "03-081",
-          "path": "media/03-pandas-and-animals/03_081_可爱大熊猫动态瞬间_54_冷知识_A_panda_s_daily_sch.gif",
-          "text": "可爱大熊猫动态瞬间 #54（冷知识：A panda's daily schedule revolves around eating and sleeping.）",
-          "resolution_tier": "medium",
-          "is_animated": true,
-          "duration_sec": 2.5,
-          "has_alpha": true,
-          "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
-        },
-        {
-          "id": "06-007",
-          "path": "media/06-chinese-memes-with-text/06_007_素质三连.gif",
-          "text": "素质三连",
-          "resolution_tier": "medium",
-          "is_animated": true,
-          "duration_sec": 3.0,
-          "has_alpha": true,
-          "copyright_tier": "medium",
-          "recommended_placement": "corner_sticker"
-        },
-        {
-          "id": "06-025",
-          "path": "media/06-chinese-memes-with-text/06_025_你又撤回了什么见不得人的消息.gif",
-          "text": "你又撤回了什么见不得人的消息",
-          "resolution_tier": "medium",
-          "is_animated": true,
-          "duration_sec": 0.8,
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "pip"
@@ -2470,7 +2470,7 @@
         "旅行"
       ],
       "default_overlay_sec": 2.0,
-      "total_visuals": 1029,
+      "total_visuals": 1073,
       "total_sfx": 56,
       "top_visuals": [
         {
@@ -2494,6 +2494,17 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "pip"
+        },
+        {
+          "id": "12-0315",
+          "path": "media/12-art-and-drawing/art_0315_作画延时过程动图_isometric_weather_island.gif",
+          "text": "作画延时过程动图：isometric weather island",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 12.05,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
         },
         {
           "id": "08-052",
@@ -2593,17 +2604,6 @@
           "has_alpha": false,
           "copyright_tier": "medium",
           "recommended_placement": "fullscreen"
-        },
-        {
-          "id": "11-0009",
-          "path": "media/11-hiking-and-outdoors/out_1025_户外云层与天气观测_stratus.jpg",
-          "text": "户外云层与天气观测：stratus",
-          "resolution_tier": "hd",
-          "is_animated": false,
-          "duration_sec": 0.0,
-          "has_alpha": false,
-          "copyright_tier": "medium",
-          "recommended_placement": "fullscreen"
         }
       ],
       "top_sfx": [
@@ -2653,6 +2653,211 @@
           "text": "轻柔平移切换音",
           "scene": "PPT/信息面板平移动画",
           "duration_sec": 0.28,
+          "copyright_tier": "low"
+        }
+      ]
+    },
+    "art": {
+      "beat": "art",
+      "zh": "绘画 / 插画 / 涂鸦 / 画师日常",
+      "trigger_keywords": [
+        "画画",
+        "绘画",
+        "插画",
+        "画师",
+        "画手",
+        "手绘",
+        "板绘",
+        "简笔画",
+        "涂鸦",
+        "草图",
+        "像素画",
+        "油画"
+      ],
+      "default_overlay_sec": 2.0,
+      "total_visuals": 1092,
+      "total_sfx": 69,
+      "top_visuals": [
+        {
+          "id": "12-0314",
+          "path": "media/12-art-and-drawing/art_0314_作画延时过程动图_drybrush_noodle_counter.gif",
+          "text": "作画延时过程动图：drybrush noodle counter",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 12.05,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0315",
+          "path": "media/12-art-and-drawing/art_0315_作画延时过程动图_isometric_weather_island.gif",
+          "text": "作画延时过程动图：isometric weather island",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 12.05,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0316",
+          "path": "media/12-art-and-drawing/art_0316_作画延时过程动图_lineart_paper_plane.gif",
+          "text": "作画延时过程动图：lineart paper plane",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 14.75,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0317",
+          "path": "media/12-art-and-drawing/art_0317_作画延时过程动图_lineprinter_launch.gif",
+          "text": "作画延时过程动图：lineprinter launch",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 12.05,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0318",
+          "path": "media/12-art-and-drawing/art_0318_作画延时过程动图_morph_water_cycle.gif",
+          "text": "作画延时过程动图：morph water cycle",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 12.05,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0319",
+          "path": "media/12-art-and-drawing/art_0319_作画延时过程动图_obsidianui_reading_notes.gif",
+          "text": "作画延时过程动图：obsidianui reading notes",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 14.78,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0320",
+          "path": "media/12-art-and-drawing/art_0320_作画延时过程动图_pastelui_packing.gif",
+          "text": "作画延时过程动图：pastelui packing",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 15.61,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0321",
+          "path": "media/12-art-and-drawing/art_0321_作画延时过程动图_pixel_rainy_cafe.gif",
+          "text": "作画延时过程动图：pixel rainy cafe",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 6.65,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        },
+        {
+          "id": "12-0322",
+          "path": "media/12-art-and-drawing/art_0322_作画延时过程动图_sketchbook_kite_day.gif",
+          "text": "作画延时过程动图：sketchbook kite day",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 13.4,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0323",
+          "path": "media/12-art-and-drawing/art_0323_作画延时过程动图_sketchbook_reading_hour.gif",
+          "text": "作画延时过程动图：sketchbook reading hour",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 14.75,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0324",
+          "path": "media/12-art-and-drawing/art_0324_作画延时过程动图_spotillo_rainy_saturday.gif",
+          "text": "作画延时过程动图：spotillo rainy saturday",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 10.7,
+          "has_alpha": true,
+          "copyright_tier": "medium",
+          "recommended_placement": "corner_sticker"
+        },
+        {
+          "id": "12-0509",
+          "path": "media/12-art-and-drawing/art_0509_像素画角色与动画演示_4_archetypes_ik_walk.gif",
+          "text": "像素画角色与动画演示：4 archetypes ik walk",
+          "resolution_tier": "hd",
+          "is_animated": true,
+          "duration_sec": 0.8,
+          "has_alpha": false,
+          "copyright_tier": "medium",
+          "recommended_placement": "fullscreen"
+        }
+      ],
+      "top_sfx": [
+        {
+          "id": "sfx-01-008",
+          "path": "sfx/01-pops-and-ui/sfx_01_008_清亮铃音强调.wav",
+          "text": "清亮铃音强调（Pop Soft Pluck 014）",
+          "scene": "知识点标记/加分",
+          "duration_sec": 0.13,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-004",
+          "path": "sfx/01-pops-and-ui/sfx_01_004_轻快拨弦弹出.wav",
+          "text": "轻快拨弦弹出（Pop Crisp Ping 020）",
+          "scene": "可爱贴纸/小图标跳出",
+          "duration_sec": 0.14,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-005",
+          "path": "sfx/01-pops-and-ui/sfx_01_005_高音叮声提示.wav",
+          "text": "高音叮声提示（Pop Modern Ding 023）",
+          "scene": "灵感闪现/正确提示",
+          "duration_sec": 0.17,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-003",
+          "path": "sfx/01-pops-and-ui/sfx_01_003_清脆叮咚强调.wav",
+          "text": "清脆叮咚强调（Pop Clean Pluck 004）",
+          "scene": "金句高亮/划重点",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-010",
+          "path": "sfx/01-pops-and-ui/sfx_01_010_俏皮弹性啵声.wav",
+          "text": "俏皮弹性啵声（Pop Warm Ding 033）",
+          "scene": "萌宠/搞笑贴纸弹跳",
+          "duration_sec": 0.18,
+          "copyright_tier": "low"
+        },
+        {
+          "id": "sfx-01-009",
+          "path": "sfx/01-pops-and-ui/sfx_01_009_木质轻敲弹出.wav",
+          "text": "木质轻敲弹出（Pop Subtle Ping 040）",
+          "scene": "自然系科普图文弹出",
+          "duration_sec": 0.22,
           "copyright_tier": "low"
         }
       ]
